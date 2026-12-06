@@ -15,7 +15,7 @@
   "capture_script_sha256": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
   "fixture_sha256": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
   "highlighting": "treesitter",
-  "image_sha256": "41fff5423a4aebd8ca02d591e1728ea802fe0971ec366589b30271d347d33c2e",
+  "image_sha256": "7420f78afc546bed51463beef608b89293657e274a416170271a0377989632d9",
   "kind": "selection",
   "language": "go",
   "nvim": "0.12.5+v0.12.5",
@@ -37,5 +37,5 @@
     "visual": true
   },
   "schema": "opal",
-  "theme_inputs_sha256": "a62fccc36bd171d746148f5bd4e8e85f2e9ccc9bbec22fe5ec5519c9bf470881"
+  "theme_inputs_sha256": "26112f7502f722e85f5590909e69f689bad0c02ce43d95ed9aec09180a422440"
 }

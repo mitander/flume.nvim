@@ -81,8 +81,8 @@ both separate these families rather than clustering every ink into one dark band
 one local accent rather than an undertone across the whole editor. The canvas, raised surfaces,
 cursor lines, statuslines and active rows share the faint cool tint, replacing the warm paper and
 clay-colored panels. Both raised tiers retain readable comment contrast. These inks stay independent
-of diagnostics, success colors and UI focus. A slightly darker, less chromatic canvas and restrained
-mineral inks distinguish Mesa from Opal without requiring a warm/cool split between light palettes.
+of diagnostics, success colors and UI focus. Mesa puts restrained mineral inks on soft, nearly
+neutral paper. Opal pairs brighter lilac paper with more saturated berry fields.
 
 Choose by light or dark surroundings, canvas tint and ink intensity. There is no
 language-specific palette: a function has the same role whether you are reading Go or Rust. The

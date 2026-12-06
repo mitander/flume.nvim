@@ -1,7 +1,7 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg":                    "#f2eff7",
+    "bg":                    "#f7f5fa",
     "surface":               "#eeebf5",
     "element_active":        "#f1e7f9",
     "fg":                    "#554e5d",
@@ -26,7 +26,7 @@
     "syntax_primary":        "#514e57",
     "syntax_string":         "#2d6a60",
     "syntax_boolean":        "#8d513c",
-    "syntax_type":           "#975a3e",
+    "syntax_type":           "#8d5f4b",
     "syntax_punctuation":    "#615a68",
     "error":                 "#9d395e",
     "warning":               "#7e5500",

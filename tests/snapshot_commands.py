@@ -606,7 +606,7 @@ class SnapshotCommands(unittest.TestCase):
     def test_palette_header_uses_the_shipped_terminal_export(self):
         with patch.object(capture, 'ROOT', ROOT):
             theme = capture.terminal_theme('opal')
-        self.assertEqual(theme['background'], '#f2eff7')
+        self.assertEqual(theme['background'], '#f7f5fa')
         self.assertEqual(theme['foreground'], '#554e5d')
         self.assertEqual(theme['selection'], '#756681')
         self.assertEqual(theme['brightBlue'], '#0071a3')

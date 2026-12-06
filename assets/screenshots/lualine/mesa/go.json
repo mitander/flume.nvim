@@ -15,23 +15,23 @@
   "editor_integration": {
     "highlights": {
       "lualine_a_normal": {
-        "bg": 14737125,
+        "bg": 15329261,
         "bold": true,
         "fg": 3105393,
         "nocombine": true
       },
       "lualine_b_normal": {
-        "bg": 14737125,
+        "bg": 15329261,
         "fg": 4341063,
         "nocombine": true
       },
       "lualine_c_normal": {
-        "bg": 14737125,
+        "bg": 15329261,
         "fg": 4341063,
         "nocombine": true
       },
       "lualine_x_filetype_DevIconGo_normal": {
-        "bg": 14737125,
+        "bg": 15329261,
         "fg": 33442,
         "nocombine": true
       }
@@ -42,7 +42,7 @@
   },
   "fixture_sha256": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
   "highlighting": "treesitter",
-  "image_sha256": "9efc531c06430936e9d9e32ac2d5d53df89428368c1cac344af52ecb48c49270",
+  "image_sha256": "0de1e61a3a5b3202296e98ef30bc72ffecc3a93569a16c891284ff54555ad19c",
   "integration_inputs": {
     "lua/lualine/themes/flume.lua": "3ea22df870af353945029c850529a510d97c3d6081406be6846eb5ae699e6caf"
   },
@@ -60,5 +60,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "mesa",
-  "theme_inputs_sha256": "4ba927d0e2670505a0cc59acfbfdb6cf66359ba171e6fd3364ee8dea11ccc1d0"
+  "theme_inputs_sha256": "d3b64c8a6e2ac259fd2eb2b7ae11eccf773619d2c9863f43aa6ad889edccc504"
 }

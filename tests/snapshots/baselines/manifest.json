@@ -12,12 +12,12 @@
       },
       "inputs": {
         "delta-dusk": "abbeff63fbbd376d65fc328ca25ab71f63f4fad85c990c1be8758030cbbd3204",
-        "delta-mesa": "e5f29f5e99738da156540748ca5eb51fe909891cf268c03f43d1e8b5f4ffbb64",
+        "delta-mesa": "f55e5ff714984c504cfab028c6aad21592c7705db440a32cf0b5aadcebc5c6f0",
         "delta-mira": "148861db898846eb19794d609d1fa74a7dae6f647f92fce75bcb6a157f89d855",
-        "delta-opal": "c2d3651febd6337bc2a15b426c81ec1708a930def232726693fd396a1b872964",
+        "delta-opal": "23f3310434d54a4c72d66a79f79da317a629c62ae1ed4346f66c4cba2b8430ea",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "60449d661ff37e82c0b76a58c361f96fd44c9c5f82778f12741f0cdd86fa62db"
+      "png_sha256": "e25a699a93a8e5fe02a90a15acf06b54b8c88d3d67f9130016868cf82453022c"
     },
     "contact-fzf": {
       "destination": "assets/screenshots/integrations/fzf/contact-sheet.png",
@@ -31,12 +31,12 @@
       },
       "inputs": {
         "fzf-dusk": "02a85f7f014fbf5be9ccb7452352bdd6f1997a1894bee77e75771230c3ac4758",
-        "fzf-mesa": "630dde5e5696622a9e2d1d2459726917a97dbc3303b1de69c89e7fbd85d303f8",
+        "fzf-mesa": "0d0f7ac1ef29dcd0cb507839bd29cc393200ab453e43e4c0c07c66ade85b3a09",
         "fzf-mira": "5aecfe775ee824b8ab78acb2bab4eb17d0f39c951faa90a1e744cae1ebdd623c",
-        "fzf-opal": "91a1bb0cad56e27fe826fe2870d2270b1139cb9d3c149374446f10d290d98b88",
+        "fzf-opal": "2e105315972ca2dbe98af106c90cca294720c9035ecad7b1650e7f9ab5a80f0f",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "49826176eb5c2e719a1deabc80c917aa8004c4e74732b0bc5b9660e9fc24f085"
+      "png_sha256": "b55abf6f261b3b440e77d18213e551b9cfaa8259d4fa0c212ea385560a9d99d2"
     },
     "contact-lazygit": {
       "destination": "assets/screenshots/integrations/lazygit/contact-sheet.png",
@@ -50,12 +50,12 @@
       },
       "inputs": {
         "lazygit-dusk": "4f99eb4e16c088bbc00e6ce79b67aa87bcca472986d205ad1a23245760313bd2",
-        "lazygit-mesa": "bcd9e3b4ffc0ab4005f5c10426346dd109b9b5d0cd5df1f85ec0b3663e507cc5",
+        "lazygit-mesa": "bb7b7f2531319b8dc27096032ab8ea13669efd74d129bd3b9f7bc0b6274552a8",
         "lazygit-mira": "7b4c3e763b52a370df88d71af8cd6a89ae5e778e1157625adad71c35bcfa7671",
-        "lazygit-opal": "6897aedc781fe07dc601c0b34b946d4e2169346ea8e4567e2cfeb3781009b1bb",
+        "lazygit-opal": "6bb39f003d105953a04d48fe4c9afe82bd050c8a8ac58e487b17db05b7a2a0e2",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "b5c8ba78802668c1c6f71a34448099a227a995006afdfb858726bbb0f2baf16a"
+      "png_sha256": "82e4b16226db9f091f6e83d94cc5c70b8065d7367944b8375457a731eeada90d"
     },
     "contact-lsd": {
       "destination": "assets/screenshots/integrations/lsd/contact-sheet.png",
@@ -69,12 +69,12 @@
       },
       "inputs": {
         "lsd-dusk": "715cae7493fd89dae4329c378b6d2b93e74b2a3773e25539b9feb38bfb70658e",
-        "lsd-mesa": "ac5b7772b4e4314f6fcc333a77db0228c808ced55ae431cfb559197de524f83a",
+        "lsd-mesa": "1b393d89de6664f4983b23338f18d34a0cd7bce29154d752a9a0dbff5170c44f",
         "lsd-mira": "54c69d5d1249ec19ade55060070f7a389e87055d774d7db8dd0e1c0539cbd6ea",
-        "lsd-opal": "40cfeee183231c31784b9d92ff0f5aa791ec83ddf931abfeec1e6a9de8cc8435",
+        "lsd-opal": "b15732db3a87cb902231be69293006b9c4902f8a81ef2a2826df63cde0386b64",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "aa526f87c63df35f4969f81614f26407eaf1cf7641230d94bdfd70c8b66dda33"
+      "png_sha256": "7b50140ad6471d6fdd79a20db90fd8687df4837ed7f313e2b049519826277fd1"
     },
     "contact-opencode": {
       "destination": "assets/screenshots/integrations/opencode/contact-sheet.png",
@@ -88,12 +88,12 @@
       },
       "inputs": {
         "opencode-dusk": "88120c3a588cc475a1aeca28f2d2d630aca2ff1185b965a75e997e3f715c5743",
-        "opencode-mesa": "249bcd3810babf547c461ee63ceded6312ac75c1d697a5361b199236b38a0800",
+        "opencode-mesa": "920bbef9ef2f8dbe0ce8238de14c4dd1f1c71dd8d859657dd2700904757e4f84",
         "opencode-mira": "477de9d079bae2c2d8a1010c2c14aa786ac7a3c5f3e8bf7cc4d36b0a7aaa78e4",
-        "opencode-opal": "4a60e0b5fc21aa1903d53e9897f4a766492f3aab5623f65addaecc726808fd93",
+        "opencode-opal": "38c415041ffbaeb306c825500bb24c7b718fe57253f910916b003b826c47e337",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "b9bd2e07e7b4c17782db1f561cfc088d14d68b98465dba2a9c7c10f8f934b265"
+      "png_sha256": "8b946152d03b7cd0c911196937db65f021ed42ef86becfa50bc6240219271677"
     },
     "contact-pi": {
       "destination": "assets/screenshots/integrations/pi/contact-sheet.png",
@@ -107,12 +107,12 @@
       },
       "inputs": {
         "pi-dusk": "c9316ec7133405204da9d00bf6d2594745ac1cb0d6f6f0988b4762fbd182607b",
-        "pi-mesa": "3834a197eef6e998851a138c124a3d0bf7644bfcf8e4da089fb71d437030f640",
+        "pi-mesa": "9a8813b0d7226fd043c3d3faaa3b8322b88e4fd2808de3e30823307c9dd9168b",
         "pi-mira": "4ba6ec75a714bbad98806723db7903a2ba8804a05bc307c84091af7654732faa",
-        "pi-opal": "f8f0b1c19c26320d31eb79034665ae03c7f01ffa724b37b750774677c99f5bf8",
+        "pi-opal": "fde76418fd58038d0681fd1135ac61129964251913f4ab9974e79cfb593127ec",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "d1fc126f5cdc2b6ab6143c720737769197f4201540a4acf0bf2f7d571f6f6186"
+      "png_sha256": "eda72f585b9b2d781606801c3a56f4e501dca18b3afbe501d4812cb6edcc4565"
     },
     "contact-tmux": {
       "destination": "assets/screenshots/integrations/tmux/contact-sheet.png",
@@ -127,11 +127,11 @@
       "inputs": {
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c",
         "tmux-dusk": "fdad8e5b894c1539c74066c9daee645069d7381d210d04df0eea74f211ff88a1",
-        "tmux-mesa": "492a63160da7f7aead3c247cd3fb0b25433c1e1184d6c361187435df9317d698",
+        "tmux-mesa": "426bff4cb4362d5703d47fc518bad6b28b40bbcd3f1742c16e3e1e28af0c36c2",
         "tmux-mira": "c4092a8a377f61f303f4664815fcc496746fce5804f21df055d70a366701bb6c",
-        "tmux-opal": "3500f37e23c724c8a341c278b7afdfb8d22ec024099fa92c3ad35c5ad745ca26"
+        "tmux-opal": "82bba8ddd695b43edc39dd10475514abd51b7e104ddbd10fa447c8fa2b140008"
       },
-      "png_sha256": "4cca0cad16281b700c431a724b9388689c966e1d06be7b8fb7bc5d2e14f3fce1"
+      "png_sha256": "1a960f1a5b164e46f017c79f4d4649e19397fd08788862ca0b37af57e674b235"
     },
     "delta-dusk": {
       "destination": "assets/screenshots/integrations/delta/dusk.png",
@@ -268,8 +268,8 @@
       },
       "inputs": {
         "extras/delta/flume-mesa.gitconfig": "0a4a41be49c4f0a5892217852f312484126dd4c7f58ba4e7ac659cdbb93dbd61",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "extras/palette/flume-mesa.json": "8b607dac9233c5ba0fe065172d08c4419d72df65f4c039fbfd704ed509507ef6",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "extras/palette/flume-mesa.json": "a7ea9cc391c952d0e5f070a28313d5eb037974b5fb18bac828d3267e40387d88",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/check_delta.py": "cded87bf7adea60f8e6dc2d3db356198a7dade638215fc085a292cb8b0052333",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
@@ -293,7 +293,7 @@
         "tests/snapshots/ghostty.py": "5b90cd1c8a94971afaaa54599f372c0b2bec0bf437d475377c416f35311447d6",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "e5f29f5e99738da156540748ca5eb51fe909891cf268c03f43d1e8b5f4ffbb64"
+      "png_sha256": "f55e5ff714984c504cfab028c6aad21592c7705db440a32cf0b5aadcebc5c6f0"
     },
     "delta-mira": {
       "destination": "assets/screenshots/integrations/delta/mira.png",
@@ -430,8 +430,8 @@
       },
       "inputs": {
         "extras/delta/flume-opal.gitconfig": "1a5ff94d8b1d340c78b73787630b35092789e275774a7472509ada21e3793d0a",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "extras/palette/flume-opal.json": "9b8fa8987aac65ba7731c6d1e4016e6d0f4ac7023761639d1a665a8f45942f32",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "extras/palette/flume-opal.json": "c1c33c83f90ff371b3323b8f7da66da10b21ac9e8db1bb916a74dffa80f23de7",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/check_delta.py": "cded87bf7adea60f8e6dc2d3db356198a7dade638215fc085a292cb8b0052333",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
@@ -455,7 +455,7 @@
         "tests/snapshots/ghostty.py": "5b90cd1c8a94971afaaa54599f372c0b2bec0bf437d475377c416f35311447d6",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "c2d3651febd6337bc2a15b426c81ec1708a930def232726693fd396a1b872964"
+      "png_sha256": "23f3310434d54a4c72d66a79f79da317a629c62ae1ed4346f66c4cba2b8430ea"
     },
     "fzf-dusk": {
       "destination": "assets/screenshots/integrations/fzf/dusk.png",
@@ -589,8 +589,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/fzf/flume-mesa.opts": "8e8d80b8a0800bf65644d1e3adbb9c56c0ada57fa962ad7dee90390fc13cedda",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
+        "extras/fzf/flume-mesa.opts": "36f59df140c475f4bd2eedf02ed37fe4c371a3afe1cfef3fc1084a684cc6a0e8",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -613,7 +613,7 @@
         "tests/snapshots/ghostty.py": "5b90cd1c8a94971afaaa54599f372c0b2bec0bf437d475377c416f35311447d6",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "630dde5e5696622a9e2d1d2459726917a97dbc3303b1de69c89e7fbd85d303f8"
+      "png_sha256": "0d0f7ac1ef29dcd0cb507839bd29cc393200ab453e43e4c0c07c66ade85b3a09"
     },
     "fzf-mira": {
       "destination": "assets/screenshots/integrations/fzf/mira.png",
@@ -747,8 +747,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/fzf/flume-opal.opts": "460185f709573d898e6ef3a46dbcad07cb7afe779cca960769a9ec2a04c062d3",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
+        "extras/fzf/flume-opal.opts": "8c22fad734574097e08197c7d9b7d7d7c9600fe2437e1d12131974164a194e40",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -771,7 +771,7 @@
         "tests/snapshots/ghostty.py": "5b90cd1c8a94971afaaa54599f372c0b2bec0bf437d475377c416f35311447d6",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "91a1bb0cad56e27fe826fe2870d2270b1139cb9d3c149374446f10d290d98b88"
+      "png_sha256": "2e105315972ca2dbe98af106c90cca294720c9035ecad7b1650e7f9ab5a80f0f"
     },
     "lazygit-dusk": {
       "destination": "assets/screenshots/integrations/lazygit/dusk.png",
@@ -907,9 +907,9 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "extras/lazygit/flume-mesa.yml": "4c0150880de5eefe148a9caa2346033771d0564fc5239a2bc10b1e109ee2399f",
-        "extras/palette/flume-mesa.json": "8b607dac9233c5ba0fe065172d08c4419d72df65f4c039fbfd704ed509507ef6",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "extras/lazygit/flume-mesa.yml": "95419abe213cf7dc071b73701213ab8786659f32176b984a9954307a99fc6ed3",
+        "extras/palette/flume-mesa.json": "a7ea9cc391c952d0e5f070a28313d5eb037974b5fb18bac828d3267e40387d88",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/check_delta.py": "cded87bf7adea60f8e6dc2d3db356198a7dade638215fc085a292cb8b0052333",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
@@ -933,7 +933,7 @@
         "tests/snapshots/lazygit.tape": "43b400ccf952b69cece9b34745e16c4ab81cdf218d4e22764276a23db64debea",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "bcd9e3b4ffc0ab4005f5c10426346dd109b9b5d0cd5df1f85ec0b3663e507cc5"
+      "png_sha256": "bb7b7f2531319b8dc27096032ab8ea13669efd74d129bd3b9f7bc0b6274552a8"
     },
     "lazygit-mira": {
       "destination": "assets/screenshots/integrations/lazygit/mira.png",
@@ -1069,9 +1069,9 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
         "extras/lazygit/flume-opal.yml": "4625af2460cd0248d54b78bc3dcac3ba22d78fa35c6b76e7e4361cef422244ce",
-        "extras/palette/flume-opal.json": "9b8fa8987aac65ba7731c6d1e4016e6d0f4ac7023761639d1a665a8f45942f32",
+        "extras/palette/flume-opal.json": "c1c33c83f90ff371b3323b8f7da66da10b21ac9e8db1bb916a74dffa80f23de7",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/check_delta.py": "cded87bf7adea60f8e6dc2d3db356198a7dade638215fc085a292cb8b0052333",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
@@ -1095,7 +1095,7 @@
         "tests/snapshots/lazygit.tape": "43b400ccf952b69cece9b34745e16c4ab81cdf218d4e22764276a23db64debea",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "6897aedc781fe07dc601c0b34b946d4e2169346ea8e4567e2cfeb3781009b1bb"
+      "png_sha256": "6bb39f003d105953a04d48fe4c9afe82bd050c8a8ac58e487b17db05b7a2a0e2"
     },
     "lsd-dusk": {
       "destination": "assets/screenshots/integrations/lsd/dusk.png",
@@ -1229,7 +1229,7 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
         "extras/lsd/colors-mesa.yaml": "c473801a09a03ac02b8a9cd6758c48bc2e957cd99edd367eab713cc6e0da31cd",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
@@ -1253,7 +1253,7 @@
         "tests/snapshots/lsd.tape": "a1143f8f7930e3a167e8b7e076ade36d9dc2307b1f50dc8cdf3f3f4ea081950b",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "ac5b7772b4e4314f6fcc333a77db0228c808ced55ae431cfb559197de524f83a"
+      "png_sha256": "1b393d89de6664f4983b23338f18d34a0cd7bce29154d752a9a0dbff5170c44f"
     },
     "lsd-mira": {
       "destination": "assets/screenshots/integrations/lsd/mira.png",
@@ -1387,8 +1387,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "extras/lsd/colors-opal.yaml": "7abd02b416447031869b1a7f4f718d65f412917bb4ae2573233a2c7796e10ad1",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "extras/lsd/colors-opal.yaml": "790e0af1e6d17f241271e4ce268a0c3b61e5104f65bb6d88f583afa4d53b48dc",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -1411,7 +1411,7 @@
         "tests/snapshots/lsd.tape": "a1143f8f7930e3a167e8b7e076ade36d9dc2307b1f50dc8cdf3f3f4ea081950b",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "40cfeee183231c31784b9d92ff0f5aa791ec83ddf931abfeec1e6a9de8cc8435"
+      "png_sha256": "b15732db3a87cb902231be69293006b9c4902f8a81ef2a2826df63cde0386b64"
     },
     "neovim-completion-go-dusk": {
       "destination": "assets/screenshots/completion/dusk/go.png",
@@ -1467,7 +1467,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -1482,7 +1482,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -1497,7 +1497,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -1525,8 +1525,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "e963858aca12e8797eb495fc4f3b109ee4009c32b53076ac6bc70e085cc90d6b",
-      "sidecar_sha256": "301287d458f08dffb77cb577c90acd0ad2b7720bdd9a289e7d344886f27133fa"
+      "png_sha256": "efdb495d0f9148ea6a6d57de0e4f0f3ac3dbc53f4e9ec61f22f85c281a43dea7",
+      "sidecar_sha256": "eb585efa47446ae496b0d177e90c13dc7b0185cfde3507a65d6e81204c2a957e"
     },
     "neovim-completion-go-mesa": {
       "destination": "assets/screenshots/completion/mesa/go.png",
@@ -1582,7 +1582,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -1596,8 +1596,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -1612,7 +1612,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -1640,8 +1640,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "dbc1c68315928c92ed21f47eeca59965bbca999b0472f8942e0415f62df8d4f4",
-      "sidecar_sha256": "35ffd94fa3d2ab8202d77b979360bf94a238a97d460a7ac419276045f3039de5"
+      "png_sha256": "80fab1327e1c3c6f512d34790f7cb94dcb1ecdc59740fa71c225d28b084835b2",
+      "sidecar_sha256": "e73b06d98d6be622ea1194836b4ea65db59ea812fabbfbc6db90c4a5547052a5"
     },
     "neovim-completion-go-mira": {
       "destination": "assets/screenshots/completion/mira/go.png",
@@ -1697,7 +1697,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -1712,7 +1712,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -1727,7 +1727,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -1755,8 +1755,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "bd4d2a15792e6093dc4c48d936021745522f2ca69ac1dbc2ae300aaca615ebfc",
-      "sidecar_sha256": "8452e6e0d02c4d3e532c4a7d8dbbc33a9d7c69349efd6796d105b8b95bff1764"
+      "png_sha256": "85a47af3f33bf9b1180bf97bcf012b4de16fcae59a65311cc530cbe262e5eb21",
+      "sidecar_sha256": "6eeba25a0a4b205fefe1f532ba3658bc84e6ad48fe403f3635047b965e873297"
     },
     "neovim-completion-go-opal": {
       "destination": "assets/screenshots/completion/opal/go.png",
@@ -1812,7 +1812,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -1826,8 +1826,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -1842,7 +1842,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -1870,8 +1870,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "221daad1992953f831fd2d2648d358b53c12d3558a1a29932f2fa8ab89ed076f",
-      "sidecar_sha256": "27ae59e1e93e6b74a683ed5b27f5f7e32eadc5a718b35ab744d25e93a52bf6aa"
+      "png_sha256": "949a1f27a4984d7de6b8bc669e85f6a9ade3d8595806dc5b7ae16d23f589566b",
+      "sidecar_sha256": "0812c4ecc06a6caf363fbc3e1c9008b83f56b24683df69ec45d17fcd0ef029c8"
     },
     "neovim-elixir-dusk": {
       "destination": "assets/screenshots/dusk/elixir.png",
@@ -1927,7 +1927,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -1942,7 +1942,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -1957,7 +1957,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -1986,7 +1986,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8c4ffaa7ed44a79e6b063c8f91d6e4cbfeddec40aba11ea37c1fbea8d6d0e8e9",
-      "sidecar_sha256": "3c21b39c1bbc616cb9856821eb2d807fc8667e788f071bbd383c92ddf98a1104"
+      "sidecar_sha256": "9edbf99bb1ea4443ff8d240b9e6f75d768ca57d594d3a9595918802209242465"
     },
     "neovim-elixir-mesa": {
       "destination": "assets/screenshots/mesa/elixir.png",
@@ -2042,7 +2042,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2056,8 +2056,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2072,7 +2072,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2100,8 +2100,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "0c6d7751249b1158eca59f4f04e31f5fc27d5a7d030f0138363848610508a7d0",
-      "sidecar_sha256": "e8ea0cf5dbc1578eec99a94ad1a63e129f6a342240b1eb731ef28e7ac7c8410e"
+      "png_sha256": "7a0dad246e1cae2bfe81b3045c047d6a9a1727e8138e740daa1837650e616521",
+      "sidecar_sha256": "c064c2d391d0ea83a6ccb23fd959f28a8a49e098be821792131252518702cb33"
     },
     "neovim-elixir-mira": {
       "destination": "assets/screenshots/mira/elixir.png",
@@ -2157,7 +2157,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2172,7 +2172,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2187,7 +2187,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2216,7 +2216,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "f2e83fccdcc2e3bfdc1a7a4cf9be918f4971c7efeb9890427a3d8899376a3806",
-      "sidecar_sha256": "1f18aed9ed968c37f37f89caa5d6d4814c7dec22f18ab2fea2bfb8c4549d7ef3"
+      "sidecar_sha256": "b709c3047128b1fc02d55d682570e0f8d285c8b8fc0298777f008ff72b82938c"
     },
     "neovim-elixir-opal": {
       "destination": "assets/screenshots/opal/elixir.png",
@@ -2272,7 +2272,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2286,8 +2286,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2302,7 +2302,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2330,8 +2330,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "668f4680c6ff8957c5d00f54eeec68bbfa16a12d2ff75f338370b6b2ad7db70a",
-      "sidecar_sha256": "21f683c9cb76c5e7e512d5fa512766558f3c75487922313d6193d15c7288dbde"
+      "png_sha256": "9783fd380f87d555a149a7cb328c7f2a87a3132da1ca8fa3ae911a3465d38ab1",
+      "sidecar_sha256": "30ba48b403ad6142a9d40297c6eaa8b2acaf1156cc4c8e54ca2ce5327db627ed"
     },
     "neovim-go-dusk": {
       "destination": "assets/screenshots/dusk/go.png",
@@ -2387,7 +2387,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2402,7 +2402,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2417,7 +2417,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2446,7 +2446,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "0dd541c3b41779becaca578c7f5524ff46fe92de457f9d1274db95c596e1535d",
-      "sidecar_sha256": "2b934d568c78cd96ddb256b41dbfb2853aef4664dc1092e006c71f4580ba431c"
+      "sidecar_sha256": "149d029448e080e308d3ee53e817661f08ad27009d3283fbffd0d2813526b015"
     },
     "neovim-go-mesa": {
       "destination": "assets/screenshots/mesa/go.png",
@@ -2502,7 +2502,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2516,8 +2516,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2532,7 +2532,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2560,8 +2560,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "f2153c61209058934f4130208aba5104ab7e00e606b511ba92b0d5ba028da65b",
-      "sidecar_sha256": "43990ef68e8564b5db6ac3d74256721ae452f94720cd86ef9ef91fddcaedbd6a"
+      "png_sha256": "d8b19599cc3d71c313309535127a6c6f6aebee32c48d30fa393d1f404331bb77",
+      "sidecar_sha256": "da85e651b1e7f0c58f45a62abd5a4b878271f81387396540b5db95b0e7b91a1f"
     },
     "neovim-go-mira": {
       "destination": "assets/screenshots/mira/go.png",
@@ -2617,7 +2617,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2632,7 +2632,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2647,7 +2647,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2676,7 +2676,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "9fa3f5de7bb135bb117578876e8747f8254b635f735ab194dc6fb6a6dd818cca",
-      "sidecar_sha256": "bc1b672b79d25617d1e1a1a6d0fd9898e3576fa2f819aeecf803d5e0d1ffe19b"
+      "sidecar_sha256": "93f222738813c1dd8f4762157c18fb08001d0ec987f76a738ac4310956e8717a"
     },
     "neovim-go-opal": {
       "destination": "assets/screenshots/opal/go.png",
@@ -2732,7 +2732,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2746,8 +2746,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2762,7 +2762,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2790,8 +2790,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "06e0e89ba615996f3ce8af5a4f1e22e9867870f476c611673abc442d11983629",
-      "sidecar_sha256": "b1af99b2404682a305bcc523a3a879496bfb1aabcaca628a974ddec14ada86f4"
+      "png_sha256": "4ad09b90df2a326e0762d23db7dde557ff53c22b0793211277ea99049641f144",
+      "sidecar_sha256": "cad367edac3d6436f4e7c4f289a9c93c91f298c65146b90c42aff7662644ee67"
     },
     "neovim-lsp-go-dusk": {
       "destination": "assets/screenshots/lsp/dusk/go.png",
@@ -2847,7 +2847,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2862,7 +2862,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2877,7 +2877,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -2906,7 +2906,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8e495e96f903d750f6593d8fbd28a43fabefe1a4dd0f7ae8a09addcac4da639e",
-      "sidecar_sha256": "6882a07ca370d0f69591b1f6b7695cadd4dfecab271b814ac8811296638a043e"
+      "sidecar_sha256": "62ecaf982cb09878bfcae37838eb1dfdfc72a7c717f93ecc67d3b29a2b14d1de"
     },
     "neovim-lsp-go-mesa": {
       "destination": "assets/screenshots/lsp/mesa/go.png",
@@ -2962,7 +2962,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -2976,8 +2976,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -2992,7 +2992,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3020,8 +3020,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "5bb6d6dfcafa7f0ccd87120ffe3215555c2b5e74fa6471b10161e4169864c80d",
-      "sidecar_sha256": "52e5fc7ad1ac0432ceca77bb7f28eb0514aa1415aa3598cc41b8137e8d24d5f1"
+      "png_sha256": "f11ea72d40fac15bc9a9685082130ac85dd118345b8dcbda8f2a7a3e63627f71",
+      "sidecar_sha256": "1f79dc92dde79b9afb71abbe1e19df6f2ca181cd1e81c32eaf8a66f9658511aa"
     },
     "neovim-lsp-go-mira": {
       "destination": "assets/screenshots/lsp/mira/go.png",
@@ -3077,7 +3077,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3092,7 +3092,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3107,7 +3107,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3136,7 +3136,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "6274c8d013812609debe33561031a612e5849dc745015e2e4b2291060342e9e3",
-      "sidecar_sha256": "f5ebe7f0266d0a214bd52fc92448f166b360513200f229262be4a5834452bc4f"
+      "sidecar_sha256": "6750328f96272a124523b12cb6564f6a56734152c5f6d7a03707e5e2cff81320"
     },
     "neovim-lsp-go-opal": {
       "destination": "assets/screenshots/lsp/opal/go.png",
@@ -3192,7 +3192,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3206,8 +3206,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3222,7 +3222,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3250,8 +3250,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "df04567ffc77a6474e44a3b2850e5e918ea9696e5ff41851dc687310bfe5c1b6",
-      "sidecar_sha256": "b01e5db395318bce623203a49da8ac00dc9997747baf7504a82112e51c9b9bfe"
+      "png_sha256": "8ff8705f882a94da820b1f17f31437069a290bf10b6ab58fd234856e3777c1d8",
+      "sidecar_sha256": "695b70744819c24c479c4cf6bda5a18936dbe5a41f258d37158f3f60b1e3b800"
     },
     "neovim-lsp-zig-dusk": {
       "destination": "assets/screenshots/lsp/dusk/zig.png",
@@ -3307,7 +3307,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3322,7 +3322,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3337,7 +3337,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3366,7 +3366,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "2ad769430408828b7aebd8012f37b90ea951b908e6fff2e2f9bb8672e9c8d6d0",
-      "sidecar_sha256": "4c10aeb5ca7333d12c96621ec48178bce9dcff7a9a66e7d41d4b1123364f8992"
+      "sidecar_sha256": "0984a453391292cdcbb5a504cdca712aba092251f3bb619b350f0bef968a4999"
     },
     "neovim-lsp-zig-mesa": {
       "destination": "assets/screenshots/lsp/mesa/zig.png",
@@ -3422,7 +3422,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3436,8 +3436,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3452,7 +3452,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3480,8 +3480,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "712e35720035fb36f1cd2a0e7a551afea487033b479f2407512bae90965ae838",
-      "sidecar_sha256": "6a82842ebab74288cdae4d6fa47f91a344547744cadbd03ce6edf00dd62d77cd"
+      "png_sha256": "5ca20db719d5a18a0e02cbda92281e7bb1a4f7c49741d5460f639825b79f91a8",
+      "sidecar_sha256": "3f219194e3633e8b790b4092ec60343af4f0d6a68f98d845994690618f7b0924"
     },
     "neovim-lsp-zig-mira": {
       "destination": "assets/screenshots/lsp/mira/zig.png",
@@ -3537,7 +3537,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3552,7 +3552,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3567,7 +3567,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3596,7 +3596,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a03e6d73a6549c10e9e20d2382594a3c36bb50a62f24d3f54aa0635a8c1dccf9",
-      "sidecar_sha256": "ae4fb040a1e91392b5e264b813a11e958890c4c70432de1a00d8823326311b45"
+      "sidecar_sha256": "5fc163049a0ceda120adc71b5e079c4fd741cee9618febfabc1e18de34d7fae7"
     },
     "neovim-lsp-zig-opal": {
       "destination": "assets/screenshots/lsp/opal/zig.png",
@@ -3652,7 +3652,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3666,8 +3666,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3682,7 +3682,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3710,8 +3710,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "97085f3303970a0866cea898fbd17a6d212eb9f2fd727cee05e06c14ab47942e",
-      "sidecar_sha256": "7d69c2a0f0ce0015153ae4f11f90f1a8baa39533c9005d48a66efc218090c229"
+      "png_sha256": "db38f711c029446a0ec256b7d9c4e697ac48208fc8a8b7060f0c3f8fbdaadd0a",
+      "sidecar_sha256": "1f6a4d1c66a10b91010a9d9efe26646a3d43e0411e5cf18f3d523e4898cc758b"
     },
     "neovim-lualine-dusk": {
       "destination": "assets/screenshots/lualine/dusk/go.png",
@@ -3767,7 +3767,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3782,7 +3782,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3797,7 +3797,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3826,7 +3826,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c7bb6ad207ede06355e32197cde65403528e5860ffbb0f5894be2aa55539c4b6",
-      "sidecar_sha256": "c70b611a9aacd6304a3b1b2a191559f956a63dd94c095d9021a4fafa0981c0ed"
+      "sidecar_sha256": "a64b020bb58e52474434f2d45cb41d6f97cb462cc5ecc5d11ab8d62ef9880314"
     },
     "neovim-lualine-mesa": {
       "destination": "assets/screenshots/lualine/mesa/go.png",
@@ -3882,7 +3882,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -3896,8 +3896,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -3912,7 +3912,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -3940,8 +3940,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "9efc531c06430936e9d9e32ac2d5d53df89428368c1cac344af52ecb48c49270",
-      "sidecar_sha256": "afb23d3c0cbc0fa5409fbcf7cf89c129dfc3ae0bf4ce826893786e9a8bb80dea"
+      "png_sha256": "0de1e61a3a5b3202296e98ef30bc72ffecc3a93569a16c891284ff54555ad19c",
+      "sidecar_sha256": "e63b6c0aff82a0dad28ce70d952be13c467e532a8a9bf28fae9d62238ae77ad1"
     },
     "neovim-lualine-mira": {
       "destination": "assets/screenshots/lualine/mira/go.png",
@@ -3997,7 +3997,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4012,7 +4012,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4027,7 +4027,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4056,7 +4056,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "de3009f8c7d350b0783f977bab4c81987be6f57e7c7eb0b70273f05f115b0af0",
-      "sidecar_sha256": "95bf15a9dfcecb1b95a22d6a05ddb391a934602b8933b9dcc5bf8d9b93c1c134"
+      "sidecar_sha256": "aeddd0774aafc95db4e4ffd3f956d7790a55f2c317ce93bc92b54499038001b2"
     },
     "neovim-lualine-opal": {
       "destination": "assets/screenshots/lualine/opal/go.png",
@@ -4112,7 +4112,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4126,8 +4126,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4142,7 +4142,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4170,8 +4170,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "26fe708b3ed1cd425300a0e39218aaa7a2933663abe92048a5496d166de31a59",
-      "sidecar_sha256": "92f3a0e2dabcec98217bf65027ba60ae7710ec2709c4b8edc92a3f6e748e006d"
+      "png_sha256": "48853ceaa7c1e81fd666dc4c5e11921a88fdb57cfabdb29592fd1b0e55d9b82b",
+      "sidecar_sha256": "08c896670f0028d62cf906df604242c7efc6438806b3dd1dad595a4d5cca3604"
     },
     "neovim-neotree-dusk": {
       "destination": "assets/screenshots/neotree/dusk/go.png",
@@ -4227,7 +4227,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4242,7 +4242,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4257,7 +4257,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4286,7 +4286,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "f68e1e7537b95caa80e683e8d81eb7e570f7517a0687a95d4985eb14353ab579",
-      "sidecar_sha256": "ba0f765f7a20c3f362db1f3e8bfaf4a14b29fe547e9fe0ff4220a22699ebd574"
+      "sidecar_sha256": "d2f99597358537b0cca00aa5d8503a6ba711f651b1b4e05a78a21eed62d50625"
     },
     "neovim-neotree-mesa": {
       "destination": "assets/screenshots/neotree/mesa/go.png",
@@ -4342,7 +4342,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4356,8 +4356,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4372,7 +4372,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4400,8 +4400,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "101174fac83a67cca8cd97a9345fe7de697db291cbd76ef2f97cbc8a25775e32",
-      "sidecar_sha256": "a71fbbd3df578acaa0834ec0666a8887145ddf039bdda6b22a38c5cfa6c5cf64"
+      "png_sha256": "72befb74849fab56e9a17c834ffcd3800a35fa52d27faea08b6bb1f7e64d546a",
+      "sidecar_sha256": "06da5010dbbda7e74d8ee14b817ad0c0e53a04617523b0b0bab151586d8a2890"
     },
     "neovim-neotree-mira": {
       "destination": "assets/screenshots/neotree/mira/go.png",
@@ -4457,7 +4457,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4472,7 +4472,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4487,7 +4487,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4516,7 +4516,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "2c209884c974ebcade2f5fb181144dc893afaa18267bdb24212109d3c0718f23",
-      "sidecar_sha256": "e1aa3390926ea3d8422fea182321b731fa8b93105e495cac4647c479f8391234"
+      "sidecar_sha256": "cee37fe5791b337f7244556f8de9488a595296c78b59bb5861b42b738169ddc6"
     },
     "neovim-neotree-opal": {
       "destination": "assets/screenshots/neotree/opal/go.png",
@@ -4572,7 +4572,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4586,8 +4586,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4602,7 +4602,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4630,8 +4630,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "4010ab5061ae2963beb2565aee7c2202a0df8c99566feeda1ca336c405d31b70",
-      "sidecar_sha256": "3ee8df09ee35f9d96940622d2fb16adbec8f0f3d443885ad2f6661a2ee2e76f4"
+      "png_sha256": "1d7ee6d5dd7a34e1200b4ab5ffdad593bbd72cdd11ba2364dc8de552a7daeae8",
+      "sidecar_sha256": "8c7f0820f3f578bd90fd09b689f3b91b8f1308e6b0260755044017e7a4113e72"
     },
     "neovim-python-dusk": {
       "destination": "assets/screenshots/dusk/python.png",
@@ -4687,7 +4687,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4702,7 +4702,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4717,7 +4717,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4746,7 +4746,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a9c82c901e1edd179c74acc9a7f8804f73bb27d33bc8fd60e8bb07f0f8e75aaf",
-      "sidecar_sha256": "9fb4246058d32f4fc6b172821e9756c9af5fdfbafb21d54fcb73c1f831c4f8b2"
+      "sidecar_sha256": "83b7743785419c3b20bb117babf525578239f44e1a9f2aee72db7057db03406e"
     },
     "neovim-python-mesa": {
       "destination": "assets/screenshots/mesa/python.png",
@@ -4802,7 +4802,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4816,8 +4816,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4832,7 +4832,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4860,8 +4860,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "2e870ffd9cb1624d29820ddac3d65a3eba1dedc5d2e2df39e8644ecb7194729a",
-      "sidecar_sha256": "05febd8360d5164f60d5e809d8cd8b5e83e2aed5f2d180156a9971ab667475a4"
+      "png_sha256": "25293b56fe6146d7e816e2225c74ee838f98151ba6eb435f07f368810571b6b3",
+      "sidecar_sha256": "0b0f8de7d1020c87fa6619caa2693a91f35c829d47c68f98911833e1aaa28b8a"
     },
     "neovim-python-mira": {
       "destination": "assets/screenshots/mira/python.png",
@@ -4917,7 +4917,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -4932,7 +4932,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -4947,7 +4947,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -4976,7 +4976,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "5200bc0b032c99f5b62668dfc132dcf2b4cd9aa0b178490eeb549a390c767f57",
-      "sidecar_sha256": "5217aaff8910df0254b6b9e6391027495b96dcb661c2cd03e075962945a6feb5"
+      "sidecar_sha256": "b7127a94c09ba606ee05880162f30a7d391815cc01ac41f53bf39d116efc6148"
     },
     "neovim-python-opal": {
       "destination": "assets/screenshots/opal/python.png",
@@ -5032,7 +5032,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5046,8 +5046,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5062,7 +5062,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5090,8 +5090,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "3e7db1fdcc8af77553de2232e7b8851fccb1f1bedc3735bc57d2ad12ecad9934",
-      "sidecar_sha256": "aafb241ea8431e861fc4c47a77a865f7655e34ae05a82517fe1a12d1874db841"
+      "png_sha256": "6136ec6017f816af11c1c4b5e176b1f9fda1a535550833f0445d7fd479e45a36",
+      "sidecar_sha256": "adbe42f3e25c2ba76a87af4008b7c0ae9ccc7c969db72c2d168b837d41c5fc24"
     },
     "neovim-rust-dusk": {
       "destination": "assets/screenshots/dusk/rust.png",
@@ -5147,7 +5147,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5162,7 +5162,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5177,7 +5177,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5206,7 +5206,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a231684c78b2ed31b3d54f1158bbd9b4db7c28be9f4f057a6455f50a9fd8a0a5",
-      "sidecar_sha256": "3e9356814adee2446a13650e2cc78d7e9be404de33a298dd6569e8dfa9d45186"
+      "sidecar_sha256": "0aa1dfc84dd2108eb3b2bd27f2353c6a7e2c26fe0216e3f8e977bfb2cb581f69"
     },
     "neovim-rust-mesa": {
       "destination": "assets/screenshots/mesa/rust.png",
@@ -5262,7 +5262,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5276,8 +5276,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5292,7 +5292,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5320,8 +5320,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "aaae06a357d9297d91f694241393a9558ccdc8bb18f4b3ff1888e8d29403a5a5",
-      "sidecar_sha256": "926be927cdb06f7a6d779c54e0e15fe1dd9ecb58137a35ff45c35c2f702859d1"
+      "png_sha256": "8e81c6d23a134229715c135f67cc2ed74bd217d157327833cb184bf3a61b8a8f",
+      "sidecar_sha256": "4a549867d2054a02bb8c692fd8b90cc483987182536728c74734f04a1efc9ab9"
     },
     "neovim-rust-mira": {
       "destination": "assets/screenshots/mira/rust.png",
@@ -5377,7 +5377,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5392,7 +5392,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5407,7 +5407,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5436,7 +5436,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "ff484d86f7d60b70ecb1238121d56b1f81a4445baf1024b331728c86d1d68d19",
-      "sidecar_sha256": "dcb008246efd0130b8a0c73c2d22c95df47e9d56a7fa30e457f2af7d1d69ae83"
+      "sidecar_sha256": "f0a30fbff5475dd722e81523eaf6dedc46d0c2c189d1b46045a26c8e24b617f9"
     },
     "neovim-rust-opal": {
       "destination": "assets/screenshots/opal/rust.png",
@@ -5492,7 +5492,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5506,8 +5506,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5522,7 +5522,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5550,8 +5550,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "dc8b666d606bd53ee92c4637dacc85de861fa0bed9fea8055b16a8b2fe6ad0a1",
-      "sidecar_sha256": "cccfd254393fb1e4f4869ffebddba34c281dd05c192fe9b9d75d0623fe176aab"
+      "png_sha256": "5edcdabb8a841c04c7f79fefbb5fb167dd1b891c681554c43472c4674c72d566",
+      "sidecar_sha256": "7d68d7368378225ead1cd1e3207143676da6f66ebcda9746ed56fe3d88876f3b"
     },
     "neovim-selection-go-dusk": {
       "destination": "assets/screenshots/selection/dusk/go.png",
@@ -5607,7 +5607,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5622,7 +5622,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5637,7 +5637,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5666,7 +5666,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c5023cb6f665d710d07f30e2c2f6b2eb03da3227f15dff5109daf754d98e0067",
-      "sidecar_sha256": "48152d10601263106fc4ab02822ae751467563e647abf22b7de8cf713d9fa5b8"
+      "sidecar_sha256": "d8d8c5e0ba9390810041d6f61b948133d1d99773c1c2382c56a62cece22c1d5d"
     },
     "neovim-selection-go-mesa": {
       "destination": "assets/screenshots/selection/mesa/go.png",
@@ -5722,7 +5722,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5736,8 +5736,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5752,7 +5752,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5780,8 +5780,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "02d8c5162c32aaa8134072cb87c7d9bb07b47d5997c1179694c41a1be61a938b",
-      "sidecar_sha256": "f585cf9aa22f5de3b38f0c84be75d407b5b35910647044155a180da9193e9515"
+      "png_sha256": "2f2696721a00eb9dfbc5befd16b4a6f9ade6541593e5bceec08a421f3300f4da",
+      "sidecar_sha256": "25f2dc9468ef3c18630ef35680ff09fae909a6b68df74fb9899f9c243416475e"
     },
     "neovim-selection-go-mira": {
       "destination": "assets/screenshots/selection/mira/go.png",
@@ -5837,7 +5837,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5852,7 +5852,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5867,7 +5867,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -5896,7 +5896,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "b6eb0e18d183b4f8d9b8605adda723bee6c9b6a4fa2a164e8179d9d81b225f7a",
-      "sidecar_sha256": "e4c07342877e6599b13401eed1fcab34d262ef2e19002564e21b14ab8b49d75b"
+      "sidecar_sha256": "826a0f3b0812d98ed646ce90533c1d3f3401084479071b3678e1d9b71e675c81"
     },
     "neovim-selection-go-opal": {
       "destination": "assets/screenshots/selection/opal/go.png",
@@ -5952,7 +5952,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -5966,8 +5966,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -5982,7 +5982,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6010,8 +6010,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "41fff5423a4aebd8ca02d591e1728ea802fe0971ec366589b30271d347d33c2e",
-      "sidecar_sha256": "0f4d5fdf2c257ca31393ba7b5737526e230de546e308a5b69cc1a87409ac05f7"
+      "png_sha256": "7420f78afc546bed51463beef608b89293657e274a416170271a0377989632d9",
+      "sidecar_sha256": "fedbee897e1f931c9568f24f37b9a5a6c535c83654b28b15e0619a5452682caa"
     },
     "neovim-toml-dusk": {
       "destination": "assets/screenshots/dusk/toml.png",
@@ -6067,7 +6067,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6082,7 +6082,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6097,7 +6097,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6126,7 +6126,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "71f961179c198dc9059591c6988ad0c93b1a994e30539d99ad53936acc4b355b",
-      "sidecar_sha256": "14995bc513aa61e18703704ab98317aa8035e9d2f053a9c741af7830ba503a4a"
+      "sidecar_sha256": "fa4b486f8d6a18943f3cfd9b5646288128c7967283afe99bb0c63da1e158594d"
     },
     "neovim-toml-mesa": {
       "destination": "assets/screenshots/mesa/toml.png",
@@ -6182,7 +6182,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6196,8 +6196,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6212,7 +6212,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6240,8 +6240,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "aae8c28b2ff2d1fd87234b4ff01e16a0e0ebef4485bb1bebeac8aa3d6521ebab",
-      "sidecar_sha256": "6e417d87720d18d9c6e2672330f34b0b06953da3612fbc5ab4f544c6a7e47df2"
+      "png_sha256": "93e4795aec8a9ac813b725b32a6ec481e21b1cd613d9dbe58ace29055e67b2af",
+      "sidecar_sha256": "b5474118948ec0cef2c29eb36a8c3d5ca5f1a8568e972c7ccf349399687f1e14"
     },
     "neovim-toml-mira": {
       "destination": "assets/screenshots/mira/toml.png",
@@ -6297,7 +6297,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6312,7 +6312,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6327,7 +6327,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6356,7 +6356,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "55a60c6ee5993b1e7718121add9692598c3f1a7005d4d93681f22d2640682161",
-      "sidecar_sha256": "ab64e50e89a183b4354d445a6115bc4bd68576961d5842f523a3cc5a550fb992"
+      "sidecar_sha256": "7137319633f91e741d40d48ce175a54eecae0bbb0ad97a85a9ac3c093ee370d1"
     },
     "neovim-toml-opal": {
       "destination": "assets/screenshots/opal/toml.png",
@@ -6412,7 +6412,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6426,8 +6426,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6442,7 +6442,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6470,8 +6470,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "09fa07059b2ea6075ff82cf5c0284b9eee9446f53b650197d79abeb8f020937d",
-      "sidecar_sha256": "a422ac494998396d44273ac42a5ffedabd32d6334300f8a3fc0625021d69a473"
+      "png_sha256": "b17de920f236eca34b25cddb18a942eebbb927fae6b03ba1756820a058c0f55a",
+      "sidecar_sha256": "e9824d65a977bca7ece17d151a5ee0f365909eae9e8e71a9ac223ec04c9af5a4"
     },
     "neovim-tsx-dusk": {
       "destination": "assets/screenshots/dusk/tsx.png",
@@ -6527,7 +6527,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6542,7 +6542,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6557,7 +6557,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6586,7 +6586,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "7986db526bc1aaa4c9c73eeb25707378b7d74d83c493b2db4b90ef0ec71ee143",
-      "sidecar_sha256": "026d247e82aa16124580b72366c590a5b33f877ef487855fce95e5c04f8f67ed"
+      "sidecar_sha256": "80649aaa050e54a743ecac422628c33c5f19b190dfa22461e18945ce9ec7e17c"
     },
     "neovim-tsx-mesa": {
       "destination": "assets/screenshots/mesa/tsx.png",
@@ -6642,7 +6642,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6656,8 +6656,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6672,7 +6672,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6700,8 +6700,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "b7a46b6b2c23f8728d958f287c513ab5f697eef5864a89640f6527e719dd7383",
-      "sidecar_sha256": "73a1959ccc42848356140efb224dec2ff69b0ace5ad64b6d3d5b5fa2fb2e77e8"
+      "png_sha256": "76a47eb9701d8f57de33c5925310ae7915b5d2f084e5f4ed20e5af1b710058e3",
+      "sidecar_sha256": "51bb674eab04b05641a40a39aa5db77538550a8c4104ac3760edff49993c1b50"
     },
     "neovim-tsx-mira": {
       "destination": "assets/screenshots/mira/tsx.png",
@@ -6757,7 +6757,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6772,7 +6772,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6787,7 +6787,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6816,7 +6816,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c67acc542b6df32484f9b2db909bc8f229871badb7bb00fdac9aa30e0339503c",
-      "sidecar_sha256": "0f77cbe57a4aec266f0ec94620048cfb89c3738bb615449239feb19c8d7561eb"
+      "sidecar_sha256": "8f3825f9c9976fb5085cd703c344712024872b54e9ca3d5f48428db1f5c51bf4"
     },
     "neovim-tsx-opal": {
       "destination": "assets/screenshots/opal/tsx.png",
@@ -6872,7 +6872,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -6886,8 +6886,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -6902,7 +6902,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -6930,8 +6930,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "1af495412b64f8d985e7b13a3c8d515dd8dd6d38635a5b7776901031c0acceb2",
-      "sidecar_sha256": "4607a703a2b30685c38e68c0740ae2dceef090608548d4b18cd8bb07fb7ea46f"
+      "png_sha256": "4650475e9b184e772bea79a6b4476613fea95c8234c26bdf4ecafc9133fc59bb",
+      "sidecar_sha256": "312b12ffb96750dde31caa4a0978b9679d9bb6a24b22bc0ac97d773203a9535e"
     },
     "neovim-zig-dusk": {
       "destination": "assets/screenshots/dusk/zig.png",
@@ -6987,7 +6987,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -7002,7 +7002,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-dusk": "5da727853c6fb8d66f97eda9bd42d1adbd7c09186a6751c230719cbce509b8cb",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -7017,7 +7017,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -7046,7 +7046,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "369b9c6da063751ef9440c22525890c75b1be80cae9999b1f36959f18c6affff",
-      "sidecar_sha256": "542894b1add4ffc3c24f67e825e887dc4710d7c0065b01d575d19eb3bd1bb8f8"
+      "sidecar_sha256": "7b796b258ee28b588bab638b6415bbb0b26aba08bd99934a7bc13dc0c76b2cdd"
     },
     "neovim-zig-mesa": {
       "destination": "assets/screenshots/mesa/zig.png",
@@ -7102,7 +7102,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -7116,8 +7116,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -7132,7 +7132,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -7160,8 +7160,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "03ad5d486d8f62f559cde7dbcd55664ee889a0fb899ee57f40cad0402e5ffe3f",
-      "sidecar_sha256": "deaf98cd16d1b5a5891ee428b04eb1ab1fe9cba286e47cce7ddf55d328aaab5b"
+      "png_sha256": "d70e32828955f2d45888aca2e3f987bfb223bc887de87903de60733bb9febe1a",
+      "sidecar_sha256": "07d1786904b8d40019cf2d7801e0fb0c3e7170b5d42d5eff37be5c9ec25263b0"
     },
     "neovim-zig-mira": {
       "destination": "assets/screenshots/mira/zig.png",
@@ -7217,7 +7217,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -7232,7 +7232,7 @@
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
         "extras/ghostty/flume-mira": "9befb766bd881bc597ce0d89f1439ebeb725504dadbccd295dc34df3c8a11832",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -7247,7 +7247,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -7276,7 +7276,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "34d447588971c5f30dfcd713dedfbab6f6cf676e903eea41fd842b6b0a1dc00e",
-      "sidecar_sha256": "e5f2a2200283900e9275b2275a7c044c3434456711439dfaa2f5c082b2876333"
+      "sidecar_sha256": "82a143b29e10c1c78a216334f7061549ecb2c1cc60de301d5db02bb46d975441"
     },
     "neovim-zig-opal": {
       "destination": "assets/screenshots/opal/zig.png",
@@ -7332,7 +7332,7 @@
       },
       "inputs": {
         "examples/ansi.sh": "f5aeed9130717a63ef0717a70525d851c8f0b8519fddee9e3a143770a7a82bda",
-        "examples/completion.go": "bf7cf0d2c15fb91836d95c709b7519df768ca6799ee9c5e5086b4bcab0ecf7ef",
+        "examples/completion.go": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
         "examples/completion.lua": "91bd2fb1cc5d55f5a510a5649b7cfb9e179f1e59f46ba9bf8e8bea9f40c65160",
         "examples/flume.ex": "bd1fec4a566f639bac81b0924928e9d3b4146d4b6fdd0c8fae8db3c5f5157365",
         "examples/flume.go": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
@@ -7346,8 +7346,8 @@
         "examples/showcase.lua": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
         "examples/states.go": "a680a14711708fe88aa759eb539cd166be23865fde63fc0564077dfd9580b126",
         "examples/states.lua": "90cc199d2adfcdcdfd608397e88da989fe7e66725b836ed78accfcff43ea22d8",
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "lua/flume/commands.lua": "864202e492a4dc0ea5d82128a9bc10ea22518899fea5bfa20f241338f44a500f",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
@@ -7362,7 +7362,7 @@
         "lua/flume/languages/typescript.lua": "29eaf0bc3fdfc3686c401461cb2717e03783a611f483e75626b5781a53a09c93",
         "lua/flume/languages/zig.lua": "821be3120747cc34f915755b41bf5119a88317fe04809c21c942cfd27af13f70",
         "lua/flume/manifest.lua": "888210e73effa8306e5936c45bef767813a18fe7bcfea87da1fdfa1c6d17550d",
-        "lua/flume/palette.lua": "cbe3242ffbb01413e0a46aa54d4b7efd40c36df132df8e8cbed458bbed221753",
+        "lua/flume/palette.lua": "bb14d3be2de0d11f8ec3efcf608d9dc60b06773eb9c2ea09184463377e828dfb",
         "lua/flume/state.lua": "68cd773bd738046b99bcacba4de399f1ee4dc0121fbd950ff9a14f2c679431b8",
         "lua/flume/sync.lua": "08e84f97f9ddc4b1459ab187fbc6e3ee474f788ebabb8139fc44f75fae85bf3a",
         "lua/flume/watch.lua": "c9d716bf5139bb2a55901540dc5fe0d0d0916ba641df579b69ee36241ba6c1eb",
@@ -7390,8 +7390,8 @@
         "tests/snapshots/neovim.tape": "61aa593f05ba9eb5da1279cbe82818c52ea69f501298ae1312caa958d843fcef",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "3b465a2f47ad9bf507b6ee270ff75d5f521bfd3ed07365dd2b7a14932221c6e7",
-      "sidecar_sha256": "b44b8af4db0e3544cd7b96fd56d22741efa30362f5b939d964a9d1e86f9d2ed8"
+      "png_sha256": "73649cb6f8e11c27e7fa1cc5a57d3f523ba0b3a7aad67fd073f7b418d6ad9f83",
+      "sidecar_sha256": "dd6bd7c90d3d3ce5f09a186c4142f987770fe824960dc4c8e84d121d10903281"
     },
     "opencode-dusk": {
       "destination": "assets/screenshots/integrations/opencode/dusk.png",
@@ -7525,8 +7525,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "extras/opencode/flume-mesa.json": "2a4baa8f8d884a04b77f278b86d7210d50ba02ab31a85318ad93f19ce0fd94a9",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "extras/opencode/flume-mesa.json": "3796a13b78e6916b5816c5d41aa94da5c8a64fa1d22e767ec91bcf851ee655ec",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -7549,7 +7549,7 @@
         "tests/snapshots/opencode.tape": "bb5df60643e8dc230405b597fc8bfcdc104fc58f42f26adabab17a79b691299a",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "249bcd3810babf547c461ee63ceded6312ac75c1d697a5361b199236b38a0800"
+      "png_sha256": "920bbef9ef2f8dbe0ce8238de14c4dd1f1c71dd8d859657dd2700904757e4f84"
     },
     "opencode-mira": {
       "destination": "assets/screenshots/integrations/opencode/mira.png",
@@ -7683,8 +7683,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "extras/opencode/flume-opal.json": "e3d4977f4002be4938c523a1ca8cd5e4879662b5562a94413eb15bbf3ab65c54",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "extras/opencode/flume-opal.json": "d7a1d05328cb27fa6d25fbd18e963b8dadb0b5cab01a5c4baeeb8aac371097a5",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -7707,7 +7707,7 @@
         "tests/snapshots/opencode.tape": "bb5df60643e8dc230405b597fc8bfcdc104fc58f42f26adabab17a79b691299a",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "4a60e0b5fc21aa1903d53e9897f4a766492f3aab5623f65addaecc726808fd93"
+      "png_sha256": "38c415041ffbaeb306c825500bb24c7b718fe57253f910916b003b826c47e337"
     },
     "pi-dusk": {
       "destination": "assets/screenshots/integrations/pi/dusk.png",
@@ -7841,8 +7841,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "extras/pi/flume-mesa.json": "2437df7d81fad6de121d30dfeffce64cb0e94e1f9e71f89f76b6824b16a45855",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "extras/pi/flume-mesa.json": "de9a614930ae83c2501e1d1ebc95cdaf786a19f17215c7306adce52fc233f506",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -7865,7 +7865,7 @@
         "tests/snapshots/pi.tape": "df63968034bbe330aee7ae01e562d7178dd7f18b089e63ed7827bfd875f9c75f",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "3834a197eef6e998851a138c124a3d0bf7644bfcf8e4da089fb71d437030f640"
+      "png_sha256": "9a8813b0d7226fd043c3d3faaa3b8322b88e4fd2808de3e30823307c9dd9168b"
     },
     "pi-mira": {
       "destination": "assets/screenshots/integrations/pi/mira.png",
@@ -7999,8 +7999,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "extras/pi/flume-opal.json": "4d958d15ef31d1fa7b26d9c7456f7399cc1845f798aa42c62bb33ac9ad570acd",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "extras/pi/flume-opal.json": "12e4d9852d4c4e765806a4c309e40b7fdfe51654d16af665b6c60718ec1efcff",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -8023,7 +8023,7 @@
         "tests/snapshots/pi.tape": "df63968034bbe330aee7ae01e562d7178dd7f18b089e63ed7827bfd875f9c75f",
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
-      "png_sha256": "f8f0b1c19c26320d31eb79034665ae03c7f01ffa724b37b750774677c99f5bf8"
+      "png_sha256": "fde76418fd58038d0681fd1135ac61129964251913f4ab9974e79cfb593127ec"
     },
     "showcase": {
       "destination": "assets/screenshots/showcase.png",
@@ -8038,12 +8038,12 @@
       "inputs": {
         "assets/background.png": "262e9777a8bb7eee0030c7becb174f845696b1ebdc989f4ca100d8ecd953e13a",
         "neovim-zig-dusk": "369b9c6da063751ef9440c22525890c75b1be80cae9999b1f36959f18c6affff",
-        "neovim-zig-mesa": "03ad5d486d8f62f559cde7dbcd55664ee889a0fb899ee57f40cad0402e5ffe3f",
+        "neovim-zig-mesa": "d70e32828955f2d45888aca2e3f987bfb223bc887de87903de60733bb9febe1a",
         "neovim-zig-mira": "34d447588971c5f30dfcd713dedfbab6f6cf676e903eea41fd842b6b0a1dc00e",
-        "neovim-zig-opal": "3b465a2f47ad9bf507b6ee270ff75d5f521bfd3ed07365dd2b7a14932221c6e7",
+        "neovim-zig-opal": "73649cb6f8e11c27e7fa1cc5a57d3f523ba0b3a7aad67fd073f7b418d6ad9f83",
         "tests/snapshots/compose.py": "bb086ed055f411468b600a2f946f042640ddface93fb3ca61c958ae8c97c782c"
       },
-      "png_sha256": "22cf907bfb0de9f48ebcf5ac57806713e6703a7983b595308bf506343519467e"
+      "png_sha256": "71a9a24c7f065e9172acc1dee1e9b5ae67ecb534ca5b4bd3a819ecb8230e42cd"
     },
     "tmux-dusk": {
       "destination": "assets/screenshots/integrations/tmux/dusk.png",
@@ -8177,8 +8177,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-mesa": "75c7397e05b5cf10fb81449c0ada6263e2d806a698739146b6f31bf277e7202f",
-        "extras/tmux/colors-mesa.conf": "7bd6974f622cb43247796bc67fa25ce3ba145ff7e88c02744762226661aefa71",
+        "extras/ghostty/flume-mesa": "5b365c35c0f0f9ab3704110e3c19d8562631a5bc9d1153eeba09937d27bc6d38",
+        "extras/tmux/colors-mesa.conf": "be4f11645b1e19461a4273726810d376999d40fea8307ea295fe2298119cabe5",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -8201,7 +8201,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1",
         "tests/snapshots/tmux.tape": "3d31e8bf737f3cb6ab1cbbbba277e4919f8f70a9646ed3411022abaa9ae9f75d"
       },
-      "png_sha256": "492a63160da7f7aead3c247cd3fb0b25433c1e1184d6c361187435df9317d698"
+      "png_sha256": "426bff4cb4362d5703d47fc518bad6b28b40bbcd3f1742c16e3e1e28af0c36c2"
     },
     "tmux-mira": {
       "destination": "assets/screenshots/integrations/tmux/mira.png",
@@ -8335,8 +8335,8 @@
         "renderer": "Ghostty 1.3.1 / Xvfb / Mesa llvmpipe / RGB PNG / Pillow RGBA"
       },
       "inputs": {
-        "extras/ghostty/flume-opal": "4655d7fc6e73cd785fe98cf233643a9d1c8a3e8d4161d3ef42178294041469ee",
-        "extras/tmux/colors-opal.conf": "393f6663f624472bd8d7b37333e6fa47c671433b8b0d1fc1bd65d12ec0311de4",
+        "extras/ghostty/flume-opal": "6c58d6e3e21b3bcce790001a208d0fce738b0cfb0ca265ccdddc4d7a59eadec6",
+        "extras/tmux/colors-opal.conf": "567696e67eef6e75f9c1933aaef7803b89f329edbbb18ccbb3b36e1ad93e7c24",
         "tests/snapshots/capture.py": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
         "tests/snapshots/common.py": "63ae47b288ae8faed262e950f0c9c8cd08f7867a9ec3e4ed6974c920acf00439",
         "tests/snapshots/fixtures/delta.diff": "b7b3610594ea4da8c2899c8c3ecd5db54b33c04728ca974b7077f37940fb7e18",
@@ -8359,7 +8359,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1",
         "tests/snapshots/tmux.tape": "3d31e8bf737f3cb6ab1cbbbba277e4919f8f70a9646ed3411022abaa9ae9f75d"
       },
-      "png_sha256": "3500f37e23c724c8a341c278b7afdfb8d22ec024099fa92c3ad35c5ad745ca26"
+      "png_sha256": "82bba8ddd695b43edc39dd10475514abd51b7e104ddbd10fa447c8fa2b140008"
     }
   },
   "format_version": 1

@@ -67,6 +67,6 @@
     "version": "0.16.0"
   },
   "server_executable_sha256": "296f3345f4122a862d175be776e65b3c59b4f652e7defbb69154e078fa9f5eca",
-  "theme_inputs_sha256": "0763b797be1c3d5e19068718d8092cfd34ddcc7e77f4c5db24add7bed2eae776",
+  "theme_inputs_sha256": "cc7be2178a92574b9ae5c5f525b662f0c4e7e3fa8e21cb65c26d2b03d53722e2",
   "workspace": "/tmp/flume-lsp-zig"
 }

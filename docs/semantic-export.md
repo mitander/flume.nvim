@@ -46,8 +46,8 @@ Example envelope, with only three colors shown for brevity:
   "schema": "opal",
   "appearance": "light",
   "colors": {
-    "bg": "#f2eff7",
-    "surface": "#ebe6f0",
+    "bg": "#f7f5fa",
+    "surface": "#eeebf5",
     "text": "#413b49"
   }
 }

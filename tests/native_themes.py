@@ -120,7 +120,7 @@ class NativeThemeTrial(unittest.TestCase):
         native.switch(root, 'opal')
         palette = json.loads((root / 'data/current/palette.json').read_text())
         self.assertEqual(palette['schema'], 'opal')
-        self.assertEqual(palette['colors']['bg'], '#f2eff7')
+        self.assertEqual(palette['colors']['bg'], '#f7f5fa')
         if before:
             self.assertEqual(original_link.lstat().st_ino, before.st_ino)
             self.assertEqual(original_link.lstat().st_mtime_ns, before.st_mtime_ns)

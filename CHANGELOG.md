@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Lighten Opal’s lilac canvas and soften its apricot types and berry fields.
+- Lighten Mesa’s neutral paper, cursor line and active rows while keeping its mineral syntax inks.
+
 ## v0.3.0 — 2026-11-24
 
 ### Upgrade notes

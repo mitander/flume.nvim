@@ -1,9 +1,9 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg":                    "#edecef",
-    "surface":               "#e7e5ea",
-    "element_active":        "#e0dee5",
+    "bg":                    "#f3f2f4",
+    "surface":               "#f1eff3",
+    "element_active":        "#e9e7ed",
     "fg":                    "#58515d",
     "muted":                 "#5f5964",
     "placeholder":           "#817988",

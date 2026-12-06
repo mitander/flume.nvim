@@ -14,7 +14,7 @@
   },
   "fixture_sha256": "33efec5a64f9cc78fc1ed9b41eee9880aa99015295984cafd675ab00f34e4426",
   "highlighting": "treesitter",
-  "image_sha256": "aaae06a357d9297d91f694241393a9558ccdc8bb18f4b3ff1888e8d29403a5a5",
+  "image_sha256": "8e81c6d23a134229715c135f67cc2ed74bd217d157327833cb184bf3a61b8a8f",
   "language": "rust",
   "nvim": "0.12.5+v0.12.5",
   "parser": {
@@ -33,5 +33,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "mesa",
-  "theme_inputs_sha256": "4ba927d0e2670505a0cc59acfbfdb6cf66359ba171e6fd3364ee8dea11ccc1d0"
+  "theme_inputs_sha256": "d3b64c8a6e2ac259fd2eb2b7ae11eccf773619d2c9863f43aa6ad889edccc504"
 }
