@@ -656,6 +656,7 @@ function M.register(test, equal, truthy)
         for _, schema in ipairs(palettes.schema_order) do
             local colors = palettes[schema]
             local lazygit_content = read_all(path("lazygit", schema))
+            equal(lazygit_content:find("customIcons:", 1, true), nil, "Lazygit keeps its configured glyphs")
             local lazygit = {}
             for key in lazygit_content:gmatch("\n    ([%w]+Color):") do
                 lazygit[key] = true

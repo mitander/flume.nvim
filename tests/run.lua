@@ -1696,6 +1696,7 @@ end)
 
 require("tests.migration").register(test, equal, truthy)
 require("tests.extras").register(test, equal, truthy)
+require("tests.devicons").register(test, equal)
 require("tests.fish_tools").register(test, equal, truthy)
 test("namespace rendering preserves global theme and callback ordering", function()
     local flume = require("flume")

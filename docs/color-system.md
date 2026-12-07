@@ -248,23 +248,18 @@ orange and copper separate. Copper is redder and darker than orange, giving an e
 own family without changing brighter orange icons. Dusk and Mira retain softer shades of those same
 families.
 
-Consumers assign file types to families once, then resolve the selected palette's `icon_*` role. For
-example, a consumer can use blue for Python, copper for Rust, purple for Lua, gold for JavaScript,
-cyan for Go, and pink for Gleam. Brand colors are not mandatory. Review source, declaration,
-compiled and configuration companions together so an alias does not gain an unrelated color. Assign
-aliases sharing an icon highlight identity to the same family. Keep unreviewed formats quiet rather
-than inferring their meaning from upstream RGB. Currently, consumers supply the file-type inventory
-and the adapter that applies these roles.
+Flume assigns ink, not artwork. The [devicons role map](../lua/flume/devicon_roles.lua) maps
+recognized nvim-web-devicons identities to palette roles. Rust uses copper, Lua purple and Python
+blue. Changing a provider's Rust glyph does not change its ink. Unknown identities keep their
+provider colors. File status belongs to a separate indicator, not a second file-type palette.
 
-The selected direction, not yet implemented, is an opt-in `nvim-web-devicons` integration with a
-Flume-owned, reviewed identity-to-family catalog. Highlight definitions alone are insufficient:
-consumers such as fzf-lua read provider RGB data and cache it across same-background palette
-switches. Flume will own the provider updates, highlight agreement and picker-cache invalidation
-needed to keep those colors coherent, while preserving upstream terminal fallbacks and restoring
-pre-theming provider colors when another colorscheme takes over. This deliberately accepts upstream
-catalog review as a maintenance responsibility. Unreviewed identities stay neutral, without RGB
-classification. Picker layouts and file-discovery policy remain consumer-owned. Until the
-integration ships, the inventory and adapter remain consumer-supplied.
+Neovim's opt-in adapter updates provider RGB and highlights together because fzf-lua caches RGB
+across same-background palette switches. Leaving Flume releases its colors. The provider keeps its
+glyphs and indexed terminal colors throughout.
+
+Consumers that combine a glyph and an RGB value in the same entry can resolve their own file maps
+against the `icon_*` roles in the [semantic palette](semantic-export.md). Flume does not supply
+those maps or a font. lsd colors its icon with its filename rather than taking independent RGB.
 
 Icon inks target 3:1 on the canvas, raised surfaces, cursor line, and retained-ink active rows. Keep
 a filename or distinct glyph alongside color. Strong selections that replace foregrounds should use

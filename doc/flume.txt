@@ -368,6 +368,19 @@ Installation reports the destination and next setup step, not application
 readiness. For examples and manual recipes, see docs/workflows.md. Other tools
 have no automatic installer because their include locations vary.
 
+FILE ICONS ~
+
+To apply Flume's RGB colors to nvim-web-devicons, opt in after provider setup:
+>
+    require("flume.devicons").setup(require("nvim-web-devicons"))
+<
+This colors recognized identities for consumers such as fzf-lua and nvim-tree.
+Your provider still selects the glyphs and indexed terminal colors. Unknown
+identities keep their provider colors. Flume does not install a font.
+
+For other tools, use the icon_* colors in current/palette.json if you want to
+color your own file map. Flume's extras do not select file or folder glyphs.
+
 TMUX COLORS ~
 
 The Tmux fragment supplies variables, not a statusline layout. Source it before
