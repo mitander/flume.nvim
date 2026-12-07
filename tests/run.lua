@@ -727,6 +727,8 @@ test("supported plugin highlights stay inside every schema palette", function()
         IblScope = { fg = "line_number", bg = "bg" },
         IndentLine = { fg = "indent_guide" },
         IndentLineCurrent = { fg = "line_number" },
+        NvimTreeCursorLine = { bg = "element_active" },
+        NvimTreeActiveFile = { bg = "element_active" },
         NvimTreeWindowPicker = { fg = "on_accent", bg = "accent" },
     }
 
