@@ -1,5 +1,7 @@
 -- Lualine loads named themes afresh on ColorScheme; do not cache this table.
-local c = require("flume").colors
+local flume = require("flume")
+local c = flume.colors
+local statusline_bg = require("flume.palette").statusline_bg(flume.config.schema, c)
 local theme = {}
 
 for mode, accent in pairs({
@@ -11,9 +13,9 @@ for mode, accent in pairs({
     terminal = c.info,
 }) do
     theme[mode] = {
-        a = { fg = accent, bg = c.surface_alt, gui = "bold" },
-        b = { fg = c.text, bg = c.surface_alt },
-        c = { fg = c.text, bg = c.surface_alt },
+        a = { fg = accent, bg = statusline_bg, gui = "bold" },
+        b = { fg = c.text, bg = statusline_bg },
+        c = { fg = c.text, bg = statusline_bg },
     }
 end
 

@@ -121,6 +121,7 @@ end
 ---@param c table<string, string>
 ---@param config table
 function M.set_highlights(namespace, c, config)
+    local statusline_bg = require("flume.palette").statusline_bg(config.schema, c)
     local styles = config.styles or {}
     local function hi(group, opts)
         vim.api.nvim_set_hl(namespace, group, opts)
@@ -157,7 +158,7 @@ function M.set_highlights(namespace, c, config)
     hi("Directory", { fg = c.accent })
     hi("Title", { fg = c.accent, bold = true })
 
-    hi("StatusLine", { fg = c.text, bg = c.surface_alt })
+    hi("StatusLine", { fg = c.text, bg = statusline_bg })
     hi("StatusLineNC", { fg = c.muted, bg = c.surface })
     hi("TabLine", { fg = c.muted, bg = c.surface })
     hi("TabLineSel", { fg = c.text, bg = c.bg, bold = true })
@@ -328,7 +329,7 @@ function M.set_highlights(namespace, c, config)
     hi("OilFile", { fg = c.fg })
     hi("OilHidden", { fg = c.muted })
     hi("OilLink", { fg = c.cyan })
-    hi("OilStatusLine", { fg = c.fg, bg = c.surface_alt, bold = true })
+    hi("OilStatusLine", { fg = c.fg, bg = statusline_bg, bold = true })
 
     hi("TelescopeNormal", { fg = c.fg, bg = c.bg })
     hi("TelescopeBorder", { fg = c.border, bg = c.bg })
@@ -427,7 +428,7 @@ function M.set_highlights(namespace, c, config)
     hi("NeoTreeMessage", { fg = c.muted, italic = true })
 
     hi("NvimTreeNormal", { fg = c.fg, bg = c.bg })
-    hi("NvimTreeStatusLine", { fg = c.text, bg = c.surface_alt, bold = true })
+    hi("NvimTreeStatusLine", { fg = c.text, bg = statusline_bg, bold = true })
     hi("NvimTreeFolderIcon", { fg = c.accent })
     hi("NvimTreeFolderName", { fg = c.accent })
     hi("NvimTreeOpenedFolderName", { fg = c.accent, bold = true })

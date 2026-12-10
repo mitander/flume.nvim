@@ -11,7 +11,8 @@ local ok, err = xpcall(function()
         local colors = require("flume").colors
         local highlight = vim.api.nvim_get_hl(0, { name = "lualine_c_normal", link = false })
         assert(highlight.fg == tonumber(colors.text:sub(2), 16), schema .. " lualine text is stale")
-        assert(highlight.bg == tonumber(colors.surface_alt:sub(2), 16), schema .. " lualine surface is stale")
+        local expected_bg = schema == "opal" and colors.surface or colors.surface_alt
+        assert(highlight.bg == tonumber(expected_bg:sub(2), 16), schema .. " lualine surface is stale")
     end
     require("flume").reload()
     local highlight = vim.api.nvim_get_hl(0, { name = "lualine_c_normal", link = false })

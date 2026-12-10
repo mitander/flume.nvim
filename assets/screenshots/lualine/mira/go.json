@@ -42,9 +42,9 @@
   },
   "fixture_sha256": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
   "highlighting": "treesitter",
-  "image_sha256": "de3009f8c7d350b0783f977bab4c81987be6f57e7c7eb0b70273f05f115b0af0",
+  "image_sha256": "bd4cdc3476e8661228e4dc2a0870df90af2eb6c3247908cd5dbecdb9c72c68ae",
   "integration_inputs": {
-    "lua/lualine/themes/flume.lua": "3ea22df870af353945029c850529a510d97c3d6081406be6846eb5ae699e6caf"
+    "lua/lualine/themes/flume.lua": "db7a25e2dc3e1dc4e110ca05b1bf2fa39c4779585d90a226607fe9e66de9ef36"
   },
   "language": "go",
   "nvim": "0.12.5+v0.12.5",
@@ -60,5 +60,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "mira",
-  "theme_inputs_sha256": "bf985f9c0be595c827ce84c188bf43f60a2c7865ee18fe76b2b015af4b67c008"
+  "theme_inputs_sha256": "143cba4528cc503fa7c1d94331631e1f4ecd12c40f42440b5462318d8dd2bd9d"
 }

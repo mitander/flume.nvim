@@ -12,9 +12,9 @@ type Palette struct {
 
 var palettes = []Palette{
     {Name: "dusk", Background: "#232136"},
-    {Name: "opal", Background: "#f7f5fa"},
+    {Name: "opal", Background: "#f4f2f7"},
     {Name: "mira", Background: "#292938"},
-    {Name: "mesa", Background: "#f3f2f4"},
+    {Name: "mesa", Background: "#f2f1f3"},
 }
 
 // FindPalette accepts names copied from a config file or terminal prompt.

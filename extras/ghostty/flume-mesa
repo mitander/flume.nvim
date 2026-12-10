@@ -1,6 +1,6 @@
 # Flume Theme for Ghostty
-background = #f3f2f4
-foreground = #58515d
+background = #f2f1f3
+foreground = #535051
 selection-background = #766878
 selection-foreground = #fffaff
 cursor-color = #2f6271

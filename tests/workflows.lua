@@ -1015,10 +1015,11 @@ if not ok then io.stderr:write(err .. "\n"); vim.cmd("cquit 1") end
             require("flume").setup({ schema = schema, watch_sync = false, overrides = { accent = "#abcdef" } })
             local colors = require("flume").colors
             local theme = dofile("lua/lualine/themes/flume.lua")
+            local expected_bg = schema == "opal" and colors.surface or colors.surface_alt
 
             for _, mode in ipairs({ "normal", "insert", "visual", "replace", "command", "terminal" }) do
                 equal(theme[mode].c.fg, colors.text, schema .. " " .. mode .. " text")
-                equal(theme[mode].c.bg, colors.surface_alt, schema .. " " .. mode .. " surface")
+                equal(theme[mode].c.bg, expected_bg, schema .. " " .. mode .. " surface")
             end
             equal(theme.normal.a.fg, "#abcdef", "lualine ignored override")
             equal(theme.inactive.c.bg, colors.surface, "inactive surface")
@@ -1028,7 +1029,7 @@ if not ok then io.stderr:write(err .. "\n"); vim.cmd("cquit 1") end
 
             local highlight = vim.api.nvim_get_hl(0, { name = "NvimTreeStatusLine", link = false })
             equal(highlight.fg, tonumber(colors.text:sub(2), 16), "tree statusline text")
-            equal(highlight.bg, tonumber(colors.surface_alt:sub(2), 16), "tree statusline surface")
+            equal(highlight.bg, tonumber(expected_bg:sub(2), 16), "tree statusline surface")
             equal(highlight.bold, true, "tree statusline weight")
         end
         require("flume").setup({})

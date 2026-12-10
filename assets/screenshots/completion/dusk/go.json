@@ -13,9 +13,9 @@
     "script_sha256": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46"
   },
   "capture_script_sha256": "e67124e47672da01edb9bc8336bdab39051df09d95f88cd0d0e4173cb1fa5c46",
-  "fixture_sha256": "4d2679c4b4e6938d510e736e63fb73d35d3b8690b38c109fac4d051028fa6c1c",
+  "fixture_sha256": "ba402ebacbdb154c10e0965fc178af8b4e361f2e9bd8f24f9cf04c8c32c3cf3f",
   "highlighting": "treesitter",
-  "image_sha256": "efdb495d0f9148ea6a6d57de0e4f0f3ac3dbc53f4e9ec61f22f85c281a43dea7",
+  "image_sha256": "20fedbac325ef5002acabe21941a2f57cf171345b2cbd92c8d6589f5505ef4fe",
   "kind": "completion",
   "language": "go",
   "nvim": "0.12.5+v0.12.5",
@@ -55,5 +55,5 @@
     "version": "golang.org/x/tools/gopls v0.16.2"
   },
   "server_executable_sha256": "f1c4ff615da01bbb205dfa406e5498503fff7ed775f0ad968e7dd7b99a1a25f9",
-  "theme_inputs_sha256": "b22c9517dc5c45c67aba0c5473546bc55a12f6d8b75e14fe8464290148bead96"
+  "theme_inputs_sha256": "6e8ab9bd6ba52b2649177ef40598965b0cb15d17c22cb4b4c9da0268f46c1713"
 }

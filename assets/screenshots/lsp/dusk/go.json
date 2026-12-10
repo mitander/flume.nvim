@@ -23,7 +23,7 @@
     "",
     "[`(main.Queue).Drain` on pkg.go.dev](https://pkg.go.dev/flume.fixture#Queue.Drain)"
   ],
-  "image_sha256": "8e495e96f903d750f6593d8fbd28a43fabefe1a4dd0f7ae8a09addcac4da639e",
+  "image_sha256": "06299bf1c142683d29ea6c8d095e9bf33414f0ad49a94c651899747d76e93328",
   "kind": "lsp",
   "language": "go",
   "nvim": "0.12.5+v0.12.5",
@@ -63,6 +63,6 @@
     "version": "golang.org/x/tools/gopls v0.16.2"
   },
   "server_executable_sha256": "f1c4ff615da01bbb205dfa406e5498503fff7ed775f0ad968e7dd7b99a1a25f9",
-  "theme_inputs_sha256": "b22c9517dc5c45c67aba0c5473546bc55a12f6d8b75e14fe8464290148bead96",
+  "theme_inputs_sha256": "6e8ab9bd6ba52b2649177ef40598965b0cb15d17c22cb4b4c9da0268f46c1713",
   "workspace": "/tmp/flume-lsp-go"
 }

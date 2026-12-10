@@ -6,16 +6,16 @@ gui:
     searchingActiveBorderColor: ["#7e5500", bold]
     optionsTextColor: ["#615a68"]
     selectedLineFgColor: ["default"]
-    selectedLineBgColor: ["#f1e7f9"]
+    selectedLineBgColor: ["#ede8f5"]
     inactiveViewSelectedLineBgColor: ["#eeebf5"]
-    cherryPickedCommitBgColor: ["#f1e7f9"]
+    cherryPickedCommitBgColor: ["#ede8f5"]
     cherryPickedCommitFgColor: ["#784d96"]
     markedBaseCommitBgColor: ["#f3e3a6"]
     markedBaseCommitFgColor: ["#784d96"]
     unstagedChangesColor: ["#9d395e"]
-    defaultFgColor: ["#514e57"]
+    defaultFgColor: ["#534f59"]
     authorColors:
-      "*": "#514e57"
+      "*": "#534f59"
     branchColorPatterns:
       ".*": "#00667e"
 git:

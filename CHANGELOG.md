@@ -2,8 +2,10 @@
 
 ## Unreleased
 
+- Use the same ink for ordinary code and default terminal text in all four palettes.
 - Lighten Opal’s lilac canvas and soften its apricot types and berry fields.
-- Lighten Mesa’s neutral paper, cursor line and active rows while keeping its mineral syntax inks.
+- Match Opal’s cursor line to its cool lilac active list rows and keep status bars quieter.
+- Give Mesa’s cursor line more separation from its neutral paper while keeping its mineral syntax inks.
 
 ## v0.3.0 — 2026-11-24
 

@@ -16,7 +16,7 @@
     line-numbers-right-style = "#615a68"
     line-numbers-zero-style = "#615a68"
     commit-decoration-style = "#00667e" box
-    file-style = "#514e57"
+    file-style = "#534f59"
     file-decoration-style = "#00667e" ul
-    hunk-header-style = "#514e57"
+    hunk-header-style = "#534f59"
     hunk-header-decoration-style = "#8b8491" box

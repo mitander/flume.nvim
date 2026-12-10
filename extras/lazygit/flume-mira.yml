@@ -13,9 +13,9 @@ gui:
     markedBaseCommitBgColor: ["#3c3639"]
     markedBaseCommitFgColor: ["#b29fce"]
     unstagedChangesColor: ["#ec929b"]
-    defaultFgColor: ["#cbcccf"]
+    defaultFgColor: ["#c5c6c9"]
     authorColors:
-      "*": "#cbcccf"
+      "*": "#c5c6c9"
     branchColorPatterns:
       ".*": "#95bbc9"
 git:

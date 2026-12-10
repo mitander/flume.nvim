@@ -2,7 +2,7 @@
 # lsd color themes only style metadata; file names continue to use LS_COLORS.
 # Quoted hex colors preserve the selected palette through lsd's crossterm parser.
 
-user: "#514e57"              # syntax_primary (#514e57)
+user: "#534f59"              # syntax_primary (#534f59)
 group: "#96476f"             # syntax_property (#96476f)
 
 permission:

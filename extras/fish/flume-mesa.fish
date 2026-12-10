@@ -1,6 +1,6 @@
 # Flume colors for Fish. Source this file after other color settings.
 # Session-local globals only. No universal variables or prompt changes.
-set -g fish_color_normal 423d47
+set -g fish_color_normal 535051
 set -g fish_color_command 3c5e76
 set -g fish_color_builtin 3c5e76
 set -g fish_color_function 3c5e76
@@ -9,8 +9,8 @@ set -g fish_color_quote 326550
 set -g fish_color_redirection 5f5965
 set -g fish_color_end 5f5965
 set -g fish_color_error 89455f
-set -g fish_color_param 524f50
-set -g fish_color_option 524f50
+set -g fish_color_param 535051
+set -g fish_color_option 535051
 set -g fish_color_valid_path --underline
 set -g fish_color_comment 5e6069
 set -g fish_color_operator 5f5965

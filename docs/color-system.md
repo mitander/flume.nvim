@@ -71,8 +71,9 @@ and imports, copper literals, eucalyptus strings and clear blue functions. Apric
 gold that dominated type-heavy code without introducing another blue family. It is a darkened
 peach-family ink, not Mira's pale peach copied onto light paper. Types and copper literals share a
 warm family, balanced by blue calls, violet keywords and green strings. The intended balance is
-colorful, not uniformly muted. Light lilac cursor-line and raised surfaces separate from the airy
-canvas, with a deeper pink-lilac statusline tier. Both tiers and the pale green, gold, rose and blue
+colorful, not uniformly muted. The cursor line and active list rows share a cool lilac fill.
+Statuslines use a quieter surface, with foreground emphasis marking the active pane.
+Both tiers and the pale green, gold, rose and blue
 diff fills retain readable syntax ink. Amber warnings keep their independent yellow fill.
 
 **Mesa** uses nearly neutral violet-gray paper, with deeper violet keywords, ochre types,

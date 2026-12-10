@@ -15,23 +15,23 @@
   "editor_integration": {
     "highlights": {
       "lualine_a_normal": {
-        "bg": 15853561,
+        "bg": 15657973,
         "bold": true,
         "fg": 26238,
         "nocombine": true
       },
       "lualine_b_normal": {
-        "bg": 15853561,
+        "bg": 15657973,
         "fg": 4275017,
         "nocombine": true
       },
       "lualine_c_normal": {
-        "bg": 15853561,
+        "bg": 15657973,
         "fg": 4275017,
         "nocombine": true
       },
       "lualine_x_filetype_DevIconGo_normal": {
-        "bg": 15853561,
+        "bg": 15657973,
         "fg": 33442,
         "nocombine": true
       }
@@ -42,9 +42,9 @@
   },
   "fixture_sha256": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
   "highlighting": "treesitter",
-  "image_sha256": "48853ceaa7c1e81fd666dc4c5e11921a88fdb57cfabdb29592fd1b0e55d9b82b",
+  "image_sha256": "00ef760832e67111b6b8fb78a7216731af4c30ababdf5838974ade5559a595ed",
   "integration_inputs": {
-    "lua/lualine/themes/flume.lua": "3ea22df870af353945029c850529a510d97c3d6081406be6846eb5ae699e6caf"
+    "lua/lualine/themes/flume.lua": "db7a25e2dc3e1dc4e110ca05b1bf2fa39c4779585d90a226607fe9e66de9ef36"
   },
   "language": "go",
   "nvim": "0.12.5+v0.12.5",
@@ -60,5 +60,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "opal",
-  "theme_inputs_sha256": "5cdfdba6b3912be20e0e55b900f23bb9083cac3c5295cd0e9b1365bdf676a4e1"
+  "theme_inputs_sha256": "1dfe5b66489c22b4ca8868c7233ce038fe60383f4cd202847f1776c47ff1e8f3"
 }

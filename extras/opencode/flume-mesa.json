@@ -1,10 +1,10 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg":                    "#f3f2f4",
-    "surface":               "#f1eff3",
+    "bg":                    "#f2f1f3",
+    "surface":               "#ecebef",
     "element_active":        "#e9e7ed",
-    "fg":                    "#58515d",
+    "fg":                    "#535051",
     "muted":                 "#5f5964",
     "placeholder":           "#817988",
     "accent":                "#2f6271",
@@ -23,7 +23,7 @@
     "syntax_comment":        "#5e6069",
     "syntax_keyword":        "#5f4a81",
     "syntax_function":       "#3c5e76",
-    "syntax_primary":        "#524f50",
+    "syntax_primary":        "#535051",
     "syntax_string":         "#326550",
     "syntax_boolean":        "#6f5470",
     "syntax_type":           "#7d521e",

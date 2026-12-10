@@ -4,7 +4,7 @@ M.dusk = {
     -- Base UI
     bg = "#232136",
     terminal_bg = "#232136",
-    fg = "#c9c5d9",
+    fg = "#c1bdd0",
     text = "#d6d2e8",
     muted = "#a6a2bb",
     placeholder = "#67627d",
@@ -79,12 +79,12 @@ M.dusk = {
     syntax_boolean = "#d1a393",
     syntax_comment = "#9498a5",
     syntax_doc_comment = "#9498a5",
-    syntax_constant = "#c9c5d9",
+    syntax_constant = "#c1bdd0",
     syntax_function = "#73a6b6",
     syntax_type = "#cfb584",
     syntax_keyword = "#b391d6",
     syntax_namespace = "#ba929b",
-    syntax_primary = "#c9c5d9",
+    syntax_primary = "#c1bdd0",
     syntax_property = "#cc8796",
     syntax_punctuation = "#9899b5",
     syntax_punctuation_bracket = "#9396ae",
@@ -107,13 +107,13 @@ M.dusk = {
 
 M.opal = {
     -- Raised layers stay distinct without darkening the lilac canvas.
-    bg = "#f7f5fa",
-    terminal_bg = "#f7f5fa",
-    fg = "#554e5d",
+    bg = "#f4f2f7",
+    terminal_bg = "#f4f2f7",
+    fg = "#534f59",
     text = "#413b49",
     muted = "#615a68",
     placeholder = "#817987",
-    active_line = "#eeebf5",
+    active_line = "#ede8f5",
     line_number = "#766f7d",
     active_line_number = "#413b49",
     indent_guide = "#d3ccd5",
@@ -122,10 +122,10 @@ M.opal = {
     border_focused = "#00667e",
     accent = "#00667e",
     surface = "#eeebf5",
-    surface_alt = "#f1e7f9",
-    element = "#f7f5fa",
+    surface_alt = "#ede8f5",
+    element = "#f4f2f7",
     element_hover = "#eeebf5",
-    element_active = "#f1e7f9",
+    element_active = "#ede8f5",
     selection_bg = "#756681",
     selection_fg = "#fff9ff",
     on_accent = "#fbf8fa",
@@ -186,12 +186,12 @@ M.opal = {
     syntax_boolean = "#8d513c",
     syntax_comment = "#5d626b",
     syntax_doc_comment = "#5d626b",
-    syntax_constant = "#514e57",
+    syntax_constant = "#534f59",
     syntax_function = "#23638a",
     syntax_type = "#8d5f4b",
     syntax_keyword = "#784d96",
     syntax_namespace = "#96476f",
-    syntax_primary = "#514e57",
+    syntax_primary = "#534f59",
     syntax_property = "#96476f",
     syntax_punctuation = "#615a68",
     syntax_punctuation_bracket = "#615b67",
@@ -231,7 +231,7 @@ M.mira = complete_palette({
     -- Keep the lifted blue-violet canvas, but avoid a uniformly bright band of syntax.
     -- Neutral text leads, with calls, fields and secondary ink at lower luminance.
     bg = "#292938",
-    fg = "#cbcccf",
+    fg = "#c5c6c9",
     text = "#d5d7df",
     muted = "#a1a5b3",
     placeholder = "#635e6c",
@@ -305,7 +305,7 @@ M.mira = complete_palette({
     syntax_type = "#c6b48e",
     syntax_keyword = "#b29fce",
     syntax_namespace = "#c699a2",
-    syntax_primary = "#cbcccf",
+    syntax_primary = "#c5c6c9",
     syntax_property = "#c699a2",
     syntax_punctuation = "#9fa3b0",
     syntax_punctuation_bracket = "#9fa3b0",
@@ -328,12 +328,12 @@ M.mira = complete_palette({
 M.mesa = complete_palette({
     -- Nearly neutral violet-gray paper stays quieter and less tinted than Opal's lilac.
     -- Carry the cool undertone through raised surfaces instead of retaining clay-colored panels.
-    bg = "#f3f2f4",
-    fg = "#58515d",
+    bg = "#f2f1f3",
+    fg = "#535051",
     text = "#423d47",
     muted = "#5f5964",
     placeholder = "#817988",
-    active_line = "#f1eff3",
+    active_line = "#ecebef",
     line_number = "#766f7d",
     active_line_number = "#423d47",
     indent_guide = "#d3cbd5",
@@ -341,9 +341,9 @@ M.mesa = complete_palette({
     border_variant = "#c7bdc9",
     border_focused = "#2f6271",
     accent = "#2f6271",
-    surface = "#f1eff3",
+    surface = "#ecebef",
     surface_alt = "#e9e7ed",
-    element_hover = "#f1eff3",
+    element_hover = "#ecebef",
     element_active = "#e9e7ed",
     selection_bg = "#766878",
     selection_fg = "#fffaff",
@@ -403,7 +403,7 @@ M.mesa = complete_palette({
     syntax_type = "#7d521e",
     syntax_keyword = "#5f4a81",
     syntax_namespace = "#815071",
-    syntax_primary = "#524f50",
+    syntax_primary = "#535051",
     syntax_property = "#815071",
     syntax_punctuation = "#5f5965",
     syntax_punctuation_bracket = "#5f5964",
@@ -457,6 +457,11 @@ M.schemas = {
         suffix = "-mesa",
     },
 }
+
+-- Opal reserves its stronger lilac for the current row rather than the whole statusline.
+function M.statusline_bg(schema, colors)
+    return (schema == "opal" or colors == M.opal) and colors.surface or colors.surface_alt
+end
 
 function M.resolve(schema)
     schema = schema or "dusk"

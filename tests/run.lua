@@ -480,10 +480,10 @@ end)
 
 test("stable schema registry and light foundations are preserved", function()
     equal(table.concat(schema_names, ","), "dusk,opal,mira,mesa")
-    equal(palettes.opal.bg, "#f7f5fa")
+    equal(palettes.opal.bg, "#f4f2f7")
     equal(palettes.opal.surface, "#eeebf5")
-    equal(palettes.mesa.bg, "#f3f2f4")
-    equal(palettes.mesa.surface, "#f1eff3")
+    equal(palettes.mesa.bg, "#f2f1f3")
+    equal(palettes.mesa.surface, "#ecebef")
     for _, schema in ipairs({ "opal", "mesa" }) do
         local colors = palettes[schema]
         truthy(luminance(colors.bg) > luminance(colors.surface), schema .. " surface must recede from the canvas")
@@ -495,6 +495,7 @@ end)
 test("comments remain subordinate and shared syntax accents stay related", function()
     for _, schema in ipairs(schema_names) do
         local colors = palettes[schema]
+        equal(colors.fg, colors.syntax_primary, schema .. " terminal and editor share ordinary reading ink")
         local primary = contrast(colors.syntax_primary, colors.bg)
         equal(colors.syntax_doc_comment, colors.syntax_comment, schema .. " comment roles share quiet prose ink")
         for _, role in ipairs({ "syntax_comment", "syntax_doc_comment" }) do
@@ -532,6 +533,7 @@ end)
 test("Dusk balances warm syntax without dimming state or terminal inks", function()
     local dusk = palettes.dusk
 
+    equal(dusk.syntax_primary, "#c1bdd0", "Dusk soft lavender reading ink")
     equal(dusk.bg, "#232136", "Dusk retains its violet canvas")
     equal(dusk.syntax_type, "#cfb584", "Dusk muted amber types")
     equal(dusk.syntax_property, "#cc8796", "Dusk clearer rose-red fields")
@@ -551,16 +553,16 @@ end)
 test("Opal keeps porcelain syntax distinct from warning and success states", function()
     local opal = palettes.opal
 
-    equal(opal.bg, "#f7f5fa", "Opal retains its cool paper canvas")
-    equal(opal.surface, "#eeebf5", "Opal cursor-line tier separates from the airy canvas")
-    equal(opal.surface_alt, "#f1e7f9", "Opal deeper pink-lilac statusline tier stays distinct")
+    equal(opal.bg, "#f4f2f7", "Opal retains its cool paper canvas")
+    equal(opal.surface, "#eeebf5", "Opal quiet statusline separates from the canvas")
+    equal(opal.surface_alt, "#ede8f5", "Opal active rows use cool lilac")
     equal(opal.syntax_type, "#8d5f4b", "Opal deep apricot types avoid mustard gold and an extra blue family")
     equal(opal.syntax_keyword, "#784d96", "Opal retains vivid violet keywords beside warm types")
     truthy(opal.syntax_type ~= opal.syntax_keyword, "Opal types must not merge with keywords")
     truthy(opal.syntax_type ~= opal.syntax_function, "Opal types must not merge with calls")
     truthy(luminance(opal.bg) > luminance(opal.surface), "Opal raised surfaces stay below the canvas")
     truthy(luminance(opal.surface) > luminance(opal.surface_alt), "Opal raised layers retain their order")
-    equal(opal.active_line, opal.surface, "Opal cursor line follows its raised surface")
+    equal(opal.active_line, opal.element_active, "Opal cursor line matches the active list row")
     equal(opal.element_hover, opal.surface, "Opal hover follows its raised surface")
     equal(opal.element_active, opal.surface_alt, "Opal active rows retain the alternate surface")
     equal(opal.syntax_property, "#96476f", "Opal retains colorful berry fields beside the warm type family")
@@ -568,7 +570,7 @@ test("Opal keeps porcelain syntax distinct from warning and success states", fun
     equal(opal.syntax_boolean, "#8d513c", "Opal warm copper literals")
     equal(opal.syntax_punctuation_special, opal.syntax_boolean, "Opal copper special punctuation")
     equal(opal.syntax_string, "#2d6a60", "Opal sea-glass strings")
-    equal(opal.syntax_primary, "#514e57", "Opal retains neutral identifiers")
+    equal(opal.syntax_primary, "#534f59", "Opal retains neutral identifiers")
     equal(opal.syntax_function, "#23638a", "Opal clear blue calls balance berry and violet syntax")
     equal(opal.warn_bg, "#f3e3a6", "Opal warning surfaces keep the brighter yellow")
     equal(opal.warning, "#7e5500", "Opal warnings retain their amber ink")
@@ -587,7 +589,7 @@ test("Mira and Mesa preserve their editor-first design anchors", function()
     equal(mira.indent_guide, "#353847", "Mira decorative indent guides stay behind code")
     equal(mira.active_line, mira.surface, "Mira cursor line follows its raised surface")
     equal(mira.element_active, mira.surface_alt, "Mira active rows follow the alternate surface")
-    equal(mira.fg, "#cbcccf", "Mira low-chroma foreground avoids a blue cast and the earlier brighter ink")
+    equal(mira.fg, "#c5c6c9", "Mira low-chroma foreground avoids a blue cast and the earlier brighter ink")
     equal(mira.syntax_primary, mira.fg, "Mira identifiers follow the neutral foreground")
     equal(mira.text, "#d5d7df", "Mira UI text follows the softer foreground hierarchy")
     equal(mira.white, "#cac7d3", "Mira retains its independent ANSI white ink")
@@ -614,14 +616,14 @@ test("Mira and Mesa preserve their editor-first design anchors", function()
     -- Delta retains ANSI syntax inks on its added and emphasized deleted surfaces.
     truthy(contrast(mira.red, mira.diff_add_bg) >= 4.5, "Mira ANSI red on Delta additions")
     truthy(contrast(mira.white, mira.diff_delete_emphasis) >= 4.5, "Mira ANSI white on Delta deletions")
-    equal(mesa.bg, "#f3f2f4", "Mesa nearly neutral paper has a faint violet undertone, not warm beige")
-    equal(mesa.surface, "#f1eff3", "Mesa raised surface follows its cool paper")
+    equal(mesa.bg, "#f2f1f3", "Mesa nearly neutral paper has a faint violet undertone, not warm beige")
+    equal(mesa.surface, "#ecebef", "Mesa raised surface follows its cool paper")
     equal(mesa.surface_alt, "#e9e7ed", "Mesa violet-gray active surface retains readable comment contrast")
     equal(mesa.element_hover, mesa.surface, "Mesa hover follows its cool raised surface")
     equal(mesa.element_active, mesa.surface_alt, "Mesa active rows follow the stronger cool surface")
     equal(mesa.active_line, mesa.surface, "Mesa cursor line follows its raised surface")
     equal(mesa.selection_bg, "#766878", "Mesa retains its independent selection surface")
-    equal(mesa.syntax_primary, "#524f50", "Mesa retains its restrained neutral ink")
+    equal(mesa.syntax_primary, "#535051", "Mesa retains its restrained neutral ink")
     equal(mesa.syntax_type, "#7d521e", "Mesa retains warm mineral types")
     equal(mesa.syntax_function, "#3c5e76", "Mesa petrol-blue calls balance the local ochre type accent")
     equal(mesa.syntax_keyword, "#5f4a81", "Mesa deeper violet keywords counter ochre")
@@ -1436,7 +1438,7 @@ test("generated extras are current and machine-readable", function()
 
     local generated_diff_contracts = {
         ["extras/lazygit/flume-dusk.yml"] = {
-            'inactiveViewSelectedLineBgColor: ["' .. palette.active_line .. '"]',
+            'inactiveViewSelectedLineBgColor: ["' .. palette.surface .. '"]',
             'unstagedChangesColor: ["' .. palette.diff_delete .. '"]',
             '--minus-style="syntax ' .. palette.diff_delete_bg .. '"',
             '--minus-emph-style="syntax ul ' .. palette.diff_delete_emphasis .. '"',

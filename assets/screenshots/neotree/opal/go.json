@@ -33,7 +33,7 @@
   },
   "fixture_sha256": "525d58b073e9328e14190894f9f0a5e4207097fc8a8f464649dea437852822c5",
   "highlighting": "treesitter",
-  "image_sha256": "1d7ee6d5dd7a34e1200b4ab5ffdad593bbd72cdd11ba2364dc8de552a7daeae8",
+  "image_sha256": "83a65041de4234dd1ddb0351f72b00fbdced5a607ece37f83f22d16284649aec",
   "integration_inputs": {
     "tests/snapshots/fixtures/neotree-repository.sh": "837d25e3a68e3d2404b6e0d0555e6bac7f3b5c140e9120e03bdd2767843b0526",
     "tests/snapshots/fixtures/neotree.lua": "ca33bcda61430577006d605a6bba0677def6bca8974351d0f414c9083f1eb84b"
@@ -52,5 +52,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "opal",
-  "theme_inputs_sha256": "5cdfdba6b3912be20e0e55b900f23bb9083cac3c5295cd0e9b1365bdf676a4e1"
+  "theme_inputs_sha256": "1dfe5b66489c22b4ca8868c7233ce038fe60383f4cd202847f1776c47ff1e8f3"
 }

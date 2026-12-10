@@ -417,7 +417,7 @@ function renderers.pi(schema)
     "text": "fg",
     "thinkingText": "muted",
 
-    "selectedBg": "surfaceAlt",
+    "selectedBg": "elementActive",
     "userMessageBg": "surface",
     "userMessageText": "fg",
     "customMessageBg": "surface",
@@ -546,7 +546,7 @@ git:
         palette.match,
         palette.muted,
         palette.element_active,
-        palette.active_line,
+        palette.surface,
         palette.element_active,
         palette.syntax_keyword,
         palette.warn_bg,
@@ -581,7 +581,7 @@ function renderers.fish(schema)
         lines[#lines + 1] = "set -g " .. name .. " " .. value .. (options and " " .. options or "")
     end
     local selection = "--background=" .. palette.selection_bg:sub(2)
-    color("fish_color_normal", "text")
+    color("fish_color_normal", "fg")
     color("fish_color_command", "syntax_function")
     color("fish_color_builtin", "syntax_function")
     color("fish_color_function", "syntax_function")

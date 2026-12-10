@@ -68,7 +68,7 @@ class IntegrationReviewTests(unittest.TestCase):
         self.assertEqual(
             lsd["permission.no-access (LSD host)"].foreground, "#615a68"
         )
-        self.assertEqual(lsd["user (LSD host)"].foreground, "#514e57")
+        self.assertEqual(lsd["user (LSD host)"].foreground, "#534f59")
 
     def test_lazygit_selected_foreground_is_measured_instead_of_assumed(self):
         artifact = review.artifact

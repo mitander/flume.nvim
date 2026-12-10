@@ -7,15 +7,15 @@ gui:
     optionsTextColor: ["#a6a2bb"]
     selectedLineFgColor: ["default"]
     selectedLineBgColor: ["#2f2c40"]
-    inactiveViewSelectedLineBgColor: ["#2a273f"]
+    inactiveViewSelectedLineBgColor: ["#262938"]
     cherryPickedCommitBgColor: ["#2f2c40"]
     cherryPickedCommitFgColor: ["#b391d6"]
     markedBaseCommitBgColor: ["#3b3429"]
     markedBaseCommitFgColor: ["#b391d6"]
     unstagedChangesColor: ["#f08692"]
-    defaultFgColor: ["#c9c5d9"]
+    defaultFgColor: ["#c1bdd0"]
     authorColors:
-      "*": "#c9c5d9"
+      "*": "#c1bdd0"
     branchColorPatterns:
       ".*": "#7dacbb"
 git:

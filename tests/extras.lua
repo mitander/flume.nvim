@@ -318,6 +318,7 @@ function M.register(test, equal, truthy)
                 end
             end
             equal(vim.tbl_count(values), 31, schema .. " Fish variable count")
+            equal(values.fish_color_normal, colors.fg:sub(2), schema .. " ordinary Fish and terminal text match")
             for _, variant in ipairs({ "", "secondary_" }) do
                 local prefix = "fish_pager_color_" .. variant
                 equal(values[prefix .. "background"], "--background=normal", schema .. " transparent pager")
@@ -578,6 +579,7 @@ function M.register(test, equal, truthy)
             equal(pi.vars.bg, colors.bg, schema .. " Pi background")
             equal(pi.vars.diffAdd, colors.diff_add, schema .. " Pi added color")
             equal(pi.colors.syntaxVariable, "fg", schema .. " Pi neutral variables")
+            equal(pi.colors.selectedBg, "elementActive", schema .. " Pi current row follows other pickers")
             equal(pi.colors.toolPendingBg, "surfaceAlt", schema .. " Pi neutral pending panel")
             equal(pi.colors.toolSuccessBg, "surface", schema .. " Pi neutral successful panel")
             equal(pi.vars[pi.colors.toolSuccessBg], colors.surface, schema .. " Pi success surface")
