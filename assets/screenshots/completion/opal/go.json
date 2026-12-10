@@ -55,5 +55,5 @@
     "version": "golang.org/x/tools/gopls v0.16.2"
   },
   "server_executable_sha256": "f1c4ff615da01bbb205dfa406e5498503fff7ed775f0ad968e7dd7b99a1a25f9",
-  "theme_inputs_sha256": "26112f7502f722e85f5590909e69f689bad0c02ce43d95ed9aec09180a422440"
+  "theme_inputs_sha256": "5cdfdba6b3912be20e0e55b900f23bb9083cac3c5295cd0e9b1365bdf676a4e1"
 }

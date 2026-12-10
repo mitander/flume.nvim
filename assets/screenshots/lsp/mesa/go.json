@@ -63,6 +63,6 @@
     "version": "golang.org/x/tools/gopls v0.16.2"
   },
   "server_executable_sha256": "f1c4ff615da01bbb205dfa406e5498503fff7ed775f0ad968e7dd7b99a1a25f9",
-  "theme_inputs_sha256": "d3b64c8a6e2ac259fd2eb2b7ae11eccf773619d2c9863f43aa6ad889edccc504",
+  "theme_inputs_sha256": "a212d0bbe014841dc863c057f81c6e16d2754e1cd7b5f0ee0c6fff9eb8f2a75f",
   "workspace": "/tmp/flume-lsp-go"
 }

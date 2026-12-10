@@ -1485,9 +1485,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -1526,7 +1528,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "efdb495d0f9148ea6a6d57de0e4f0f3ac3dbc53f4e9ec61f22f85c281a43dea7",
-      "sidecar_sha256": "eb585efa47446ae496b0d177e90c13dc7b0185cfde3507a65d6e81204c2a957e"
+      "sidecar_sha256": "f7e15af5e79f2fd975a1e95fce10d7a7d821cdf0ea4ad508511d25b6ee91011f"
     },
     "neovim-completion-go-mesa": {
       "destination": "assets/screenshots/completion/mesa/go.png",
@@ -1600,9 +1602,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -1641,7 +1645,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "80fab1327e1c3c6f512d34790f7cb94dcb1ecdc59740fa71c225d28b084835b2",
-      "sidecar_sha256": "e73b06d98d6be622ea1194836b4ea65db59ea812fabbfbc6db90c4a5547052a5"
+      "sidecar_sha256": "4e9ee2d121c48abea9fbc2396d7b4f60c51f1ec8919b81593d5c51f185908199"
     },
     "neovim-completion-go-mira": {
       "destination": "assets/screenshots/completion/mira/go.png",
@@ -1715,9 +1719,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -1756,7 +1762,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "85a47af3f33bf9b1180bf97bcf012b4de16fcae59a65311cc530cbe262e5eb21",
-      "sidecar_sha256": "6eeba25a0a4b205fefe1f532ba3658bc84e6ad48fe403f3635047b965e873297"
+      "sidecar_sha256": "c6c9a342adceebabac2e506f3fa98f653b536813607367d48cbc5d54b7ebea4a"
     },
     "neovim-completion-go-opal": {
       "destination": "assets/screenshots/completion/opal/go.png",
@@ -1830,9 +1836,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -1871,7 +1879,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "949a1f27a4984d7de6b8bc669e85f6a9ade3d8595806dc5b7ae16d23f589566b",
-      "sidecar_sha256": "0812c4ecc06a6caf363fbc3e1c9008b83f56b24683df69ec45d17fcd0ef029c8"
+      "sidecar_sha256": "02f6c0d7a844e12248e14bb88b1b57ad8208b2ab38b8bffe15c1c772e2bdc3be"
     },
     "neovim-elixir-dusk": {
       "destination": "assets/screenshots/dusk/elixir.png",
@@ -1945,9 +1953,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -1986,7 +1996,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8c4ffaa7ed44a79e6b063c8f91d6e4cbfeddec40aba11ea37c1fbea8d6d0e8e9",
-      "sidecar_sha256": "9edbf99bb1ea4443ff8d240b9e6f75d768ca57d594d3a9595918802209242465"
+      "sidecar_sha256": "1327e808df7bcd267ed4cef96fb8baa7028d03e52fee30aa748cf208bdadad1c"
     },
     "neovim-elixir-mesa": {
       "destination": "assets/screenshots/mesa/elixir.png",
@@ -2060,9 +2070,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2101,7 +2113,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "7a0dad246e1cae2bfe81b3045c047d6a9a1727e8138e740daa1837650e616521",
-      "sidecar_sha256": "c064c2d391d0ea83a6ccb23fd959f28a8a49e098be821792131252518702cb33"
+      "sidecar_sha256": "16a9159fcf11eec1b267e828e79b5f8b24bf9ea163f5ca65aa7fc452f999ba86"
     },
     "neovim-elixir-mira": {
       "destination": "assets/screenshots/mira/elixir.png",
@@ -2175,9 +2187,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2216,7 +2230,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "f2e83fccdcc2e3bfdc1a7a4cf9be918f4971c7efeb9890427a3d8899376a3806",
-      "sidecar_sha256": "b709c3047128b1fc02d55d682570e0f8d285c8b8fc0298777f008ff72b82938c"
+      "sidecar_sha256": "9ec7756482dd89821d6fab3674d7bf37b8b4aa404f3ae1d5226b1d09a2971e4a"
     },
     "neovim-elixir-opal": {
       "destination": "assets/screenshots/opal/elixir.png",
@@ -2290,9 +2304,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2331,7 +2347,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "9783fd380f87d555a149a7cb328c7f2a87a3132da1ca8fa3ae911a3465d38ab1",
-      "sidecar_sha256": "30ba48b403ad6142a9d40297c6eaa8b2acaf1156cc4c8e54ca2ce5327db627ed"
+      "sidecar_sha256": "82e8af6291dbdd5c0581aad2a84ff521315361531421381f2596a49cb767698d"
     },
     "neovim-go-dusk": {
       "destination": "assets/screenshots/dusk/go.png",
@@ -2405,9 +2421,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2446,7 +2464,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "0dd541c3b41779becaca578c7f5524ff46fe92de457f9d1274db95c596e1535d",
-      "sidecar_sha256": "149d029448e080e308d3ee53e817661f08ad27009d3283fbffd0d2813526b015"
+      "sidecar_sha256": "c2151cd68a8655c209d345d447f3674e1eaa9eae57c0ad0fce2010fefd5ab687"
     },
     "neovim-go-mesa": {
       "destination": "assets/screenshots/mesa/go.png",
@@ -2520,9 +2538,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2561,7 +2581,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "d8b19599cc3d71c313309535127a6c6f6aebee32c48d30fa393d1f404331bb77",
-      "sidecar_sha256": "da85e651b1e7f0c58f45a62abd5a4b878271f81387396540b5db95b0e7b91a1f"
+      "sidecar_sha256": "e2b4e2369dea1d4ac924d503786f895f2947b793388e924f55236755168f452d"
     },
     "neovim-go-mira": {
       "destination": "assets/screenshots/mira/go.png",
@@ -2635,9 +2655,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2676,7 +2698,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "9fa3f5de7bb135bb117578876e8747f8254b635f735ab194dc6fb6a6dd818cca",
-      "sidecar_sha256": "93f222738813c1dd8f4762157c18fb08001d0ec987f76a738ac4310956e8717a"
+      "sidecar_sha256": "9bde2899a8976b9a2dbeb09a686bc9cbbaf8c78ebd2bbe36d327a12c7dab6338"
     },
     "neovim-go-opal": {
       "destination": "assets/screenshots/opal/go.png",
@@ -2750,9 +2772,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2791,7 +2815,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "4ad09b90df2a326e0762d23db7dde557ff53c22b0793211277ea99049641f144",
-      "sidecar_sha256": "cad367edac3d6436f4e7c4f289a9c93c91f298c65146b90c42aff7662644ee67"
+      "sidecar_sha256": "0f2b469195e210c1b1f3de928df1ba8d603dd86616fb52e4f7233668ce58ef04"
     },
     "neovim-lsp-go-dusk": {
       "destination": "assets/screenshots/lsp/dusk/go.png",
@@ -2865,9 +2889,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -2906,7 +2932,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8e495e96f903d750f6593d8fbd28a43fabefe1a4dd0f7ae8a09addcac4da639e",
-      "sidecar_sha256": "62ecaf982cb09878bfcae37838eb1dfdfc72a7c717f93ecc67d3b29a2b14d1de"
+      "sidecar_sha256": "f2934a9169d6916682de9ad5c27c217fc8c1060bb10db17da0cdfda02253cc7a"
     },
     "neovim-lsp-go-mesa": {
       "destination": "assets/screenshots/lsp/mesa/go.png",
@@ -2980,9 +3006,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3021,7 +3049,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "f11ea72d40fac15bc9a9685082130ac85dd118345b8dcbda8f2a7a3e63627f71",
-      "sidecar_sha256": "1f79dc92dde79b9afb71abbe1e19df6f2ca181cd1e81c32eaf8a66f9658511aa"
+      "sidecar_sha256": "73c4a19db484d7068cbef63da4211cc15fa7f301e2e622c8e5fa7b58b6edf0d1"
     },
     "neovim-lsp-go-mira": {
       "destination": "assets/screenshots/lsp/mira/go.png",
@@ -3095,9 +3123,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3136,7 +3166,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "6274c8d013812609debe33561031a612e5849dc745015e2e4b2291060342e9e3",
-      "sidecar_sha256": "6750328f96272a124523b12cb6564f6a56734152c5f6d7a03707e5e2cff81320"
+      "sidecar_sha256": "ac638c5a1f122f7d5aed105b194cddc97429a09249912ae98a23105d476db109"
     },
     "neovim-lsp-go-opal": {
       "destination": "assets/screenshots/lsp/opal/go.png",
@@ -3210,9 +3240,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3251,7 +3283,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8ff8705f882a94da820b1f17f31437069a290bf10b6ab58fd234856e3777c1d8",
-      "sidecar_sha256": "695b70744819c24c479c4cf6bda5a18936dbe5a41f258d37158f3f60b1e3b800"
+      "sidecar_sha256": "2ecf2cde9b437587321ae434366fe86fb6bf2f8874e68b1b61572b51660011a4"
     },
     "neovim-lsp-zig-dusk": {
       "destination": "assets/screenshots/lsp/dusk/zig.png",
@@ -3325,9 +3357,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3366,7 +3400,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "2ad769430408828b7aebd8012f37b90ea951b908e6fff2e2f9bb8672e9c8d6d0",
-      "sidecar_sha256": "0984a453391292cdcbb5a504cdca712aba092251f3bb619b350f0bef968a4999"
+      "sidecar_sha256": "84a928f388982aed17954e9056a4fb9d0803b13dbd5745b4d031c0b72ec0a6f0"
     },
     "neovim-lsp-zig-mesa": {
       "destination": "assets/screenshots/lsp/mesa/zig.png",
@@ -3440,9 +3474,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3481,7 +3517,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "5ca20db719d5a18a0e02cbda92281e7bb1a4f7c49741d5460f639825b79f91a8",
-      "sidecar_sha256": "3f219194e3633e8b790b4092ec60343af4f0d6a68f98d845994690618f7b0924"
+      "sidecar_sha256": "4c69aaac8e345fef4411b11b32f02ce6a34008eea9f766ffc1b5305fef08daec"
     },
     "neovim-lsp-zig-mira": {
       "destination": "assets/screenshots/lsp/mira/zig.png",
@@ -3555,9 +3591,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3596,7 +3634,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a03e6d73a6549c10e9e20d2382594a3c36bb50a62f24d3f54aa0635a8c1dccf9",
-      "sidecar_sha256": "5fc163049a0ceda120adc71b5e079c4fd741cee9618febfabc1e18de34d7fae7"
+      "sidecar_sha256": "3980a4dedbe69329ed498634dbed8994773eb39abdf61d08c52b7cc1c1b830d4"
     },
     "neovim-lsp-zig-opal": {
       "destination": "assets/screenshots/lsp/opal/zig.png",
@@ -3670,9 +3708,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3711,7 +3751,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "db38f711c029446a0ec256b7d9c4e697ac48208fc8a8b7060f0c3f8fbdaadd0a",
-      "sidecar_sha256": "1f6a4d1c66a10b91010a9d9efe26646a3d43e0411e5cf18f3d523e4898cc758b"
+      "sidecar_sha256": "a94b0b4b330b3f1f5f10a8d9989a6deec5e70db718e3981ab1094fd4612922b3"
     },
     "neovim-lualine-dusk": {
       "destination": "assets/screenshots/lualine/dusk/go.png",
@@ -3785,9 +3825,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3826,7 +3868,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c7bb6ad207ede06355e32197cde65403528e5860ffbb0f5894be2aa55539c4b6",
-      "sidecar_sha256": "a64b020bb58e52474434f2d45cb41d6f97cb462cc5ecc5d11ab8d62ef9880314"
+      "sidecar_sha256": "aa913a87e2f8181d3240f5639c1e8172a9ed75491c7a38d79e26ca4b52592823"
     },
     "neovim-lualine-mesa": {
       "destination": "assets/screenshots/lualine/mesa/go.png",
@@ -3900,9 +3942,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -3941,7 +3985,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "0de1e61a3a5b3202296e98ef30bc72ffecc3a93569a16c891284ff54555ad19c",
-      "sidecar_sha256": "e63b6c0aff82a0dad28ce70d952be13c467e532a8a9bf28fae9d62238ae77ad1"
+      "sidecar_sha256": "f64f243fbeaa68eae503464ab25fa10845c0710e197c4386f0229897349456aa"
     },
     "neovim-lualine-mira": {
       "destination": "assets/screenshots/lualine/mira/go.png",
@@ -4015,9 +4059,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4056,7 +4102,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "de3009f8c7d350b0783f977bab4c81987be6f57e7c7eb0b70273f05f115b0af0",
-      "sidecar_sha256": "aeddd0774aafc95db4e4ffd3f956d7790a55f2c317ce93bc92b54499038001b2"
+      "sidecar_sha256": "5d50ac884ef8cf946a333e83a883e035941c30ec3cc36cf6bf28488796437e82"
     },
     "neovim-lualine-opal": {
       "destination": "assets/screenshots/lualine/opal/go.png",
@@ -4130,9 +4176,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4171,7 +4219,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "48853ceaa7c1e81fd666dc4c5e11921a88fdb57cfabdb29592fd1b0e55d9b82b",
-      "sidecar_sha256": "08c896670f0028d62cf906df604242c7efc6438806b3dd1dad595a4d5cca3604"
+      "sidecar_sha256": "0a3444eb5a45799629597ef2c3f8a8442abe8be84ed76ced2a00e18b26a5aae0"
     },
     "neovim-neotree-dusk": {
       "destination": "assets/screenshots/neotree/dusk/go.png",
@@ -4245,9 +4293,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4286,7 +4336,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "f68e1e7537b95caa80e683e8d81eb7e570f7517a0687a95d4985eb14353ab579",
-      "sidecar_sha256": "d2f99597358537b0cca00aa5d8503a6ba711f651b1b4e05a78a21eed62d50625"
+      "sidecar_sha256": "864c386a678d8a8c71bde68ee6adb316c9e6e8b5bb6c5ca112c4cc5553414c15"
     },
     "neovim-neotree-mesa": {
       "destination": "assets/screenshots/neotree/mesa/go.png",
@@ -4360,9 +4410,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4401,7 +4453,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "72befb74849fab56e9a17c834ffcd3800a35fa52d27faea08b6bb1f7e64d546a",
-      "sidecar_sha256": "06da5010dbbda7e74d8ee14b817ad0c0e53a04617523b0b0bab151586d8a2890"
+      "sidecar_sha256": "c8368f8c0462abf2024f19ada3c5eb6f5f1793ff45418cd04a9545835fdbb3d0"
     },
     "neovim-neotree-mira": {
       "destination": "assets/screenshots/neotree/mira/go.png",
@@ -4475,9 +4527,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4516,7 +4570,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "2c209884c974ebcade2f5fb181144dc893afaa18267bdb24212109d3c0718f23",
-      "sidecar_sha256": "cee37fe5791b337f7244556f8de9488a595296c78b59bb5861b42b738169ddc6"
+      "sidecar_sha256": "54be00096feb16d543d58d23eb7a5bbaeca6501681dd8e101ba1807f100d9518"
     },
     "neovim-neotree-opal": {
       "destination": "assets/screenshots/neotree/opal/go.png",
@@ -4590,9 +4644,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4631,7 +4687,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "1d7ee6d5dd7a34e1200b4ab5ffdad593bbd72cdd11ba2364dc8de552a7daeae8",
-      "sidecar_sha256": "8c7f0820f3f578bd90fd09b689f3b91b8f1308e6b0260755044017e7a4113e72"
+      "sidecar_sha256": "e56706b4efbc82ee971cd3283f4d9f88af87aa9df88f28f5ee7545ee9a3290ca"
     },
     "neovim-python-dusk": {
       "destination": "assets/screenshots/dusk/python.png",
@@ -4705,9 +4761,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4746,7 +4804,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a9c82c901e1edd179c74acc9a7f8804f73bb27d33bc8fd60e8bb07f0f8e75aaf",
-      "sidecar_sha256": "83b7743785419c3b20bb117babf525578239f44e1a9f2aee72db7057db03406e"
+      "sidecar_sha256": "21e597d10de42c6dfebf80380568f380c75defd5ce10ffe8e0341c431fe92fd2"
     },
     "neovim-python-mesa": {
       "destination": "assets/screenshots/mesa/python.png",
@@ -4820,9 +4878,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4861,7 +4921,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "25293b56fe6146d7e816e2225c74ee838f98151ba6eb435f07f368810571b6b3",
-      "sidecar_sha256": "0b0f8de7d1020c87fa6619caa2693a91f35c829d47c68f98911833e1aaa28b8a"
+      "sidecar_sha256": "367001b1ac8f668a803da2092a894a2e12e252f81a4be8dad933d9e736d4cd01"
     },
     "neovim-python-mira": {
       "destination": "assets/screenshots/mira/python.png",
@@ -4935,9 +4995,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -4976,7 +5038,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "5200bc0b032c99f5b62668dfc132dcf2b4cd9aa0b178490eeb549a390c767f57",
-      "sidecar_sha256": "b7127a94c09ba606ee05880162f30a7d391815cc01ac41f53bf39d116efc6148"
+      "sidecar_sha256": "1924032cec30c30534f9119cf8ac080d9bd8d7ff700ac6531187b14b18dde438"
     },
     "neovim-python-opal": {
       "destination": "assets/screenshots/opal/python.png",
@@ -5050,9 +5112,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5091,7 +5155,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "6136ec6017f816af11c1c4b5e176b1f9fda1a535550833f0445d7fd479e45a36",
-      "sidecar_sha256": "adbe42f3e25c2ba76a87af4008b7c0ae9ccc7c969db72c2d168b837d41c5fc24"
+      "sidecar_sha256": "422566940bfdd58767e3c78f66935bcb8bb30658692d79b29b496fd324dc2690"
     },
     "neovim-rust-dusk": {
       "destination": "assets/screenshots/dusk/rust.png",
@@ -5165,9 +5229,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5206,7 +5272,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "a231684c78b2ed31b3d54f1158bbd9b4db7c28be9f4f057a6455f50a9fd8a0a5",
-      "sidecar_sha256": "0aa1dfc84dd2108eb3b2bd27f2353c6a7e2c26fe0216e3f8e977bfb2cb581f69"
+      "sidecar_sha256": "69b9f5ae8e1ce6afc2b053d8ca21db4fe97e9001c5d9425c8d989b327f6ca021"
     },
     "neovim-rust-mesa": {
       "destination": "assets/screenshots/mesa/rust.png",
@@ -5280,9 +5346,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5321,7 +5389,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "8e81c6d23a134229715c135f67cc2ed74bd217d157327833cb184bf3a61b8a8f",
-      "sidecar_sha256": "4a549867d2054a02bb8c692fd8b90cc483987182536728c74734f04a1efc9ab9"
+      "sidecar_sha256": "4cb7657cc9d7704eb631201868dee4170843fed39a45244092bbf2641caa4e71"
     },
     "neovim-rust-mira": {
       "destination": "assets/screenshots/mira/rust.png",
@@ -5395,9 +5463,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5436,7 +5506,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "ff484d86f7d60b70ecb1238121d56b1f81a4445baf1024b331728c86d1d68d19",
-      "sidecar_sha256": "f0a30fbff5475dd722e81523eaf6dedc46d0c2c189d1b46045a26c8e24b617f9"
+      "sidecar_sha256": "567a788946f2b69f364fbb0f22d6347c3ad6205243c7d6196704cd7b6b8fa6d6"
     },
     "neovim-rust-opal": {
       "destination": "assets/screenshots/opal/rust.png",
@@ -5510,9 +5580,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5551,7 +5623,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "5edcdabb8a841c04c7f79fefbb5fb167dd1b891c681554c43472c4674c72d566",
-      "sidecar_sha256": "7d68d7368378225ead1cd1e3207143676da6f66ebcda9746ed56fe3d88876f3b"
+      "sidecar_sha256": "19a0f5351a605fcba15e0afc77a279a7dd7b5b2f9cc54825bd94da215f7dbb60"
     },
     "neovim-selection-go-dusk": {
       "destination": "assets/screenshots/selection/dusk/go.png",
@@ -5625,9 +5697,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5666,7 +5740,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c5023cb6f665d710d07f30e2c2f6b2eb03da3227f15dff5109daf754d98e0067",
-      "sidecar_sha256": "d8d8c5e0ba9390810041d6f61b948133d1d99773c1c2382c56a62cece22c1d5d"
+      "sidecar_sha256": "8918c2c4781f4e98769b315febc660a859f5b3380a7bed201b40368beb227213"
     },
     "neovim-selection-go-mesa": {
       "destination": "assets/screenshots/selection/mesa/go.png",
@@ -5740,9 +5814,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5781,7 +5857,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "2f2696721a00eb9dfbc5befd16b4a6f9ade6541593e5bceec08a421f3300f4da",
-      "sidecar_sha256": "25f2dc9468ef3c18630ef35680ff09fae909a6b68df74fb9899f9c243416475e"
+      "sidecar_sha256": "fe9db6819caa99992df104d1019e70147c77f248d2adbdaa252624a79cfd9aa0"
     },
     "neovim-selection-go-mira": {
       "destination": "assets/screenshots/selection/mira/go.png",
@@ -5855,9 +5931,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -5896,7 +5974,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "b6eb0e18d183b4f8d9b8605adda723bee6c9b6a4fa2a164e8179d9d81b225f7a",
-      "sidecar_sha256": "826a0f3b0812d98ed646ce90533c1d3f3401084479071b3678e1d9b71e675c81"
+      "sidecar_sha256": "784debca6a955d24f9763d324f0cebcc21babba0b78b191d6ace16aa0d252d9b"
     },
     "neovim-selection-go-opal": {
       "destination": "assets/screenshots/selection/opal/go.png",
@@ -5970,9 +6048,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6011,7 +6091,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "7420f78afc546bed51463beef608b89293657e274a416170271a0377989632d9",
-      "sidecar_sha256": "fedbee897e1f931c9568f24f37b9a5a6c535c83654b28b15e0619a5452682caa"
+      "sidecar_sha256": "e3eea29e754845a9a7db1cee3191ef130b376a989184f2f83e145915ffe05f06"
     },
     "neovim-toml-dusk": {
       "destination": "assets/screenshots/dusk/toml.png",
@@ -6085,9 +6165,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6126,7 +6208,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "71f961179c198dc9059591c6988ad0c93b1a994e30539d99ad53936acc4b355b",
-      "sidecar_sha256": "fa4b486f8d6a18943f3cfd9b5646288128c7967283afe99bb0c63da1e158594d"
+      "sidecar_sha256": "41d9247e1719c068e032b8f0c33dd42ae5955b10efdad758af555e4f6073b885"
     },
     "neovim-toml-mesa": {
       "destination": "assets/screenshots/mesa/toml.png",
@@ -6200,9 +6282,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6241,7 +6325,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "93e4795aec8a9ac813b725b32a6ec481e21b1cd613d9dbe58ace29055e67b2af",
-      "sidecar_sha256": "b5474118948ec0cef2c29eb36a8c3d5ca5f1a8568e972c7ccf349399687f1e14"
+      "sidecar_sha256": "2c93e5433fa13c0a0b4007d57092b11bab10de91834f8341fbdf085f86c9bd0f"
     },
     "neovim-toml-mira": {
       "destination": "assets/screenshots/mira/toml.png",
@@ -6315,9 +6399,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6356,7 +6442,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "55a60c6ee5993b1e7718121add9692598c3f1a7005d4d93681f22d2640682161",
-      "sidecar_sha256": "7137319633f91e741d40d48ce175a54eecae0bbb0ad97a85a9ac3c093ee370d1"
+      "sidecar_sha256": "c93c879b8f245df7b721dd4f06b4f3e7ed2b9d489b8f7dda171ab6f843cbe3bd"
     },
     "neovim-toml-opal": {
       "destination": "assets/screenshots/opal/toml.png",
@@ -6430,9 +6516,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6471,7 +6559,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "b17de920f236eca34b25cddb18a942eebbb927fae6b03ba1756820a058c0f55a",
-      "sidecar_sha256": "e9824d65a977bca7ece17d151a5ee0f365909eae9e8e71a9ac223ec04c9af5a4"
+      "sidecar_sha256": "17b7068f329cf9b7f8f98ad581331a4e7e9ae7607e5850e6925b8e6a24bc749f"
     },
     "neovim-tsx-dusk": {
       "destination": "assets/screenshots/dusk/tsx.png",
@@ -6545,9 +6633,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6586,7 +6676,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "7986db526bc1aaa4c9c73eeb25707378b7d74d83c493b2db4b90ef0ec71ee143",
-      "sidecar_sha256": "80649aaa050e54a743ecac422628c33c5f19b190dfa22461e18945ce9ec7e17c"
+      "sidecar_sha256": "466fea149bfbedfd77243e915b4e255e58106744ea96ac908e6af18b1a5fce02"
     },
     "neovim-tsx-mesa": {
       "destination": "assets/screenshots/mesa/tsx.png",
@@ -6660,9 +6750,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6701,7 +6793,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "76a47eb9701d8f57de33c5925310ae7915b5d2f084e5f4ed20e5af1b710058e3",
-      "sidecar_sha256": "51bb674eab04b05641a40a39aa5db77538550a8c4104ac3760edff49993c1b50"
+      "sidecar_sha256": "23afb8428786b8eaff2d598e2598b972b2ffc61c293987e08d98dff94e196222"
     },
     "neovim-tsx-mira": {
       "destination": "assets/screenshots/mira/tsx.png",
@@ -6775,9 +6867,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6816,7 +6910,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "c67acc542b6df32484f9b2db909bc8f229871badb7bb00fdac9aa30e0339503c",
-      "sidecar_sha256": "8f3825f9c9976fb5085cd703c344712024872b54e9ca3d5f48428db1f5c51bf4"
+      "sidecar_sha256": "b013738d4af3a163145aeefdf97001559f008be6d9ed0fb46644b0b58f2d92c8"
     },
     "neovim-tsx-opal": {
       "destination": "assets/screenshots/opal/tsx.png",
@@ -6890,9 +6984,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -6931,7 +7027,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "4650475e9b184e772bea79a6b4476613fea95c8234c26bdf4ecafc9133fc59bb",
-      "sidecar_sha256": "312b12ffb96750dde31caa4a0978b9679d9bb6a24b22bc0ac97d773203a9535e"
+      "sidecar_sha256": "774d75d0e08d7ec923fdede0d5f204f97df9540f308be640c5bf75a3abeacf43"
     },
     "neovim-zig-dusk": {
       "destination": "assets/screenshots/dusk/zig.png",
@@ -7005,9 +7101,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -7046,7 +7144,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "369b9c6da063751ef9440c22525890c75b1be80cae9999b1f36959f18c6affff",
-      "sidecar_sha256": "7b796b258ee28b588bab638b6415bbb0b26aba08bd99934a7bc13dc0c76b2cdd"
+      "sidecar_sha256": "e689427fc818100a92ec8994fbf2821474f67550602ca258f79f529cf30b8c14"
     },
     "neovim-zig-mesa": {
       "destination": "assets/screenshots/mesa/zig.png",
@@ -7120,9 +7218,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -7161,7 +7261,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "d70e32828955f2d45888aca2e3f987bfb223bc887de87903de60733bb9febe1a",
-      "sidecar_sha256": "07d1786904b8d40019cf2d7801e0fb0c3e7170b5d42d5eff37be5c9ec25263b0"
+      "sidecar_sha256": "18af2018c46f9ce20014a6b0fb0758cf802c10ab25e4a22127908fcfc90c1e09"
     },
     "neovim-zig-mira": {
       "destination": "assets/screenshots/mira/zig.png",
@@ -7235,9 +7335,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -7276,7 +7378,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "34d447588971c5f30dfcd713dedfbab6f6cf676e903eea41fd842b6b0a1dc00e",
-      "sidecar_sha256": "82a143b29e10c1c78a216334f7061549ecb2c1cc60de301d5db02bb46d975441"
+      "sidecar_sha256": "fb2f92f73fa13a2c01e40831ceffe3a031763ac5c85d36dc825fed3d9a561fb1"
     },
     "neovim-zig-opal": {
       "destination": "assets/screenshots/opal/zig.png",
@@ -7350,9 +7452,11 @@
         "lua/flume/commands.lua": "f36231628d40eba3eec9b9fb8f16b538d1746db4b61170bf1bbf383c10e4e4d3",
         "lua/flume/compiler.lua": "b63c8e098f27f878f2526ae225a1c45c74dcb38e1a2aa504caa72b4fb7c91167",
         "lua/flume/dev.lua": "71db508385d538c8e26878ef1fe911d4398d9529cd53dcd18b4a6e94616ac749",
+        "lua/flume/devicon_roles.lua": "433a4a6e3ebbab920f47329ae3804cf58938c22f95d28a4d243f67b449d59b9c",
+        "lua/flume/devicons.lua": "8973793edd272f7b268d37034f3d70fa8e2ef2f17bd60927085a411a146a226c",
         "lua/flume/extras.lua": "9fa7d84080063aa229a5f64febbd23ca651e850cfc362a06aebf17a914c02463",
         "lua/flume/health.lua": "bb44fb7ee9ba5663259edc72af36616b96d9bbab7b0f232faa90a84df1a966d4",
-        "lua/flume/init.lua": "5f817a1c1d1986df41f0ba25c863c79416f5047238f343d83b2b16803d5fcba7",
+        "lua/flume/init.lua": "3e986b9ccf669c009ebc369c54c38389133407627ffac7170ca9f620e031d63f",
         "lua/flume/integrations.lua": "2edd8fcd09a105447b0caa484cf77c7b3cc302df58cdec822e59d4df99bede2f",
         "lua/flume/languages/go.lua": "844c0ed2823c02e457f2a124e7e9b93e2d945d59778b0524c16102fac41bf738",
         "lua/flume/languages/init.lua": "ac32b0e71a96b3f9f75a3e52b5beab9b66abf205e3c031111af2bcac6eb82db9",
@@ -7391,7 +7495,7 @@
         "tests/snapshots/render.py": "52ba5799bbe8f0ef9ca6d4695e328062679001afd97e51562c3d2392e8207bf1"
       },
       "png_sha256": "73649cb6f8e11c27e7fa1cc5a57d3f523ba0b3a7aad67fd073f7b418d6ad9f83",
-      "sidecar_sha256": "dd6bd7c90d3d3ce5f09a186c4142f987770fe824960dc4c8e84d121d10903281"
+      "sidecar_sha256": "e65f50bbcb51d34aa71a9fa83173b4f4c1d37ba233ec5c9ee28288e4ba3c7981"
     },
     "opencode-dusk": {
       "destination": "assets/screenshots/integrations/opencode/dusk.png",
