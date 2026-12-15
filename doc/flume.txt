@@ -44,10 +44,10 @@ A palette is a complete set of colors for code and editor UI. The `schema`
 option selects its name:
 
 Palette Appearance  Character ~
-    dusk    dark    violet background, amber types, teal functions and purple keywords
+    dusk    dark    violet background, amber types, blue functions and purple keywords
     opal    light   lilac-tinted paper, apricot types, blue calls and berry fields
     mira    dark    lifted blue-violet with matte honey, sky-blue and rose accents
-    mesa    light   faint violet-gray paper with restrained mineral inks
+    mesa    light   mineral-gray paper with restrained ochre, violet and jade inks
 
 The colorscheme names are flume-dusk, flume-opal, flume-mira, and flume-mesa.
 Each palette sets 'background' to its appearance.

@@ -14,7 +14,7 @@ var palettes = []Palette{
     {Name: "dusk", Background: "#232136"},
     {Name: "opal", Background: "#f4f2f7"},
     {Name: "mira", Background: "#292938"},
-    {Name: "mesa", Background: "#f2f1f3"},
+    {Name: "mesa", Background: "#e8e9eb"},
 }
 
 // FindPalette accepts names copied from a config file or terminal prompt.

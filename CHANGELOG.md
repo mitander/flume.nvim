@@ -2,10 +2,23 @@
 
 ## Unreleased
 
+- Make line numbers, staged GitSigns numbers, inlay hints, code lenses and lsd inode numbers easier
+  to read. Keep deprecated completion labels legible on both normal and selected rows.
+- Shift Dusk’s calls, attributes and tags from teal to a blue that stands out from punctuation.
+- Give Mira’s sky-blue calls and peach literals more color. Balance the honey, lavender, rose and
+  mint accents with them without brightening ordinary text.
+- Give modules and namespaces a cooler, more muted rose than fields in all four palettes.
+  Import keywords now use the same color and style as other keywords.
 - Use the same ink for ordinary code and default terminal text in all four palettes.
-- Lighten Opal’s lilac canvas and soften its apricot types and berry fields.
+- Lighten Opal’s lilac canvas and give types a richer apricot so they stand out beside berry fields.
+  Use deeper copper for literals.
 - Match Opal’s cursor line to its cool lilac active list rows and keep status bars quieter.
-- Give Mesa’s cursor line more separation from its neutral paper while keeping its mineral syntax inks.
+- Give Mesa darker mineral-gray paper to distinguish it from Opal’s lilac. Darken the cursor line,
+  panels and line numbers to keep them distinct from the new background.
+- Use clay for Mesa’s literals and special punctuation so short values stand out beside violet
+  keywords and berry fields.
+- Lighten comments in Opal and Mesa. Use a paler blue for changed words and the current search
+  match in Mesa.
 
 ## v0.3.0 — 2026-11-24
 

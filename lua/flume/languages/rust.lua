@@ -8,8 +8,10 @@ function M.highlights()
         -- Receiver self is a binding, not a built-in literal. Module-path self
         -- retains the query's more specific module capture.
         ["@variable.builtin.rust"] = { link = "@variable" },
-        -- rust-analyzer reports enum variants such as Ok and Err as enum
-        -- members, even when they are used as value constructors.
+        -- The Rust query calls Some, None, Ok and Err built-in constants.
+        -- Give these prelude variants the same ink as resolved enum members.
+        ["@constant.builtin.rust"] = { link = "Type" },
+        ["@lsp.type.const.rust"] = { link = "Constant" },
         ["@lsp.type.enumMember.rust"] = { link = "Type" },
     }
 end

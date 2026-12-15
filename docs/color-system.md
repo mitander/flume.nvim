@@ -40,20 +40,20 @@ pairs. The sections below explain the design and the mapping rules behind them.
 
 Dusk, Opal, Mira and Mesa share semantic roles but may assign different hue families to them.
 Provider mappings and contrast targets stay consistent. Dusk and Mira use related violet dark
-canvases with different ink intensity. Opal uses cool lilac paper, while Mesa uses quieter,
-nearly neutral violet-gray paper and restrained mineral inks.
+canvases with different ink intensity. Opal pairs bright lilac paper with vivid inks. Mesa pairs
+darker mineral-gray paper with more restrained inks.
 
-**Dusk** retains its violet dark canvas with amber types, teal functions, purple keywords, sage
+**Dusk** retains its violet dark canvas with amber types, blue functions, purple keywords, sage
 strings, rose-red properties and softened coral literals. Clearer fields balance the warm type and
-literal accents. State colors and ANSI inks carry stronger emphasis than ordinary syntax. Refining
-this palette preserves those established color relationships rather than turning them into pastels.
+literal accents. The blue in the final `fmt` of `fmt::Debug::fmt` stands out from the colons but
+stays quieter than the amber type. Tags and attributes share that blue, so it also needs to work
+across a whole block of markup.
 
 **Mira** is the more open, easygoing dark palette, with a slightly lifted blue-violet canvas.
-Matte honey types, sky-blue calls, lavender keywords, rose-red fields and namespaces, mint strings
-and peach literals provide gentle landmarks rather than competing accents. Nearly achromatic text
-avoids a blue cast, while lower-luminance syntax avoids an evenly bright pastel band without
-changing the canvas. Honey and peach keep their warm relationship. Rose-red fields gain a little
-chroma at essentially the same lightness. Types and calls still lead fields and secondary ink.
+Matte honey types, sky-blue calls, lavender keywords, rose-red fields, mint strings
+and peach literals provide gentle landmarks. Nearly achromatic text avoids a blue cast. Stronger
+chroma separates calls from mint strings and peach literals from honey types without brightening
+the whole file. Types and calls still lead frequently repeated fields and secondary text.
 Comments and punctuation use readable neutral grays, retaining the contrast target on diff surfaces.
 Coral-red errors and gold warnings keep stronger emphasis.
 UI focus and informational states retain their independent teal ink.
@@ -66,24 +66,26 @@ inks. These can carry more color emphasis than source text without changing synt
 roles. Review them on terminal output, picker icons and exported diff surfaces rather than forcing
 their RGB values to match syntax.
 
-**Opal** pairs light lilac paper with deep apricot types, vivid violet keywords, pink-berry fields
-and imports, copper literals, eucalyptus strings and clear blue functions. Apricot replaces the
-gold that dominated type-heavy code without introducing another blue family. It is a darkened
-peach-family ink, not Mira's pale peach copied onto light paper. Types and copper literals share a
-warm family, balanced by blue calls, violet keywords and green strings. The intended balance is
-colorful, not uniformly muted. The cursor line and active list rows share a cool lilac fill.
+**Opal** pairs light lilac paper with deep apricot types, vivid violet keywords, pink-berry fields,
+copper literals, eucalyptus strings and clear blue functions. In a row such as
+`operating_system: &'static str`, the long field name helps distinguish otherwise similar rows.
+Richer apricot keeps the short `str` visible beside the blue lifetime without muting the field.
+Numbers and booleans use a darker, redder copper to distinguish them from types.
+The cursor line and active list rows share a cool lilac fill.
 Statuslines use a quieter surface, with foreground emphasis marking the active pane.
 Both tiers and the pale green, gold, rose and blue
 diff fills retain readable syntax ink. Amber warnings keep their independent yellow fill.
 
-**Mesa** uses nearly neutral violet-gray paper, with deeper violet keywords, ochre types,
-petrol-blue calls, clear jade strings and lighter berry fields and namespaces. Hue and lightness
-both separate these families rather than clustering every ink into one dark band. Ochre remains
-one local accent rather than an undertone across the whole editor. The canvas, raised surfaces,
-cursor lines, statuslines and active rows share the faint cool tint, replacing the warm paper and
-clay-colored panels. Both raised tiers retain readable comment contrast. These inks stay independent
-of diagnostics, success colors and UI focus. Mesa puts restrained mineral inks on soft, nearly
-neutral paper. Opal pairs brighter lilac paper with more saturated berry fields.
+**Mesa** uses a cool mineral gray that stays distinct from Opal even in an empty buffer. The
+cursor line and hover rows use a slightly darker gray. The active statusline and current picker
+row take the next step down. Both surfaces keep comments readable. Darker line numbers preserve
+gutter contrast.
+
+The gray keeps ochre local to types rather than tinting the whole editor. Deeper violet keywords
+and petrol-blue calls balance the jade strings and lighter berry fields. Clay sets
+`nil` apart from the keyword in `return nil` and the field in `q.items = nil`. Special punctuation,
+including TSX tag delimiters, shares that clay. These inks stay independent of diagnostics, success
+colors and UI focus.
 
 Choose by light or dark surroundings, canvas tint and ink intensity. There is no
 language-specific palette: a function has the same role whether you are reading Go or Rust. The
@@ -99,9 +101,10 @@ selection or diff fill, so they need dark text and deliberately chosen foregroun
 Dark palettes have more room for pastel syntax, but their ordinary text still does not need to be
 white. The roles stay consistent while the RGB values and contrast relationships change.
 
-The palettes are still evolving. Color changes should address readability or mapping problems while
-preserving each palette's identity. Record significant visual changes in the
-[changelog](../CHANGELOG.md).
+Treat the four palettes as stable. Reopen a color only for a demonstrated readability, mapping or
+accessibility issue. Compare the same scene before and after the change, then check an unrelated
+scene for regressions. Keep the original if the difference is only a preference. Record significant
+visual changes in the [changelog](../CHANGELOG.md).
 
 ## Principles
 
@@ -133,9 +136,13 @@ Lazygit active rows use `element_active` with `selectedLineFgColor: ["default"]`
 and Git-status inks. Do not put `selection_fg` on that quiet surface.
 
 `text` and `fg` are primary inks. `muted` renders readable secondary content, including hidden and
-ignored filenames, fold controls, inactive status text, exported metadata, and quoted prose.
-`placeholder` is for decoration or intentionally suppressed content, not filenames. `on_accent` is
-reserved for text rendered on a filled accent or state color.
+ignored filenames, fold controls, inactive status text, inlay hints, code lenses and exported
+metadata such as inode numbers. `placeholder` is for decoration or intentionally suppressed content,
+not filenames. `on_accent` is reserved for text rendered on a filled accent or state color.
+
+Line numbers are navigation text. `line_number` and the staged GitSigns inks that replace it target
+4.5:1 on the canvas. Whitespace markers stay quieter so enabling `list` doesn't give every space
+the weight of a digit.
 
 ### Semantic states
 
@@ -165,10 +172,10 @@ retaining the search underline.
 | Values    | `syntax_string`, `syntax_boolean`, `syntax_constant`, `syntax_property` |
 | Detail    | `syntax_attribute`, `syntax_special`, `syntax_punctuation*`             |
 
-Comments use low-chroma gray inks, readable but secondary to ordinary code. Documentation
-comments share the same ink so long prose blocks do not compete with syntax accents. Both roles
-retain the syntax contrast target on canvas, raised, cursor-line, and diff surfaces rather than
-fading toward placeholder text.
+Comments and documentation share a quiet gray so long blocks of prose recede behind code.
+Both roles still target 4.5:1 on the canvas, cursor line, raised surfaces and diffs. In Mesa,
+changed words use a paler blue than the surrounding rose-gray line. This keeps edits inside a
+comment readable without darkening every comment in the buffer.
 
 Named constants use `syntax_constant`, sharing the neutral `syntax_primary` ink in every palette.
 Uppercase identifiers remain distinguishable without competing with function calls. Numbers,
@@ -199,15 +206,21 @@ follow these rules:
 - Enumeration members remain `syntax_constant` by default because most language servers model them
   as values. A language-qualified override may use `syntax_type` when a server also uses that token
   for constructors, as rust-analyzer does for enum variants.
-- Modules and namespaces use `syntax_namespace`. Any workaround for an inaccurate language-server
-  token must be language-qualified rather than weakening the generic group.
+- Modules and namespaces use `syntax_namespace`, a cooler, more muted rose than fields. In Rust’s
+  `fmt::Debug::fmt`, the first `fmt` stands apart from both the warm type and the blue call.
+  In `error: io::Error`, the module `io` is lighter than the field `error` in Dusk and Mira and
+  darker in Opal and Mesa. In Go, gopls can distinguish the package in `codec.Decode()` from the
+  local receiver in `decoder.Decode()` and the field in `client.Codec.Decode()`. Tree-sitter alone
+  can leave the package qualifier neutral. Keep fixes for inaccurate server tokens specific to the
+  language.
 - Broad LSP variable tokens defer to Tree-sitter, which can distinguish calls, members, and other
   syntactic roles more precisely. Readonly and static modifiers do not turn ordinary bindings or
   fields into constants. Python namespace tokens also defer because some servers apply them to
   imported modules, classes, and callables alike.
-- Import keywords follow namespaces, word-like operators follow punctuation, and preprocessor
-  directives follow attributes. Legacy `Include`, `PreProc`, `Define`, and `PreCondit` follow the
-  same roles.
+- Import keywords such as `use`, `from` and `import` follow the color and style of other keywords,
+  as does legacy `Include`. In `use std::io`, only `use` takes the keyword style. Word-like
+  operators follow punctuation. Preprocessor directives, including legacy `PreProc`, `Define`
+  and `PreCondit`, follow attributes.
 - Macro names use the function family across legacy syntax, Tree-sitter, and LSP. Rust's query
   extension gives macro names and their `!` the function role even when upstream queries also mark
   them as exceptions or debugging forms. Genuine keywords such as `try` keep keyword ink. The
@@ -319,13 +332,25 @@ literal controls in every palette. Field tokens vary across gopls versions: olde
 emit broad variable tokens that defer to the separately checked parser roles. It observes actual gopls tokens and their resolved highlight roles,
 not rendered pixels or other language servers. The pinned snapshot lane runs both checkers.
 
-For LSP-backed checks, open the same fixtures with the relevant server and use `:Inspect`. Inspect
+To check Rust, use Neovim 0.11+ with the Rust parser and queries, `rust-analyzer` on `PATH`,
+Cargo and an installed Rust toolchain with `rust-src`:
+
+```sh
+FLUME_TS_RUNTIME=/path/to/treesitter-runtime \
+    nvim --headless --clean -i NONE -c "lua dofile('scripts/check-rust-roles.lua')"
+```
+
+This separate native check reads Neovim’s rendered cells before attaching rust-analyzer and after
+it resolves the fixture. It checks prelude constructor, associated constant and struct ink in every
+palette. It does not require provisional tokens emitted during indexing to match the final ones.
+
+For other LSP-backed checks, open the same fixtures with the relevant server and use `:Inspect`. Inspect
 semantic token modifiers as well as their base types.
 
 | Language         | Expected distinction                                                                                                                             |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Zig              | Tree-sitter treats `std` as a variable at the call site and `debug` as a member. ZLS can resolve both as namespaces; `print` remains a function. |
-| Rust             | Tree-sitter uses constant roles for enum variants; rust-analyzer's enum-member tokens use the type role for constructors.                        |
+| Rust             | Prelude variants use type ink with or without rust-analyzer. Associated constants such as `u32::MAX` use neutral constant ink.                   |
 | Python           | Types and constructors use the type role; methods and members remain distinct. Pyright may provide no semantic tokens.                           |
 | TypeScript / TSX | Ordinary `const` bindings stay neutral. Namespace tokens use the namespace role; component tags keep their tag role.                             |
 | Go               | Fields use the property role, methods use the function role, and gopls can resolve package qualifiers as namespaces.                             |

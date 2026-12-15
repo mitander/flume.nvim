@@ -12,7 +12,7 @@ set -g fish_color_error 89455f
 set -g fish_color_param 535051
 set -g fish_color_option 535051
 set -g fish_color_valid_path --underline
-set -g fish_color_comment 5e6069
+set -g fish_color_comment 60636c
 set -g fish_color_operator 5f5965
 set -g fish_color_escape 3c5e76
 set -g fish_color_autosuggestion 5f5964

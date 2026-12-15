@@ -327,7 +327,15 @@ test("configured state groups use readable semantic pairs", function()
         { "WildMenu", "WildMenu" },
         { "TabLine", "TabLine" },
         { "TabLineSel", "TabLineSel" },
+        { "LineNr", "LineNr" },
         { "CursorLineNr", "CursorLineNr" },
+        { "GitSignsStagedAddNr", "GitSignsStagedAddNr" },
+        { "GitSignsStagedChangeNr", "GitSignsStagedChangeNr" },
+        { "GitSignsStagedDeleteNr", "GitSignsStagedDeleteNr" },
+        { "LspInlayHint", "Normal" },
+        { "LspInlayHint", "CursorLine" },
+        { "LspInlayHint", "DiffText" },
+        { "LspCodeLens", "Normal" },
         { "Search", "Search" },
         { "IncSearch", "IncSearch" },
         { "CurSearch", "CurSearch" },
@@ -374,6 +382,17 @@ test("selection is visible without brightening retained syntax", function()
         end
         truthy(contrast(colors.selection_fg, colors.selection_bg) >= 4.5, schema .. " selected text must be readable")
         require("flume").setup({ schema = schema, watch_sync = false })
+        local deprecated = vim.api.nvim_get_hl(0, { name = "CmpItemAbbrDeprecated", link = false })
+        equal(deprecated.strikethrough, true, schema .. " deprecated completion indicator")
+        equal(deprecated.fg, nil, schema .. " deprecated items inherit the menu or selected ink")
+        equal(deprecated.bg, nil, schema .. " deprecated items inherit the row background")
+
+        local thumb = vim.api.nvim_get_hl(0, { name = "PmenuThumb", link = false })
+        local track = vim.api.nvim_get_hl(0, { name = "PmenuSbar", link = false })
+        truthy(
+            contrast(string.format("#%06x", thumb.bg), string.format("#%06x", track.bg)) >= 3,
+            schema .. " completion scrollbar position must remain visible"
+        )
         for _, group in ipairs({ "Visual", "PmenuSel", "WildMenu" }) do
             local actual = vim.api.nvim_get_hl(0, { name = group, link = false })
             equal(actual.fg, color_number(colors.selection_fg), schema .. " " .. group .. " foreground")
@@ -447,11 +466,11 @@ test("macro, import, directive and escape providers agree", function()
         require("flume").setup({
             schema = schema,
             watch_sync = false,
-            styles = { functions = { italic = true } },
+            styles = { functions = { italic = true }, keywords = { italic = true } },
         })
         for _, groups in ipairs({
             { "Macro", "@function.macro", "@lsp.type.macro", "@flume.macro.rust" },
-            { "Include", "@keyword.import" },
+            { "Keyword", "Include", "@keyword", "@keyword.import" },
             { "PreProc", "Define", "PreCondit", "@keyword.directive", "@keyword.directive.define" },
             { "SpecialChar", "@string.escape" },
         }) do
@@ -482,8 +501,7 @@ test("stable schema registry and light foundations are preserved", function()
     equal(table.concat(schema_names, ","), "dusk,opal,mira,mesa")
     equal(palettes.opal.bg, "#f4f2f7")
     equal(palettes.opal.surface, "#eeebf5")
-    equal(palettes.mesa.bg, "#f2f1f3")
-    equal(palettes.mesa.surface, "#ecebef")
+    truthy(luminance(palettes.mesa.bg) < luminance(palettes.opal.bg), "Mesa paper stays darker than Opal")
     for _, schema in ipairs({ "opal", "mesa" }) do
         local colors = palettes[schema]
         truthy(luminance(colors.bg) > luminance(colors.surface), schema .. " surface must recede from the canvas")
@@ -504,6 +522,19 @@ test("comments remain subordinate and shared syntax accents stay related", funct
         for _, role in ipairs({ "syntax_attribute", "syntax_special" }) do
             equal(colors[role], colors.syntax_function, schema .. " " .. role .. " shares the function accent")
         end
+    end
+end)
+
+test("namespaces have distinct ink in imports and qualified calls", function()
+    for _, schema in ipairs(schema_names) do
+        local colors = palettes[schema]
+        local namespace = colors.syntax_namespace
+        for _, role in ipairs({ "syntax_keyword", "syntax_primary", "syntax_type", "syntax_function", "syntax_string" }) do
+            truthy(namespace ~= colors[role], schema .. " namespaces differ from " .. role)
+        end
+
+        -- In error: io::Error, the field and module share a hue family. Keep a lightness cue too.
+        truthy(contrast(namespace, colors.syntax_property) >= 1.2, schema .. " namespaces blend into fields")
     end
 end)
 
@@ -537,10 +568,10 @@ test("Dusk balances warm syntax without dimming state or terminal inks", functio
     equal(dusk.bg, "#232136", "Dusk retains its violet canvas")
     equal(dusk.syntax_type, "#cfb584", "Dusk muted amber types")
     equal(dusk.syntax_property, "#cc8796", "Dusk clearer rose-red fields")
-    equal(dusk.syntax_namespace, "#ba929b", "Dusk related rose namespaces")
+    equal(dusk.syntax_namespace, "#cba1b8", "Dusk dusty rose namespaces")
     equal(dusk.syntax_boolean, "#d1a393", "Dusk softened coral literals")
     equal(dusk.syntax_punctuation_special, "#b79a95", "Dusk quiet warm punctuation")
-    equal(dusk.syntax_function, "#73a6b6", "Dusk retains teal functions")
+    equal(dusk.syntax_function, "#73afd4", "Dusk blue calls stand out beside repeated fields")
     equal(dusk.syntax_keyword, "#b391d6", "Dusk retains lavender keywords")
     equal(dusk.syntax_string, "#a4b78a", "Dusk retains sage strings")
     equal(dusk.warning, "#dfb86b", "Dusk warning amber stays strong")
@@ -556,7 +587,7 @@ test("Opal keeps porcelain syntax distinct from warning and success states", fun
     equal(opal.bg, "#f4f2f7", "Opal retains its cool paper canvas")
     equal(opal.surface, "#eeebf5", "Opal quiet statusline separates from the canvas")
     equal(opal.surface_alt, "#ede8f5", "Opal active rows use cool lilac")
-    equal(opal.syntax_type, "#8d5f4b", "Opal deep apricot types avoid mustard gold and an extra blue family")
+    equal(opal.syntax_type, "#925c30", "Opal apricot types stand out beside berry fields")
     equal(opal.syntax_keyword, "#784d96", "Opal retains vivid violet keywords beside warm types")
     truthy(opal.syntax_type ~= opal.syntax_keyword, "Opal types must not merge with keywords")
     truthy(opal.syntax_type ~= opal.syntax_function, "Opal types must not merge with calls")
@@ -566,11 +597,12 @@ test("Opal keeps porcelain syntax distinct from warning and success states", fun
     equal(opal.element_hover, opal.surface, "Opal hover follows its raised surface")
     equal(opal.element_active, opal.surface_alt, "Opal active rows retain the alternate surface")
     equal(opal.syntax_property, "#96476f", "Opal retains colorful berry fields beside the warm type family")
-    equal(opal.syntax_namespace, opal.syntax_property, "Opal imports retain the berry family")
-    equal(opal.syntax_boolean, "#8d513c", "Opal warm copper literals")
+    equal(opal.syntax_namespace, "#703f60", "Opal deep rose namespaces")
+    equal(opal.syntax_boolean, "#8c4731", "Opal deeper copper literals")
     equal(opal.syntax_punctuation_special, opal.syntax_boolean, "Opal copper special punctuation")
     equal(opal.syntax_string, "#2d6a60", "Opal sea-glass strings")
     equal(opal.syntax_primary, "#534f59", "Opal retains neutral identifiers")
+    equal(opal.syntax_comment, "#636875", "Opal uses a lighter slate for comments")
     equal(opal.syntax_function, "#23638a", "Opal clear blue calls balance berry and violet syntax")
     equal(opal.warn_bg, "#f3e3a6", "Opal warning surfaces keep the brighter yellow")
     equal(opal.warning, "#7e5500", "Opal warnings retain their amber ink")
@@ -596,13 +628,14 @@ test("Mira and Mesa preserve their editor-first design anchors", function()
     equal(mira.bright_white, "#d8d4e0", "Mira retains its independent bright ANSI white ink")
     equal(mira.active_line_number, mira.text, "Mira current line number follows UI text")
     equal(mira.syntax_comment, "#9fa3b0", "Mira subordinate neutral comments retain diff contrast")
-    equal(mira.syntax_function, "#91b0ce", "Mira matte sky-blue calls separate from mint strings")
-    equal(mira.syntax_type, "#c6b48e", "Mira honey types lead without the earlier pastel brightness")
-    equal(mira.syntax_keyword, "#b29fce", "Mira matte lavender keywords")
-    equal(mira.syntax_boolean, "#bfa593", "Mira subdued peach literals")
-    equal(mira.syntax_property, "#c699a2", "Mira rose-red properties gain pigment without leading calls")
-    equal(mira.syntax_namespace, mira.syntax_property, "Mira namespaces share the rose-red family")
-    equal(mira.syntax_string, "#94b8a5", "Mira matte mint strings differ from stronger success state")
+    equal(mira.syntax_function, "#86b1dc", "Mira sky-blue calls separate from mint strings")
+    equal(mira.syntax_type, "#c9b385", "Mira matte honey types")
+    equal(mira.syntax_keyword, "#b39ed3", "Mira lavender keywords")
+    equal(mira.syntax_boolean, "#d39d85", "Mira peach literals")
+    equal(mira.syntax_punctuation_special, mira.syntax_boolean, "Mira special punctuation follows peach literals")
+    equal(mira.syntax_property, "#cc96a1", "Mira rose-red properties")
+    equal(mira.syntax_namespace, "#d2acc1", "Mira soft rose namespaces")
+    equal(mira.syntax_string, "#8dbaa3", "Mira mint strings stay distinct from success messages")
     equal(mira.selection_bg, "#868091", "Mira soft neutral selection surface")
     equal(mira.hint, "#95bbc9", "Mira hints use the sky-teal accent")
     equal(mira.info, mira.hint, "Mira informational states share the teal family")
@@ -611,33 +644,35 @@ test("Mira and Mesa preserve their editor-first design anchors", function()
     equal(mira.diff_delete, mira.error, "Mira deletions follow the error family")
     equal(mira.red, "#e29aa4", "Mira terminal red follows the clearer pastel family")
     equal(mira.bright_red, "#f0afb6", "Mira bright red stays pastel")
-    equal(mira.dim_red, "#ad727b", "Mira dim red retains the same rose-red direction")
+    equal(mira.dim_red, "#bc818a", "Mira staged deletions retain readable rose-red numbers")
     truthy(mira.syntax_property ~= mira.syntax_boolean, "Mira fields must remain distinct from peach literals")
     -- Delta retains ANSI syntax inks on its added and emphasized deleted surfaces.
     truthy(contrast(mira.red, mira.diff_add_bg) >= 4.5, "Mira ANSI red on Delta additions")
     truthy(contrast(mira.white, mira.diff_delete_emphasis) >= 4.5, "Mira ANSI white on Delta deletions")
-    equal(mesa.bg, "#f2f1f3", "Mesa nearly neutral paper has a faint violet undertone, not warm beige")
-    equal(mesa.surface, "#ecebef", "Mesa raised surface follows its cool paper")
-    equal(mesa.surface_alt, "#e9e7ed", "Mesa violet-gray active surface retains readable comment contrast")
+    equal(mesa.bg, "#e8e9eb", "Mesa mineral-gray paper stays distinct from Opal's lilac")
+    equal(mesa.surface, "#e1e3e6", "Mesa raised surface follows its cool paper")
+    equal(mesa.surface_alt, "#dde0e4", "Mesa active rows keep the stronger gray surface")
     equal(mesa.element_hover, mesa.surface, "Mesa hover follows its cool raised surface")
     equal(mesa.element_active, mesa.surface_alt, "Mesa active rows follow the stronger cool surface")
     equal(mesa.active_line, mesa.surface, "Mesa cursor line follows its raised surface")
     equal(mesa.selection_bg, "#766878", "Mesa retains its independent selection surface")
     equal(mesa.syntax_primary, "#535051", "Mesa retains its restrained neutral ink")
+    equal(mesa.syntax_comment, "#60636c", "Mesa comments recede from ordinary code")
+    truthy(luminance(mesa.diff_text_bg) > luminance(mesa.diff_change_bg), "Mesa changed words lighten the line")
     equal(mesa.syntax_type, "#7d521e", "Mesa retains warm mineral types")
     equal(mesa.syntax_function, "#3c5e76", "Mesa petrol-blue calls balance the local ochre type accent")
     equal(mesa.syntax_keyword, "#5f4a81", "Mesa deeper violet keywords counter ochre")
     equal(mesa.syntax_property, "#815071", "Mesa lighter berry fields stay distinct from violet keywords")
-    equal(mesa.syntax_namespace, mesa.syntax_property, "Mesa namespaces share the berry ink")
+    equal(mesa.syntax_namespace, "#603c58", "Mesa muted rose namespaces")
     equal(mesa.syntax_string, "#326550", "Mesa clear jade strings avoid the yellow cast of olive")
     truthy(
         luminance(mesa.syntax_keyword) < luminance(mesa.syntax_property),
         "Mesa keywords stay deeper than berry fields rather than sharing one dark ink band"
     )
-    equal(mesa.syntax_boolean, "#6f5470", "Mesa plum literals retain their restrained pigment")
-    equal(mesa.syntax_punctuation_special, mesa.syntax_boolean, "Mesa special punctuation follows plum literals")
+    equal(mesa.syntax_boolean, "#814847", "Mesa clay literals stand apart from violet keywords")
+    equal(mesa.syntax_punctuation_special, mesa.syntax_boolean, "Mesa special punctuation follows clay literals")
     truthy(luminance(mira.bg) > luminance(palettes.dusk.bg), "Mira's canvas stays more open than Dusk")
-    truthy(mira.syntax_function ~= palettes.dusk.syntax_function, "Mira's sky blue remains distinct from Dusk teal")
+    truthy(mira.syntax_function ~= palettes.dusk.syntax_function, "Mira's sky blue remains distinct from Dusk blue")
     truthy(mira.syntax_keyword ~= palettes.dusk.syntax_keyword, "Mira's lilac remains distinct from Dusk's purple")
     truthy(luminance(mira.bg) < luminance(mira.surface), "Mira's raised surface must sit above its canvas")
     truthy(
@@ -701,8 +736,13 @@ test("named schema entry points resolve before overrides", function()
     end
 end)
 
-test("supported plugin highlights stay inside every schema palette", function()
+test("editor and plugin highlights stay inside every schema palette", function()
     local role_contract = {
+        ["@module"] = { fg = "syntax_namespace" },
+        ["@variable"] = { fg = "syntax_primary" },
+        ["@variable.member"] = { fg = "syntax_property" },
+        ["@function.call"] = { fg = "syntax_function" },
+        ["@function.method.call"] = { fg = "syntax_function" },
         FzfLuaNormal = { fg = "fg", bg = "bg" },
         FzfLuaBackdrop = { bg = "bg" },
         FzfLuaBorder = { fg = "border", bg = "bg" },
@@ -724,6 +764,7 @@ test("supported plugin highlights stay inside every schema palette", function()
         GitSignsStagedAdd = { fg = "dim_green", bg = "bg" },
         GitSignsStagedChange = { fg = "dim_yellow", bg = "bg" },
         GitSignsStagedDelete = { fg = "dim_red", bg = "bg" },
+        Whitespace = { fg = "indent_guide" },
         IblIndent = { fg = "indent_guide" },
         IblWhitespace = { fg = "indent_guide" },
         IblScope = { fg = "line_number", bg = "bg" },
@@ -864,6 +905,11 @@ test("syntax roles stay consistent across language providers", function()
     local rust_variant = vim.api.nvim_get_hl(0, { name = "@lsp.type.enumMember.rust", link = false })
     equal(rust_variant.fg, color_number(palette.syntax_type), "Rust constructor foreground")
     equal(rust_variant.bold, true, "Rust constructor type style")
+    local prelude_variant = vim.api.nvim_get_hl(0, { name = "@constant.builtin.rust", link = false })
+    equal(prelude_variant.fg, rust_variant.fg, "Rust parser-only prelude variants match resolved constructors")
+    equal(prelude_variant.bold, rust_variant.bold, "Rust parser-only prelude variants retain constructor style")
+    local rust_const = vim.api.nvim_get_hl(0, { name = "@lsp.type.const.rust", link = false })
+    equal(rust_const.fg, color_number(palette.syntax_constant), "Rust resolved constant foreground")
 
     local lua_constructor = vim.api.nvim_get_hl(0, { name = "@constructor.lua", link = false })
     equal(lua_constructor.fg, color_number(palette.syntax_punctuation_bracket), "Lua constructor foreground")
@@ -905,7 +951,7 @@ test("syntax roles stay consistent across language providers", function()
 
     equal(
         vim.api.nvim_get_hl(0, { name = "@keyword.import", link = false }).fg,
-        color_number(palette.syntax_namespace),
+        color_number(palette.syntax_keyword),
         "import keyword foreground"
     )
     equal(

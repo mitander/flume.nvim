@@ -39,7 +39,9 @@ with real Tree-sitter parsers and queries in all four palettes. They do not run 
 LSP checks additionally need the relevant server and inspection of semantic-token modifiers.
 The [native gopls checker](color-system.md#verify-language-highlighting) uses an isolated module to
 observe generic declarations and references plus control roles in all palettes. It does not prove
-rust-analyzer, ZLS, Python or TypeScript server behavior.
+rust-analyzer, ZLS, Python or TypeScript server behavior. For Rust role changes, run the separate
+[`check-rust-roles.lua` lane](color-system.md#verify-language-highlighting) to compare parser-only
+and settled rust-analyzer colors in a private Cargo package.
 
 For the named lualine integration, supply an installed checkout explicitly:
 

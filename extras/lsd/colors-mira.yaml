@@ -3,7 +3,7 @@
 # Quoted hex colors preserve the selected palette through lsd's crossterm parser.
 
 user: "#c5c6c9"              # syntax_primary (#c5c6c9)
-group: "#c699a2"             # syntax_property (#c699a2)
+group: "#cc96a1"             # syntax_property (#cc96a1)
 
 permission:
   read: "#a1a5b3"             # quiet metadata (#a1a5b3)
@@ -27,7 +27,7 @@ size:
   large: "#e3bf70"            # warning (#e3bf70)
 
 inode:
-  valid: "#635e6c"            # placeholder (#635e6c)
+  valid: "#a1a5b3"            # muted (#a1a5b3)
   invalid: "#ec929b"          # error (#ec929b)
 
 links:

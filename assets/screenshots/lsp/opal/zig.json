@@ -26,7 +26,7 @@
     "",
     "Go to [FixedQueue](file:///tmp/flume-lsp-zig/main.zig#L4)"
   ],
-  "image_sha256": "d2a983ef80ee6d9c9875de27654efa1a47c493f702a5c6bb4627b58cbcec222b",
+  "image_sha256": "b28dfd091b3396c381b0bf3df5d51088d7914efe5d3ab713156620ce8211ccf2",
   "kind": "lsp",
   "language": "zig",
   "nvim": "0.12.5+v0.12.5",
@@ -67,6 +67,6 @@
     "version": "0.16.0"
   },
   "server_executable_sha256": "296f3345f4122a862d175be776e65b3c59b4f652e7defbb69154e078fa9f5eca",
-  "theme_inputs_sha256": "1dfe5b66489c22b4ca8868c7233ce038fe60383f4cd202847f1776c47ff1e8f3",
+  "theme_inputs_sha256": "80194b92a09e67eda11b0f93009ab6dfadbd1310ffc2ae4675eaa64c4a020933",
   "workspace": "/tmp/flume-lsp-zig"
 }

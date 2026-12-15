@@ -295,7 +295,7 @@ size:
   large: "%s"            # warning (%s)
 
 inode:
-  valid: "%s"            # placeholder (%s)
+  valid: "%s"            # muted (%s)
   invalid: "%s"          # error (%s)
 
 links:
@@ -341,7 +341,7 @@ git-status:
         size,
         size,
         palette.warning,
-        palette.placeholder,
+        metadata,
         palette.error,
         palette.accent,
         palette.error,

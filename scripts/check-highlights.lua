@@ -20,6 +20,8 @@ local function check()
             "rs",
             "rust",
             {
+                { "use std::", "use", "keyword.import", "syntax_keyword" },
+                { "use std::", "std", "module", "syntax_namespace" },
                 { "struct Rejected<T>", "Rejected", "type", "syntax_type" },
                 { "struct Rejected<T>", "T", "type", "syntax_type" },
                 { "let payload =", "payload", "variable", "syntax_primary" },
@@ -30,9 +32,23 @@ local function check()
             },
         },
         {
+            "Rust variants and associated constants",
+            "rust",
+            {
+                { "struct Marker", "Marker", "type", "syntax_type" },
+                { "in [u32::MAX]", "MAX", "constant", "syntax_constant" },
+                { "assert_eq!(Some", "Some", "constant.builtin", "syntax_type" },
+                { "assert_eq!(Some", "MAX", "constant", "syntax_constant" },
+            },
+            source = vim.fn.readfile("tests/snapshots/fixtures/rust-roles.rs"),
+        },
+        {
             "py",
             "python",
             {
+                { "from dataclasses", "from", "keyword.import", "syntax_keyword" },
+                { "from dataclasses", "dataclasses", "module", "syntax_namespace" },
+                { "from dataclasses", "import", "keyword.import", "syntax_keyword" },
                 { "class Pair:", "Pair", "type", "syntax_type" },
                 { "def luminance", "luminance", "function", "syntax_function" },
                 { "channels =", "channels", "variable", "syntax_primary" },

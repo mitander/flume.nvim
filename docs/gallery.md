@@ -13,7 +13,7 @@ and terminal-app snapshots. All maintained images use the same
 
 ### [Dusk](themes/dusk.md)
 
-Violet dark background with amber types, teal functions and lavender keywords.
+Violet dark background with amber types, blue functions and lavender keywords.
 
 [![Dusk palette in Neovim](../assets/screenshots/dusk/zig.png)](themes/dusk.md)
 
@@ -31,7 +31,7 @@ Lifted blue-violet dark background with softened text and matte honey, sky-blue 
 
 ### [Mesa](themes/mesa.md)
 
-Faint violet-gray paper with ochre types, deeper violet keywords, petrol-blue calls and jade strings.
+Mineral-gray paper with ochre types, deeper violet keywords, petrol-blue calls and jade strings.
 
 [![Mesa palette in Neovim](../assets/screenshots/mesa/zig.png)](themes/mesa.md)
 

@@ -27,7 +27,7 @@ size:
   large: "#dfb86b"            # warning (#dfb86b)
 
 inode:
-  valid: "#67627d"            # placeholder (#67627d)
+  valid: "#a6a2bb"            # muted (#a6a2bb)
   invalid: "#f08692"          # error (#f08692)
 
 links:

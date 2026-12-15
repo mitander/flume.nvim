@@ -9,9 +9,9 @@ gui:
     selectedLineBgColor: ["#343345"]
     inactiveViewSelectedLineBgColor: ["#2e3040"]
     cherryPickedCommitBgColor: ["#343345"]
-    cherryPickedCommitFgColor: ["#b29fce"]
+    cherryPickedCommitFgColor: ["#b39ed3"]
     markedBaseCommitBgColor: ["#3c3639"]
-    markedBaseCommitFgColor: ["#b29fce"]
+    markedBaseCommitFgColor: ["#b39ed3"]
     unstagedChangesColor: ["#ec929b"]
     defaultFgColor: ["#c5c6c9"]
     authorColors:

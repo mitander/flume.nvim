@@ -544,6 +544,7 @@ function M.register(test, equal, truthy)
             equal(sorted_keys(lsd), sorted_keys(lsd_keys), schema .. " LSD keys")
             truthy(lsd.user ~= lsd.group, schema .. " LSD user/group roles stay distinct")
             truthy(lsd["date.hour-old"] ~= lsd["size.none"], schema .. " LSD date/size roles stay distinct")
+            equal(lsd["inode.valid"], palettes[schema].muted, schema .. " LSD inode numbers are readable metadata")
             truthy(lsd["inode.valid"] ~= lsd["links.valid"], schema .. " LSD inode/link roles stay distinct")
             for key, value in pairs(lsd) do
                 truthy(value:match("^#[%x]+$") ~= nil, schema .. " LSD " .. key .. " is not a hex color")

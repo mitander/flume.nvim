@@ -13,12 +13,12 @@ permission:
   no-access: "#615a68"        # muted (#615a68)
   octal: "#615a68"            # muted (#615a68)
   acl: "#00667e"              # accent (#00667e)
-  context: "#5d626b"          # doc_comment (#5d626b)
+  context: "#636875"          # doc_comment (#636875)
 
 date:
-  hour-old: "#5d626b"         # syntax_doc_comment (#5d626b)
-  day-old: "#5d626b"          # syntax_doc_comment (#5d626b)
-  older: "#5d626b"            # syntax_doc_comment (#5d626b)
+  hour-old: "#636875"         # syntax_doc_comment (#636875)
+  day-old: "#636875"          # syntax_doc_comment (#636875)
+  older: "#636875"            # syntax_doc_comment (#636875)
 
 size:
   none: "#00667e"             # info (#00667e)
@@ -27,7 +27,7 @@ size:
   large: "#7e5500"            # warning (#7e5500)
 
 inode:
-  valid: "#817987"            # placeholder (#817987)
+  valid: "#615a68"            # muted (#615a68)
   invalid: "#9d395e"          # error (#9d395e)
 
 links:

@@ -14,7 +14,7 @@
   },
   "fixture_sha256": "d612012da7be9be1eab739ef79ec8f42a6649d6ecb1ce1769aa47625e16ce7cf",
   "highlighting": "treesitter",
-  "image_sha256": "a844b581e0faa028851eace4942a69b1cf58ab6e12cb4afa90d86422f649f048",
+  "image_sha256": "945190c381aaed3e333193f13af0488ba5a8dd6f6354f62fd9f88bd7d879c22d",
   "language": "tsx",
   "nvim": "0.12.5+v0.12.5",
   "parser": {
@@ -41,5 +41,5 @@
   ],
   "renderer_sha256": "00d74b4c40a1b7db029de301a9819370e8d09ac8b93c67cad0814e219c9bfc44",
   "schema": "mira",
-  "theme_inputs_sha256": "143cba4528cc503fa7c1d94331631e1f4ecd12c40f42440b5462318d8dd2bd9d"
+  "theme_inputs_sha256": "868faa510c8dc828d2714103803a943bda66613d9daf5f3f5ecdba3de2a6c777"
 }

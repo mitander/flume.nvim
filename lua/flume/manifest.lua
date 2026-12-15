@@ -44,6 +44,10 @@ function M.render()
     local pairs = {
         { "syntax_primary", "bg", 4.5 },
         { "syntax_primary", "diff_text_bg", 4.5 },
+        { "line_number", "bg", 4.5 },
+        { "dim_green", "bg", 4.5 },
+        { "dim_yellow", "bg", 4.5 },
+        { "dim_red", "bg", 4.5 },
         { "syntax_type", "bg", 4.5 },
         { "syntax_type", "element_active", 4.5 },
         { "syntax_type", "diff_text_bg", 4.5 },
