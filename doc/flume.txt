@@ -247,7 +247,8 @@ Commands become available when Flume is loaded.
 
 :FlumeCompile                                                  *:FlumeCompile*
     Regenerate integration files from the palettes in the checkout. Does not
-    change the active palette. Use after changing palette or exporter code.
+    change the active palette. Use after changing palettes, exporters or the
+    integration inventory.
 
 :FlumeSync [schema]                                               *:FlumeSync*
     Apply a palette and activate its shared integration set. With no argument,

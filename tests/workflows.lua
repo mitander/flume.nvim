@@ -1,6 +1,39 @@
 local M = {}
 
 function M.register(test, equal, truthy)
+    test("standalone compilation reads fresh integration paths without replacing editor modules", function()
+        local inventory = require("flume.integrations")
+        local extras = require("flume.extras")
+        local compiler = require("flume.compiler")
+        local preload = package.preload["flume.integrations"]
+        local output = "extras/ghostty/renamed-dusk"
+        local ok, err = xpcall(function()
+            package.preload["flume.integrations"] = function()
+                local updated = vim.deepcopy(inventory)
+                updated.apps.ghostty.source = "extras/ghostty/renamed%s"
+                return updated
+            end
+            vim.cmd("FlumeCompile")
+            truthy(vim.deep_equal(vim.fn.readfile(output), vim.fn.readfile("extras/ghostty/flume-dusk")), "new path")
+            package.preload["flume.integrations"] = function()
+                error("broken inventory")
+            end
+            local compiled, failure = pcall(vim.cmd, "FlumeCompile")
+            equal(compiled, false, "broken inventory accepted")
+            truthy(tostring(failure):find("broken inventory", 1, true), "inventory failure lost cause")
+        end, debug.traceback)
+        package.preload["flume.integrations"] = preload
+        for _, schema in ipairs(require("flume.palette").schema_order) do
+            vim.fn.delete("extras/ghostty/renamed-" .. schema)
+        end
+        if not ok then
+            error(err)
+        end
+        equal(require("flume.integrations"), inventory, "editor inventory replaced")
+        equal(require("flume.extras"), extras, "installer replaced")
+        equal(require("flume.compiler"), compiler, "compiler replaced")
+    end)
+
     test("sync refreshes source and exports only in development mode", function()
         local root = require("flume.extras").get_plugin_dir()
         local palette_path = root .. "/lua/flume/palette.lua"

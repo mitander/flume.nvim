@@ -118,15 +118,19 @@ function M.register(flume)
     vim.api.nvim_create_user_command("FlumeCompile", function()
         -- Compile fresh source without replacing the palette cache that describes
         -- the displayed theme and serves as the watcher's equality baseline.
-        local palette = package.loaded["flume.palette"]
-        local compiler = package.loaded["flume.compiler"]
-        package.loaded["flume.palette"] = nil
-        package.loaded["flume.compiler"] = nil
+        -- The compiler and installer both capture the integration inventory at load time.
+        local modules = { "flume.palette", "flume.integrations", "flume.extras", "flume.compiler" }
+        local previous = {}
+        for _, name in ipairs(modules) do
+            previous[name] = package.loaded[name]
+            package.loaded[name] = nil
+        end
         local ok, err = xpcall(function()
             require("flume.compiler").compile_all({ activate = false })
         end, debug.traceback)
-        package.loaded["flume.palette"] = palette
-        package.loaded["flume.compiler"] = compiler
+        for _, name in ipairs(modules) do
+            package.loaded[name] = previous[name]
+        end
         if not ok then
             error(err)
         end
