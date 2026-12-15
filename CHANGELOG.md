@@ -1,45 +1,50 @@
 # Changelog
 
-## Unreleased
+## v0.4.0 (unreleased)
 
 ### Upgrade notes
 
-- All four palettes have changed. If your external tools follow the shared theme, run `:FlumeSync`
-  after upgrading to publish the current editor palette's new defaults. Reload tools that don't
-  pick up the change automatically.
+- All four palettes have changed. To keep the previous colors, pin `v0.3.0` before updating.
+- If your external tools follow the shared theme, run `:FlumeSync` after upgrading to publish the
+  current palette's new defaults. Reload tools that don't pick up the change automatically.
 - Synchronization now refuses to replace a file, directory or unrelated symlink at
   `<data-dir>/current`. Inspect the path before moving it aside or choosing another
   [shared data directory](docs/semantic-export.md#find-the-active-export).
+- If you call `require("flume").set_highlights` directly for a preview, set `config.schema` to the
+  name of the palette you used to resolve the colors. Normal `setup()` calls need no changes.
 
-### Palettes and highlighting
+### Palettes
 
-- Make line numbers, staged GitSigns numbers, inlay hints, code lenses and lsd inode numbers easier
-  to read. Keep deprecated completion labels legible on both normal and selected rows.
-- Shift Dusk’s calls, attributes and tags from teal to a blue that stands out from punctuation.
-- Give Mira’s sky-blue calls and peach literals more color. Balance the honey, lavender, rose and
-  mint accents with them without brightening ordinary text.
-- Give modules and namespaces a cooler, more muted rose than fields in all four palettes.
-  Import keywords now use the same color and style as other keywords.
-- Use the same ink for ordinary code and default terminal text in all four palettes.
-- Lighten Opal’s lilac canvas and give types a richer apricot so they stand out beside berry fields.
-  Use deeper copper for literals.
-- Match Opal’s cursor line to its cool lilac active list rows and keep status bars quieter.
-- Give Mesa darker mineral-gray paper to distinguish it from Opal’s lilac. Darken the cursor line,
-  panels and line numbers to keep them distinct from the new background.
-- Use clay for Mesa’s literals and special punctuation so short values stand out beside violet
-  keywords and berry fields.
-- Lighten comments in Opal and Mesa. Use a paler blue for changed words and the current search
-  match in Mesa.
+- **Dusk:** Calls, attributes and tags shift from teal to blue to stand out from punctuation.
+- **Mira:** Sky-blue calls and peach literals are more saturated. Honey, lavender, rose and mint
+  accents change to match without brightening ordinary text.
+- **Opal:** Lighter lilac paper sets off richer apricot types and deeper copper literals. The cursor
+  line matches active list rows, and status bars use a quieter background.
+- **Mesa:** Darker mineral-gray paper distinguishes Mesa from Opal. The cursor line, panels and line
+  numbers are darker too. Literals and special punctuation use clay, while changed words and the
+  current search match use a paler blue.
+
+### Highlighting
+
+- Use the same foreground for ordinary code and default terminal text in each palette. Lighten
+  comments in Opal and Mesa.
+- Give modules and namespaces a cooler, more muted rose than fields. Import keywords now use the
+  same color and style as other keywords.
+- Make line numbers, staged GitSigns numbers, inlay hints and code lenses easier to read. Keep
+  deprecated completion labels legible on both normal and selected rows.
 - Give Rust prelude variants such as `Some` and `Ok` type colors with or without rust-analyzer.
   Associated constants such as `u32::MAX` keep neutral constant colors.
 
 ### Integrations
 
-- Add opt-in nvim-web-devicons colors that follow palette switches and respect exact `DevIcon`
-  highlight overrides. See the [file icon setup](doc/flume.txt) for details.
+- Add [opt-in nvim-web-devicons colors](doc/flume.txt) that follow palette switches and respect
+  exact `DevIcon` highlight overrides. The provider still chooses the glyphs.
 - Highlight the cursor row and active file in nvim-tree with the active row background.
 - Align Pi's selected row and Lazygit's inactive selection with the corresponding editor surfaces.
-  Fish now uses the terminal's default foreground for ordinary text.
+- Leave unrelated and fixed-palette Pi theme links untouched during `:FlumeSync`.
+- Make `:FlumeCompile` pick up changes to integration paths without restarting Neovim.
+- Use the terminal's default foreground for ordinary text in Fish and improve inode number contrast
+  in LSD.
 
 ## v0.3.0 — 2026-11-24
 
