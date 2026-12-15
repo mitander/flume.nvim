@@ -67,149 +67,60 @@ local function write_file_if_changed(path, content)
     return true
 end
 
+local ansi_roles = { "black", "red", "green", "yellow", "blue", "magenta", "cyan", "white" }
+
 function renderers.ghostty(schema)
     local palette = get_palette(schema)
-    local template = [[# Flume Theme for Ghostty
-background = %s
-foreground = %s
-selection-background = %s
-selection-foreground = %s
-cursor-color = %s
-cursor-text = %s
-
-palette = 0=%s
-palette = 1=%s
-palette = 2=%s
-palette = 3=%s
-palette = 4=%s
-palette = 5=%s
-palette = 6=%s
-palette = 7=%s
-palette = 8=%s
-palette = 9=%s
-palette = 10=%s
-palette = 11=%s
-palette = 12=%s
-palette = 13=%s
-palette = 14=%s
-palette = 15=%s
-]]
-    local content = string.format(
-        template,
-        palette.terminal_bg,
-        palette.fg,
-        palette.selection_bg, -- selection-background
-        palette.selection_fg,
-        palette.accent,
-        palette.on_accent, -- cursor-text
-        palette.black,
-        palette.red,
-        palette.green,
-        palette.yellow,
-        palette.blue,
-        palette.magenta,
-        palette.cyan,
-        palette.white,
-        palette.bright_black,
-        palette.bright_red,
-        palette.bright_green,
-        palette.bright_yellow,
-        palette.bright_blue,
-        palette.bright_magenta,
-        palette.bright_cyan,
-        palette.bright_white
-    )
-
-    return content
+    local lines = {
+        "# Flume Theme for Ghostty",
+        "background = " .. palette.terminal_bg,
+        "foreground = " .. palette.fg,
+        "selection-background = " .. palette.selection_bg,
+        "selection-foreground = " .. palette.selection_fg,
+        "cursor-color = " .. palette.accent,
+        "cursor-text = " .. palette.on_accent,
+        "",
+    }
+    for bank, prefix in ipairs({ "", "bright_" }) do
+        for index, role in ipairs(ansi_roles) do
+            local slot = (bank - 1) * 8 + index - 1
+            lines[#lines + 1] = string.format("palette = %d=%s", slot, palette[prefix .. role])
+        end
+    end
+    return table.concat(lines, "\n") .. "\n"
 end
 
 function renderers.kitty(schema)
     local palette = get_palette(schema)
-    local template = [[# Flume Theme for Kitty
-background            %s
-foreground            %s
-selection_background  %s
-selection_foreground  %s
-cursor                %s
-cursor_text_color     %s
-
-# Black
-color0  %s
-color8  %s
-
-# Red
-color1  %s
-color9  %s
-
-# Green
-color2  %s
-color10 %s
-
-# Yellow
-color3  %s
-color11 %s
-
-# Blue
-color4  %s
-color12 %s
-
-# Magenta
-color5  %s
-color13 %s
-
-# Cyan
-color6  %s
-color14 %s
-
-# White
-color7  %s
-color15 %s
-
-# Tab bar
-tab_bar_background        %s
-tab_bar_margin_color      %s
-active_tab_foreground     %s
-active_tab_background     %s
-active_tab_font_style     bold
-inactive_tab_foreground   %s
-inactive_tab_background   %s
-inactive_tab_font_style   normal
-]]
-    -- Keep positional tab-bar annotations aligned so the template mapping is easy to scan.
-    -- stylua: ignore
-    local content = string.format(
-        template,
-        palette.terminal_bg,
-        palette.fg,
-        palette.selection_bg, -- selection_background
-        palette.selection_fg,
-        palette.accent,
-        palette.on_accent, -- cursor_text_color
-        palette.black,
-        palette.bright_black,
-        palette.red,
-        palette.bright_red,
-        palette.green,
-        palette.bright_green,
-        palette.yellow,
-        palette.bright_yellow,
-        palette.blue,
-        palette.bright_blue,
-        palette.magenta,
-        palette.bright_magenta,
-        palette.cyan,
-        palette.bright_cyan,
-        palette.white,
-        palette.bright_white,
-        palette.surface,          -- tab_bar_background
-        palette.surface,          -- tab_bar_margin_color
-        palette.fg,               -- active_tab_foreground
-        palette.element_active,   -- active_tab_background
-        palette.muted,            -- inactive_tab_foreground
-        palette.surface           -- inactive_tab_background
-    )
-
-    return content
+    local lines = {
+        "# Flume Theme for Kitty",
+        "background            " .. palette.terminal_bg,
+        "foreground            " .. palette.fg,
+        "selection_background  " .. palette.selection_bg,
+        "selection_foreground  " .. palette.selection_fg,
+        "cursor                " .. palette.accent,
+        "cursor_text_color     " .. palette.on_accent,
+    }
+    for index, role in ipairs(ansi_roles) do
+        local slot = index - 1
+        lines[#lines + 1] = ""
+        lines[#lines + 1] = "# " .. role:gsub("^%l", string.upper)
+        lines[#lines + 1] = string.format("color%-2d %s", slot, palette[role])
+        lines[#lines + 1] = string.format("color%-2d %s", slot + 8, palette["bright_" .. role])
+    end
+    vim.list_extend(lines, {
+        "",
+        "# Tab bar",
+        "tab_bar_background        " .. palette.surface,
+        "tab_bar_margin_color      " .. palette.surface,
+        "active_tab_foreground     " .. palette.fg,
+        "active_tab_background     " .. palette.element_active,
+        "active_tab_font_style     bold",
+        "inactive_tab_foreground   " .. palette.muted,
+        "inactive_tab_background   " .. palette.surface,
+        "inactive_tab_font_style   normal",
+    })
+    return table.concat(lines, "\n") .. "\n"
 end
 
 function renderers.tmux(schema)
@@ -688,44 +599,52 @@ end
 
 function renderers.opencode(schema)
     local palette = get_palette(schema)
-    local template = [[{
+    local roles = {
+        "bg",
+        "surface",
+        "element_active",
+        "fg",
+        "muted",
+        "placeholder",
+        "accent",
+        "border",
+        "border_variant",
+        "border_focused",
+        "red",
+        "bright_red",
+        "green",
+        "bright_green",
+        "yellow",
+        "blue",
+        "bright_blue",
+        "cyan",
+        "magenta",
+        "syntax_comment",
+        "syntax_keyword",
+        "syntax_function",
+        "syntax_primary",
+        "syntax_string",
+        "syntax_boolean",
+        "syntax_type",
+        "syntax_punctuation",
+        "error",
+        "warning",
+        "success",
+        "info",
+        "diff_add",
+        "diff_delete",
+        "diff_add_bg",
+        "diff_delete_bg",
+    }
+    local definitions = {}
+    for index, role in ipairs(roles) do
+        definitions[index] = string.format('    %-25s"%s"', '"' .. role .. '":', palette[role])
+    end
+    return string.format(
+        [[{
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg":                    "%s",
-    "surface":               "%s",
-    "element_active":        "%s",
-    "fg":                    "%s",
-    "muted":                 "%s",
-    "placeholder":           "%s",
-    "accent":                "%s",
-    "border":                "%s",
-    "border_variant":        "%s",
-    "border_focused":        "%s",
-    "red":                   "%s",
-    "bright_red":            "%s",
-    "green":                 "%s",
-    "bright_green":          "%s",
-    "yellow":                "%s",
-    "blue":                  "%s",
-    "bright_blue":           "%s",
-    "cyan":                  "%s",
-    "magenta":               "%s",
-    "syntax_comment":        "%s",
-    "syntax_keyword":        "%s",
-    "syntax_function":       "%s",
-    "syntax_primary":        "%s",
-    "syntax_string":         "%s",
-    "syntax_boolean":        "%s",
-    "syntax_type":           "%s",
-    "syntax_punctuation":    "%s",
-    "error":                 "%s",
-    "warning":               "%s",
-    "success":               "%s",
-    "info":                  "%s",
-    "diff_add":              "%s",
-    "diff_delete":           "%s",
-    "diff_add_bg":           "%s",
-    "diff_delete_bg":        "%s"
+%s
   },
   "theme": {
     "primary":                    "accent",
@@ -780,47 +699,9 @@ function renderers.opencode(schema)
     "syntaxPunctuation":          "syntax_punctuation"
   }
 }
-]]
-    local content = string.format(
-        template,
-        palette.bg,
-        palette.surface,
-        palette.element_active,
-        palette.fg,
-        palette.muted,
-        palette.placeholder,
-        palette.accent,
-        palette.border,
-        palette.border_variant,
-        palette.border_focused,
-        palette.red,
-        palette.bright_red,
-        palette.green,
-        palette.bright_green,
-        palette.yellow,
-        palette.blue,
-        palette.bright_blue,
-        palette.cyan,
-        palette.magenta,
-        palette.syntax_comment,
-        palette.syntax_keyword,
-        palette.syntax_function,
-        palette.syntax_primary,
-        palette.syntax_string,
-        palette.syntax_boolean,
-        palette.syntax_type,
-        palette.syntax_punctuation,
-        palette.error,
-        palette.warning,
-        palette.success,
-        palette.info,
-        palette.diff_add,
-        palette.diff_delete,
-        palette.diff_add_bg,
-        palette.diff_delete_bg
+]],
+        table.concat(definitions, ",\n")
     )
-
-    return content
 end
 
 function renderers.palette(schema)

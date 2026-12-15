@@ -252,9 +252,6 @@ function M.register(test, equal, truthy)
 
             equal(sorted_keys(scalars), sorted_keys(ghostty_scalar_keys), schema .. " Ghostty scalar keys")
             equal(vim.tbl_count(slots), 16, schema .. " Ghostty ANSI count")
-            for index = 0, 15 do
-                truthy(slots[index], schema .. " missing Ghostty ANSI " .. index)
-            end
             equal(scalars.background, colors.terminal_bg, schema .. " Ghostty background")
             equal(scalars["cursor-color"], colors.accent, schema .. " Ghostty cursor")
 
@@ -271,8 +268,29 @@ function M.register(test, equal, truthy)
 
             equal(sorted_keys(kitty), sorted_keys(kitty_keys), schema .. " Kitty keys")
             equal(kitty.background, colors.terminal_bg, schema .. " Kitty background")
-            equal(kitty.color0, colors.black, schema .. " Kitty ANSI 0")
-            equal(kitty.color15, colors.bright_white, schema .. " Kitty ANSI 15")
+            local expected = {
+                colors.black,
+                colors.red,
+                colors.green,
+                colors.yellow,
+                colors.blue,
+                colors.magenta,
+                colors.cyan,
+                colors.white,
+                colors.bright_black,
+                colors.bright_red,
+                colors.bright_green,
+                colors.bright_yellow,
+                colors.bright_blue,
+                colors.bright_magenta,
+                colors.bright_cyan,
+                colors.bright_white,
+            }
+            for index, color in ipairs(expected) do
+                local slot = index - 1
+                equal(slots[slot], color, schema .. " Ghostty ANSI " .. slot)
+                equal(kitty["color" .. slot], color, schema .. " Kitty ANSI " .. slot)
+            end
         end
     end)
 
