@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Upgrade notes
+
+- All four palettes have changed. If your external tools follow the shared theme, run `:FlumeSync`
+  after upgrading to publish the current editor palette's new defaults. Reload tools that don't
+  pick up the change automatically.
+- Synchronization now refuses to replace a file, directory or unrelated symlink at
+  `<data-dir>/current`. Inspect the path before moving it aside or choosing another
+  [shared data directory](docs/semantic-export.md#find-the-active-export).
+
+### Palettes and highlighting
+
 - Make line numbers, staged GitSigns numbers, inlay hints, code lenses and lsd inode numbers easier
   to read. Keep deprecated completion labels legible on both normal and selected rows.
 - Shift Dusk’s calls, attributes and tags from teal to a blue that stands out from punctuation.
@@ -19,6 +30,16 @@
   keywords and berry fields.
 - Lighten comments in Opal and Mesa. Use a paler blue for changed words and the current search
   match in Mesa.
+- Give Rust prelude variants such as `Some` and `Ok` type colors with or without rust-analyzer.
+  Associated constants such as `u32::MAX` keep neutral constant colors.
+
+### Integrations
+
+- Add opt-in nvim-web-devicons colors that follow palette switches and respect exact `DevIcon`
+  highlight overrides. See the [file icon setup](doc/flume.txt) for details.
+- Highlight the cursor row and active file in nvim-tree with the active row background.
+- Align Pi's selected row and Lazygit's inactive selection with the corresponding editor surfaces.
+  Fish now uses the terminal's default foreground for ordinary text.
 
 ## v0.3.0 — 2026-11-24
 

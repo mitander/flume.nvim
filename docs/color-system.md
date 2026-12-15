@@ -101,10 +101,11 @@ selection or diff fill, so they need dark text and deliberately chosen foregroun
 Dark palettes have more room for pastel syntax, but their ordinary text still does not need to be
 white. The roles stay consistent while the RGB values and contrast relationships change.
 
-Treat the four palettes as stable. Reopen a color only for a demonstrated readability, mapping or
-accessibility issue. Compare the same scene before and after the change, then check an unrelated
-scene for regressions. Keep the original if the difference is only a preference. Record significant
-visual changes in the [changelog](../CHANGELOG.md).
+Keep each palette's visual identity stable. Before v1.0, individual colors may change to address
+readability, accessibility, mapping or visual balance problems. Show the problem by comparing the
+same scene before and after the change, then check an unrelated scene for regressions. Keep the
+original if the difference is only a preference. Record significant visual changes in the
+[changelog](../CHANGELOG.md).
 
 ## Principles
 

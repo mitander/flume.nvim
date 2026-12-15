@@ -15,6 +15,13 @@ diagnostics to stand out.
 
 [Compare the palettes](docs/gallery.md) · [Why these colors?](docs/color-system.md)
 
+> [!NOTE]
+> Before v1.0, palette colors may change between releases as we refine contrast, readability and
+> visual balance. To keep your current colors, [pin an exact release tag](#install).
+>
+> Feedback and palette requests are welcome.
+> [Open an issue](https://github.com/mitander/flume.nvim/issues) with a screenshot or example if you can.
+
 ## Install
 
 Requires Neovim 0.9+ and a true-color terminal. Add this to your
@@ -74,8 +81,7 @@ They share semantic roles with palette-specific hues. Choose by background and a
 not by programming language. See the [design explanation](docs/color-system.md#palette-direction)
 for the reasoning.
 
-Pin a release tag or commit for a fixed appearance. The [changelog](CHANGELOG.md) records
-significant color changes.
+See the [changelog](CHANGELOG.md) for significant color changes.
 
 ## Usage
 
