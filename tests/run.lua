@@ -1753,8 +1753,10 @@ test("namespace rendering preserves global theme and callback ordering", functio
     local config, colors = vim.deepcopy(flume.config), vim.deepcopy(flume.colors)
     local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
     local terminal, background = vim.g.terminal_color_1, vim.o.background
-    local palette, observed = require("flume.palette").opal, nil
+    local palette, observed = flume.get_colors("opal"), nil
+    equal(pcall(flume.set_highlights, ns, palette, {}), false, "preview must specify its schema")
     flume.set_highlights(ns, palette, {
+        schema = "opal",
         styles = { comments = { italic = true } },
         highlights = {
             NamespaceCallbackProbe = function(c)
@@ -1765,6 +1767,7 @@ test("namespace rendering preserves global theme and callback ordering", functio
     })
     equal(observed, tonumber(palette.syntax_function:sub(2), 16), "callbacks see completed base highlights")
     equal(vim.api.nvim_get_hl(ns, { name = "Comment" }).italic, true, "namespace retains styles")
+    equal(vim.api.nvim_get_hl(ns, { name = "StatusLine" }).bg, color_number(palette.surface), "Opal preview surface")
     truthy(vim.deep_equal(config, flume.config), "namespace changed editor config")
     truthy(vim.deep_equal(colors, flume.colors), "namespace changed resolved colors")
     truthy(vim.deep_equal(normal, vim.api.nvim_get_hl(0, { name = "Normal", link = false })), "global Normal changed")

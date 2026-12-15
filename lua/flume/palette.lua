@@ -457,7 +457,7 @@ M.schemas = {
 
 -- Opal reserves its stronger lilac for the current row rather than the whole statusline.
 function M.statusline_bg(schema, colors)
-    return (schema == "opal" or colors == M.opal) and colors.surface or colors.surface_alt
+    return schema == "opal" and colors.surface or colors.surface_alt
 end
 
 function M.resolve(schema)

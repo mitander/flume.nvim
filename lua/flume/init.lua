@@ -119,9 +119,10 @@ end
 -- not select a palette, change config/terminal globals, or publish shared state.
 ---@param namespace integer
 ---@param c table<string, string>
----@param config table
+---@param config table Preview callers must supply the schema used to resolve c.
 function M.set_highlights(namespace, c, config)
-    local statusline_bg = require("flume.palette").statusline_bg(config.schema, c)
+    local schema = assert(config.schema, "Flume highlight rendering requires a schema")
+    local statusline_bg = require("flume.palette").statusline_bg(schema, c)
     local styles = config.styles or {}
     local function hi(group, opts)
         vim.api.nvim_set_hl(namespace, group, opts)
@@ -489,14 +490,21 @@ function M.set_highlights(namespace, c, config)
         set_highlight = hi,
     })
 
+    -- The optional icon provider rebuilds these groups on ColorScheme. Retain the
+    -- resolved definitions so its adapter need not run user callbacks twice.
+    local icon_highlights = {}
     for group, opts in pairs(config.highlights or {}) do
         if type(opts) == "function" then
             opts = opts(c)
         end
         if opts then
             hi(group, opts)
+            if group:match("^DevIcon") then
+                icon_highlights[group] = opts
+            end
         end
     end
+    return icon_highlights
 end
 
 function M.load(schema, colorscheme)
@@ -552,7 +560,7 @@ function M.load(schema, colorscheme)
         end
     end
 
-    M.set_highlights(0, c, M.config)
+    M.icon_highlights = M.set_highlights(0, c, M.config)
 
     require("flume.commands").register(M)
     -- Colorscheme-only startup gets the defaults once. Later repaints must not

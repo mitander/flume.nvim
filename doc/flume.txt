@@ -376,7 +376,10 @@ To apply Flume's RGB colors to nvim-web-devicons, opt in after provider setup:
 <
 This colors recognized identities for consumers such as fzf-lua and nvim-tree.
 Your provider still selects the glyphs and indexed terminal colors. Unknown
-identities keep their provider colors. Flume does not install a font.
+identities keep their provider colors. Exact highlights such as DevIconRs take
+precedence over Flume's icon colors. If a nonempty override or its link has
+no foreground, the adapter keeps the icon's RGB so provider lookups still
+work. Flume does not install a font.
 
 For other tools, use the icon_* colors in current/palette.json if you want to
 color your own file map. Flume's extras do not select file or folder glyphs.

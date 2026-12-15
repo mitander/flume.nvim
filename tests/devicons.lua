@@ -1,6 +1,84 @@
 local M = {}
 
 function M.register(test, equal)
+    test("exact icon highlights survive provider refresh without repeating callbacks", function()
+        local flume = require("flume")
+        local rust = { name = "Rs", color = "#112233" }
+        local calls = 0
+        local ok, err = xpcall(function()
+            flume.setup({
+                schema = "dusk",
+                watch_sync = false,
+                highlights = {
+                    DevIconRs = function(colors)
+                        calls = calls + 1
+                        return { fg = colors.syntax_function, bold = true }
+                    end,
+                },
+            })
+            require("flume.devicons").setup({
+                get_icons = function()
+                    return { rs = rust }
+                end,
+                set_up_highlights = function()
+                    vim.api.nvim_set_hl(0, "DevIconRs", { fg = rust.color })
+                end,
+            })
+            for index, schema in ipairs({ "dusk", "mira", "opal" }) do
+                if index > 1 then
+                    flume.apply(schema)
+                end
+                local hl = vim.api.nvim_get_hl(0, { name = "DevIconRs", link = false })
+                equal(hl.bold, true, "exact style")
+                equal(rust.color, flume.colors.syntax_function, "picker RGB")
+                equal(hl.fg, tonumber(rust.color:sub(2), 16), "provider and highlight agree")
+                equal(calls, index, "one callback per application")
+            end
+            vim.cmd("colorscheme default")
+            equal(rust.color, "#112233", "release overridden provider RGB")
+        end, debug.traceback)
+        pcall(vim.api.nvim_del_augroup_by_name, "FlumeDevicons")
+        flume.setup({ watch_sync = false })
+        assert(ok, err)
+    end)
+
+    test("foreground-free icon overrides keep provider RGB lookups usable", function()
+        local flume = require("flume")
+        local rust = { name = "Rs", color = "#112233" }
+        local custom = { name = "MyFormat", color = "#abcdef" }
+        local function check(icon, color)
+            local hl = vim.api.nvim_get_hl(0, { name = "DevIcon" .. icon.name, link = false })
+            equal(string.format("#%06x", hl.fg), color, icon.name .. " lookup RGB")
+            equal(icon.color, color, icon.name .. " picker RGB")
+            return hl
+        end
+        local ok, err = xpcall(function()
+            flume.setup({
+                watch_sync = false,
+                highlights = { DevIconRs = { bold = true }, DevIconMyFormat = { link = "CursorLine" } },
+            })
+            require("flume.devicons").setup({
+                get_icons = function()
+                    return { rs = rust, custom = custom }
+                end,
+                set_up_highlights = function()
+                    vim.api.nvim_set_hl(0, "DevIconRs", { fg = rust.color })
+                    vim.api.nvim_set_hl(0, "DevIconMyFormat", { fg = custom.color })
+                end,
+            })
+            for _, schema in ipairs({ "dusk", "opal" }) do
+                flume.apply(schema)
+                equal(check(rust, flume.colors.icon_copper).bold, true, "retained style")
+                equal(check(custom, "#abcdef").bg, tonumber(flume.colors.active_line:sub(2), 16), "linked background")
+            end
+            vim.cmd.colorscheme("default")
+            equal(rust.color, "#112233", "released provider RGB")
+        end, debug.traceback)
+        pcall(vim.api.nvim_del_augroup_by_name, "FlumeDevicons")
+        flume.setup({ watch_sync = false })
+        assert(ok, err)
+    end)
+
     test("devicons colors identities without owning provider glyphs or foreign schemes", function()
         local flume, fzf = package.loaded.flume, package.loaded["fzf-lua.devicons"]
         local ok, err = xpcall(function()
