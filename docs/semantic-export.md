@@ -20,6 +20,10 @@ writing a complete immutable set. Watch the data directory, not the resolved fil
 directory. Open the stable path again after a switch. Read schema metadata and colors from the same
 JSON document to avoid mixing activations.
 
+Flume only replaces `current` when it is a symlink to a recognized Flume set. If a file, directory
+or unrelated link occupies that path, synchronization stops. Inspect it and move it aside or choose
+a separate `FLUME_DATA_DIR`. Do not edit `current` while Flume is synchronizing.
+
 Canonical files also ship as `extras/palette/flume-<schema>.json`. These are fixed palettes, not the
 active selection. Editor-local overrides do not affect either export.
 

@@ -125,6 +125,19 @@ function M.forward_legacy()
     return ok, ok and nil or tostring(failure)
 end
 
+local function check_current(path)
+    local stat, err, code = uv.fs_lstat(path)
+    if not stat then
+        if code == "ENOENT" then
+            return
+        end
+        error("Could not inspect " .. path .. ": " .. tostring(err))
+    end
+    if stat.type ~= "link" or not recognized_set(uv.fs_readlink(path)) then
+        error("Refusing to replace " .. path .. "; move it aside before synchronizing Flume")
+    end
+end
+
 -- Publish canonical artifacts without loading the compiler or editor-local options.
 function M.activate(schema)
     local palette = require("flume.palette").get(schema or "dusk")
@@ -137,7 +150,7 @@ function M.activate(schema)
     local token = tostring(vim.fn.getpid()) .. "-" .. string.format("%.0f", uv.hrtime())
     local staged_set = extras .. "/.current-stage-" .. token
     local staged_link = extras .. "/.current-link-" .. token
-    local legacy_backup = extras .. "/.current-backup-" .. token
+    check_current(current)
     vim.fn.mkdir(staged_set, "p")
 
     local ok, result = xpcall(function()
@@ -202,6 +215,7 @@ function M.activate(schema)
                     if
                         kind == "directory"
                         and name:sub(1, #prefix) == prefix
+                        and recognized_set(name)
                         and identical_set(extras .. "/" .. name)
                     then
                         set_name = name
@@ -230,34 +244,11 @@ function M.activate(schema)
             error("Could not stage the active integration link: " .. tostring(link_error))
         end
 
-        local current_stat = uv.fs_lstat(current)
-        local migrated_directory = current_stat and current_stat.type == "directory"
-        if migrated_directory then
-            local moved, move_error = uv.fs_rename(current, legacy_backup)
-            if not moved then
-                error("Could not migrate the previous integration directory: " .. tostring(move_error))
-            end
-        end
-
+        -- Another publisher may have selected a different Flume set during staging.
+        check_current(current)
         local swapped, swap_error = uv.fs_rename(staged_link, current)
         if not swapped then
-            if migrated_directory then
-                local restored, restore_error = uv.fs_rename(legacy_backup, current)
-                if not restored then
-                    error(
-                        "Could not activate integration set ("
-                            .. tostring(swap_error)
-                            .. ") or restore the previous set ("
-                            .. tostring(restore_error)
-                            .. ")"
-                    )
-                end
-            end
             error("Could not activate integration set: " .. tostring(swap_error))
-        end
-
-        if migrated_directory then
-            vim.fn.delete(legacy_backup, "rf")
         end
         -- Retain immutable sets for concurrent readers and publishers.
         return changes
@@ -268,12 +259,6 @@ function M.activate(schema)
     end
     if not ok and uv.fs_stat(staged_set) then
         vim.fn.delete(staged_set, "rf")
-    end
-    if uv.fs_stat(legacy_backup) and not uv.fs_lstat(current) then
-        local restored, restore_error = uv.fs_rename(legacy_backup, current)
-        if not restored then
-            error(result .. "\nCould not restore previous integrations: " .. tostring(restore_error))
-        end
     end
 
     if not ok then

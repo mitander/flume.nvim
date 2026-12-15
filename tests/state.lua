@@ -91,10 +91,16 @@ function M.register(test, equal, truthy)
         local ok, err = xpcall(function()
             state.activate("mira")
             local original_set = uv.fs_readlink(state.get_current())
+            local backup = original_set .. "-backup"
+            vim.fn.system({ "cp", "-R", root .. "/" .. original_set, root .. "/" .. backup })
+            equal(vim.v.shell_error, 0, "copy identical but unrelated backup")
             vim.fn.writefile({ "corrupt" }, state.get_current() .. "/pi.json")
             state.activate("mira")
             local recovered_set = uv.fs_readlink(state.get_current())
             truthy(recovered_set ~= original_set, "corrupt set was reused")
+            truthy(recovered_set ~= backup, "unrecognized backup became active")
+            state.activate("mira")
+            equal(uv.fs_readlink(state.get_current()), recovered_set, "recovery set was not reusable")
 
             assert(uv.fs_unlink(root .. "/legacy"))
             assert(uv.fs_symlink(recovered_set, root .. "/legacy"))
@@ -114,6 +120,57 @@ function M.register(test, equal, truthy)
         if not ok then
             error(err)
         end
+    end)
+
+    test("publication refuses unrelated current paths before and during staging", function()
+        local state = require("flume.state")
+        local uv = vim.uv or vim.loop
+        local root = vim.fn.tempname()
+        local original_data, original_legacy = vim.env.FLUME_DATA_DIR, state.get_legacy_current
+        local symlink = uv.fs_symlink
+        vim.env.FLUME_DATA_DIR = root
+        state.get_legacy_current = function()
+            return root .. "/legacy"
+        end
+        local current = state.get_current()
+        local function refused()
+            local activated, reason = pcall(state.activate, "opal")
+            truthy(
+                not activated and tostring(reason):find("Refusing to replace " .. current, 1, true),
+                tostring(reason)
+            )
+            equal(uv.fs_lstat(root .. "/legacy"), nil, "refusal forwarded legacy state")
+            equal(#vim.fn.glob(root .. "/.current-link-*", false, true), 0, "staged link survived")
+            equal(#vim.fn.glob(root .. "/.current-stage-*", false, true), 0, "staged directory survived")
+        end
+        local ok, err = xpcall(function()
+            vim.fn.mkdir(current, "p")
+            vim.fn.writefile({ "notes" }, current .. "/notes.txt")
+            refused()
+            equal(vim.fn.readfile(current .. "/notes.txt")[1], "notes", "directory contents lost")
+            assert(uv.fs_rename(current, root .. "/personal"))
+            assert(symlink("personal", current))
+            refused()
+            equal(uv.fs_readlink(current), "personal", "unrelated link replaced")
+            assert(uv.fs_unlink(current))
+            vim.fn.writefile({ "original" }, current)
+            refused()
+            equal(vim.fn.readfile(current)[1], "original", "regular file replaced")
+            assert(uv.fs_unlink(current))
+
+            uv.fs_symlink = function(target, path, ...)
+                if path:find("/.current-link-", 1, true) then
+                    vim.fn.writefile({ "new file" }, current)
+                end
+                return symlink(target, path, ...)
+            end
+            refused()
+            equal(vim.fn.readfile(current)[1], "new file", "file created during staging replaced")
+        end, debug.traceback)
+        uv.fs_symlink = symlink
+        vim.env.FLUME_DATA_DIR, state.get_legacy_current = original_data, original_legacy
+        vim.fn.delete(root, "rf")
+        assert(ok, err)
     end)
 
     test("compatibility failures preserve shared activation and user paths", function()
