@@ -404,10 +404,10 @@ RELOAD BEHAVIOR ~
 
 :FlumeSync requests Ghostty reloads through AppleScript on macOS, or SIGUSR2
 on Linux when pkill is available. It sources ~/.tmux.conf when inside Tmux and
-notifies a linked ~/.pi/agent/themes/flume.json theme. Sync prints one success
-line, with manual reload hints only for installed adapter links that could not
-be refreshed. Apps must already select or include Flume. A reload request is
-not proof that the application applied it.
+notifies Pi when ~/.pi/agent/themes/flume.json links to the shared theme.
+Sync prints one success line, with manual reload hints only for installed
+adapter links that could not be refreshed. Apps must already select or include
+Flume. A reload request is not proof that the application applied it.
 Other apps need their own reload action or a new invocation; publishing an
 active set does not make them reload.
 

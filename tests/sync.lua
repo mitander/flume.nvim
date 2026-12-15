@@ -88,6 +88,85 @@ function M.register(test, equal, truthy)
         end
     end)
 
+    test("Pi notifications refresh only links that follow shared state", function()
+        local uv = vim.uv or vim.loop
+        local state = require("flume.state")
+        local activate, legacy = state.activate, state.get_legacy_current
+        local home, data = vim.env.HOME, vim.env.FLUME_DATA_DIR
+        local executable, symlink = vim.fn.executable, uv.fs_symlink
+        local root = vim.fn.tempname()
+        local path = root .. "/.pi/agent/themes/flume.json"
+        local current = root .. "/current/pi.json"
+        local personal = root .. "/personal.json"
+        local function notify()
+            return require("flume.sync").run({ schema = "opal", quiet = true }).pi_notified
+        end
+
+        local ok, err = xpcall(function()
+            vim.env.HOME, vim.env.FLUME_DATA_DIR = root, root
+            vim.fn.executable = function()
+                return 0
+            end
+            state.activate = function()
+                return {}
+            end
+            state.get_legacy_current = function()
+                return root .. "/legacy"
+            end
+            vim.fn.mkdir(vim.fs.dirname(path), "p")
+            vim.fn.mkdir(root .. "/set", "p")
+            vim.fn.writefile({ "theme" }, root .. "/set/pi.json")
+            vim.fn.writefile({ "personal" }, personal)
+            assert(symlink("set", root .. "/current"))
+            assert(symlink(root .. "/current", root .. "/legacy"))
+
+            local function check(target, expected)
+                assert(symlink(target, path))
+                local before = assert(uv.fs_lstat(path)).ino
+                equal(notify(), expected, target .. " notification")
+                equal(uv.fs_lstat(path).ino ~= before, expected, target .. " replacement")
+                equal(uv.fs_readlink(path), target, "Pi link retargeted")
+                assert(uv.fs_unlink(path))
+            end
+            check(personal, false)
+            check(root .. "/set/pi.json", false)
+            check(current, true)
+            check(root .. "/legacy/pi.json", true)
+            check("../../../current/pi.json", true)
+            check("../../../legacy/pi.json", true)
+            check("../../../set/pi.json", false)
+            check("../../../personal.json", false)
+            check("../../../missing/../current/pi.json", false)
+            vim.fn.mkdir(root .. "/other", "p")
+            assert(symlink("../set", root .. "/other/current"))
+            check("../../../other/current/pi.json", false)
+            assert(symlink(root .. "/other", vim.fs.dirname(path) .. "/alias"))
+            check("alias/../current/pi.json", true)
+            assert(uv.fs_unlink(vim.fs.dirname(path) .. "/alias"))
+            assert(uv.fs_unlink(root .. "/legacy"))
+            check(root .. "/legacy/pi.json", false)
+            check("../../../legacy/pi.json", false)
+
+            assert(symlink("../../../current/pi.json", path))
+            uv.fs_symlink = function(target, staged, opts)
+                local linked = assert(symlink(target, staged, opts))
+                assert(uv.fs_unlink(path))
+                assert(symlink(personal, path))
+                return linked
+            end
+            equal(notify(), false, "Pi link changed during staging")
+            equal(uv.fs_readlink(path), personal, "replacement link overwritten")
+            equal(#vim.fn.readdir(vim.fs.dirname(path)), 1, "staged link left behind")
+        end, debug.traceback)
+        uv.fs_symlink, vim.fn.executable = symlink, executable
+        state.activate, state.get_legacy_current = activate, legacy
+        vim.env.HOME, vim.env.FLUME_DATA_DIR = home, data
+        vim.fn.delete(root, "rf")
+        if not ok then
+            error(err)
+        end
+    end)
+
     test("sync feedback names only installed integrations needing a reload", function()
         local state = require("flume.state")
         local apps = require("flume.integrations").apps

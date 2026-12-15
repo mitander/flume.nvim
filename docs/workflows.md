@@ -146,9 +146,11 @@ setting in `opencode.json` instead.
 Run `:FlumeInstallExtras pi`, then select `flume` in Pi's theme settings. The installer links
 `~/.pi/agent/themes/flume.json` to the shared active theme.
 
-After `:FlumeSync`, Flume refreshes that link to notify Pi's theme watcher. If the running UI keeps
-the old palette, reselect the theme or restart Pi. The notification does not prove that the UI
-applied it.
+After `:FlumeSync`, Flume refreshes that link to notify Pi's theme watcher. Both absolute and
+relative links to `current/pi.json` work. Flume also recognizes the old checkout link while
+`extras/current` forwards to the shared directory. Links to fixed palettes or unrelated files stay
+untouched. If the running UI keeps the old palette, reselect the theme or restart Pi. The
+notification does not prove that the UI applied it.
 
 ### Fish
 

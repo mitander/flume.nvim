@@ -1,4 +1,5 @@
 local M = {}
+local uv = vim.uv or vim.loop
 
 local function reload_ghostty()
     -- Ghostty on GTK reloads its configuration on SIGUSR2.
@@ -41,30 +42,57 @@ local function reload_tmux()
     return vim.v.shell_error == 0
 end
 
--- Pi watches its theme directory, not the nested extras/current symlink target.
--- Atomically replacing the equivalent top-level symlink emits the filename event
--- Pi needs to hot-reload the newly activated palette.
-local function notify_pi()
-    local uv = vim.uv or vim.loop
-    if not vim.env.HOME or vim.env.HOME == "" then
+-- Resolve only the directory above current. A pinned set can resolve to
+-- today's active file without following the next switch.
+local function follows_current(source, current, filename)
+    local suffix = "/" .. vim.fs.basename(current) .. "/" .. filename
+    if source:sub(-#suffix) ~= suffix then
         return false
     end
-    local path = vim.env.HOME .. "/.pi/agent/themes/flume.json"
-    if vim.fn.getftype(path) ~= "link" then
-        return false
-    end
+    local parent = uv.fs_realpath(source:sub(1, -#suffix))
+    return parent and parent == uv.fs_realpath(vim.fs.dirname(current))
+end
 
+local function pi_link()
+    if not vim.env.HOME or vim.env.HOME == "" then
+        return nil
+    end
+    local app = require("flume.integrations").apps.pi
+    local path = vim.fn.expand(app.dest)
     local target = uv.fs_readlink(path)
     if not target then
-        return false
+        return nil
     end
 
+    -- Interpret relative targets from the link's directory, but recreate them verbatim.
+    local source = target
+    if target:sub(1, 1) ~= "/" then
+        source = vim.fs.dirname(path) .. "/" .. target
+    end
+    local state = require("flume.state")
+    local current = state.get_current()
+    if follows_current(source, current, app.current) then
+        return path, target
+    end
+    local legacy = state.get_legacy_current()
+    if follows_current(source, legacy, app.current) and uv.fs_readlink(legacy) == current then
+        return path, target
+    end
+end
+
+-- Pi watches its theme directory, so refresh the installed link to emit a filename event.
+local function notify_pi()
+    local path, target = pi_link()
+    if not path then
+        return false
+    end
     local staged = path .. ".flume-sync-" .. tostring(uv.hrtime())
     local linked = uv.fs_symlink(target, staged, { dir = false, junction = false })
     if not linked then
         return false
     end
-    local replaced = uv.fs_rename(staged, path)
+    local latest_path, latest_target = pi_link()
+    local replaced = latest_path == path and latest_target == target and uv.fs_rename(staged, path)
     if not replaced then
         uv.fs_unlink(staged)
         return false
@@ -106,7 +134,6 @@ function M.run(opts)
         for _, adapter in ipairs({
             { name = "ghostty", reloaded = result.ghostty_reloaded, hint = "Ghostty: reload configuration manually." },
             { name = "tmux", reloaded = result.tmux_reloaded, hint = "Tmux: source ~/.tmux.conf manually." },
-            { name = "pi", reloaded = result.pi_notified, hint = "Pi: reselect the flume theme or restart." },
         }) do
             local app = apps[adapter.name]
             local destination = vim.fn.expand(app.dest)
@@ -116,6 +143,9 @@ function M.run(opts)
             if installed and not adapter.reloaded then
                 message = message .. "\n" .. adapter.hint
             end
+        end
+        if not result.pi_notified and pi_link() then
+            message = message .. "\nPi: reselect the flume theme or restart."
         end
         vim.notify(message, vim.log.levels.INFO)
     end
