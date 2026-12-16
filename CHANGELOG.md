@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.4.0 (unreleased)
+## v0.4.0 — 2026-12-16
 
 ### Upgrade notes
 
@@ -42,6 +42,8 @@
 - In nvim-tree, the cursor row and active file use the active row background.
 - Pi's selected row and Lazygit's inactive selection now match their counterparts in Neovim.
 - `:FlumeSync` leaves unrelated and fixed-palette Pi theme links untouched.
+- If `FLUME_DATA_DIR` points to the checkout's `extras` directory through a symlink, syncing no
+  longer creates a loop that makes the active theme unreadable.
 - `:FlumeCompile` picks up changes to integration paths without a Neovim restart.
 - Fish uses the terminal's default foreground for ordinary text. Inode numbers in LSD have more
   contrast.
