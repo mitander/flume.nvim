@@ -1,8 +1,8 @@
 # Style
 
-Make semantic color decisions and their effects easy to follow. Use the same palette roles in
-highlights, exporters, tests and explanations. [Design](docs/DESIGN.md) assigns responsibilities,
-and the [color system](docs/color-system.md) defines role meanings and mapping rules.
+Use the same [color roles](docs/color-system.md) in highlights, exporters, tests and explanations.
+Check foreground and background pairs across all four palettes. See [Design](docs/DESIGN.md#ownership)
+to find where each mapping belongs.
 
 ## Names and control flow
 
@@ -50,12 +50,16 @@ Use isolated homes, application state and fixtures. Preserve existing working us
 
 ## Documentation responsibilities
 
-README owns orientation and quick start. CONTRIBUTING is the change entry point. AGENTS keeps
-repository-specific agent constraints. DEVELOPMENT owns setup and commands. TESTING owns check
-selection and evidence. DESIGN owns architecture and points to the color-system and semantic-export
-contracts. This guide owns code expression. The help file owns the complete user command/options
-reference. Gallery, language and palette pages own visual navigation. Showcase owns capture
-procedures. CHANGELOG records released and unreleased changes, not current implementation details.
+Keep each explanation in one place and link to it from shorter guides.
+
+- **Using Flume:** README introduces the theme and gets it running. The gallery, language and
+  palette pages show how it looks. The help file lists every command and option.
+- **Changing Flume:** CONTRIBUTING starts the review process. DEVELOPMENT covers setup and commands.
+  TESTING explains which checks to run and what they establish. Showcase covers capture procedures.
+  Keep code conventions here and repository-specific agent constraints in AGENTS.
+- **Understanding behavior:** DESIGN explains the architecture and links to the color system and
+  semantic export contracts. CHANGELOG records released and unreleased changes, not implementation
+  details.
 
 Use sentence-case ATX headings, language-tagged fences and a 100-column prose target. Keep exact
 code, format examples and generated tables intact. Update one owner per fact and repair links

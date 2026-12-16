@@ -1,7 +1,7 @@
 # Zig examples
 
-The same Zig source and Tree-sitter runtime in all four palettes.
-[Source and capture details](../showcase.md#code-examples).
+[Zig source](../../examples/flume.zig) · [Install Flume](../../README.md#install) ·
+[Why does my editor look different?](../gallery.md#why-does-my-editor-look-different)
 
 [Dusk](#dusk) · [Opal](#opal) · [Mira](#mira) · [Mesa](#mesa) · [All galleries](../gallery.md)
 

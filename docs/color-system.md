@@ -1,100 +1,77 @@
 # Flume color system
 
-A line of code can contain a function, a type, several variables and a field access. Giving every
-name a different color adds activity, but does not necessarily explain the line. Flume reserves
-color for a few recurring distinctions and leaves ordinary identifiers neutral.
-
-Consider this Go fragment:
+In the [Go example](languages/go.md), `Drain` uses the name `items` four times in three lines:
 
 ```go
-func findUser(id int) User {
-    return users[id]
-}
+items := q.items
+q.items = nil
+return items
 ```
 
-The function name and types use different color families. Keywords mark the control structure. `id`
-and `users` stay in the ordinary text color. You can follow the names without every repeated
-variable adding another accent. The [Go gallery](languages/go.md) shows the same idea in context.
+Which `items` did we just set to `nil`? Follow the accent. It marks the field on the right of the
+first line and the left of the second. The local stays in the ordinary text color. That's the slice
+`Drain` returns, even though the queue is now empty.
 
-The same restraint applies outside code. A diagnostic or selection needs to be noticeable without
-requiring the rest of the editor to become brighter. Backgrounds, ordinary text and state colors
-therefore have different jobs.
+Flume colors names by role. Leaving locals alone gives the field accent room to do its job.
 
 ## Palettes, roles and themes
 
-A **palette** is a complete named set of colors: Dusk, Opal, Mira or Mesa. The Lua option `schema`
-selects that name. It is not a separate kind of theme.
+A **palette** assigns colors to named **roles** such as `syntax_function`, `selection_bg` and
+`error`. The `schema` option selects a palette: Dusk, Opal, Mira or Mesa.
 
-A **role** names a color's job, such as `syntax_function`, `selection_bg` or `error`. A Neovim
-highlight group uses those roles to color part of the editor. For example, `Function` uses the
-function role. External **themes** map the same palette roles to another application's settings.
+Neovim highlight groups and external **themes** map these roles to each application's UI. Roles
+are independent of terminal color slots. Changing ANSI red doesn't change the error color.
 
-Changing a role is different from changing a terminal color slot. An error may share a red hue with
-ANSI red, but its meaning and override remain independent. This is what lets a light palette change
-its UI without treating every red item as an error or every green panel as a successful operation.
-
-The [generated palette manifest](palette-manifest.md) lists exact role values and tested contrast
-pairs. The sections below explain the design and the mapping rules behind them.
+The [palette manifest](palette-manifest.md) lists exact role values and tested contrast pairs.
 
 ## Palette direction
 
-Dusk, Opal, Mira and Mesa share semantic roles but may assign different hue families to them.
-Provider mappings and contrast targets stay consistent. Dusk and Mira use related violet dark
-canvases with different ink intensity. Opal pairs bright lilac paper with vivid inks. Mesa pairs
-darker mineral-gray paper with more restrained inks.
+Compare the [Go previews](languages/go.md) twice. First look at the empty space to the right of
+the code. Which background would you want to fill your screen? Then look at the body of `Push`.
+The same names get accents in every palette, but they stand out to different degrees.
 
-**Dusk** retains its violet dark canvas with amber types, blue functions, purple keywords, sage
-strings, rose-red properties and softened coral literals. Clearer fields balance the warm type and
-literal accents. The blue in the final `fmt` of `fmt::Debug::fmt` stands out from the colons but
-stays quieter than the amber type. Tags and attributes share that blue, so it also needs to work
-across a whole block of markup.
+**[Dusk](themes/dusk.md)** uses a dark violet background. Amber types and coral literals contrast
+with blue calls and sage strings. Tags and attributes share the function blue, so it needs to stay
+readable across a whole block of markup.
 
-**Mira** is the more open, easygoing dark palette, with a slightly lifted blue-violet canvas.
-Matte honey types, sky-blue calls, lavender keywords, rose-red fields, mint strings
-and peach literals provide gentle landmarks. Nearly achromatic text avoids a blue cast. Stronger
-chroma separates calls from mint strings and peach literals from honey types without brightening
-the whole file. Types and calls still lead frequently repeated fields and secondary text.
-Comments and punctuation use readable neutral grays, retaining the contrast target on diff surfaces.
-Coral-red errors and gold warnings keep stronger emphasis.
-UI focus and informational states retain their independent teal ink.
-Raised surfaces, cursor lines, statuslines and active rows stay quiet and close to the canvas.
+**[Mira](themes/mira.md)** is lighter than Dusk. The background leans blue-violet, but the text
+is nearly neutral. Look at `append(q.items, item)`. The blue in `append` picks out the call. Give
+`q` and `item` a little of that blue and the call has less to set it apart. Repeat that tint on
+every local in the file and blue starts to look like the color of the text itself.
 
-The dark palettes are close relatives rather than unrelated hue collections. Dusk keeps a deeper
-violet foundation, while Mira softens contrast between syntax families on a lighter, less violet
-canvas without sacrificing text readability. Both retain independent ANSI and file-icon
-inks. These can carry more color emphasis than source text without changing syntax or diagnostic
-roles. Review them on terminal output, picker icons and exported diff surfaces rather than forcing
-their RGB values to match syntax.
+Mint strings stand apart from sky-blue calls, and peach literals from honey types. Comments and
+ordinary punctuation stay gray and meet the contrast target even on diffs. Raised surfaces,
+cursor lines, statuslines and active rows stay close to the background. Coral-red errors and gold
+warnings stand out against it. Focus and information use a separate teal.
 
-**Opal** pairs light lilac paper with deep apricot types, vivid violet keywords, pink-berry fields,
-copper literals, eucalyptus strings and clear blue functions. In a row such as
-`operating_system: &'static str`, the long field name helps distinguish otherwise similar rows.
-Richer apricot keeps the short `str` visible beside the blue lifetime without muting the field.
-Numbers and booleans use a darker, redder copper to distinguish them from types.
-The cursor line and active list rows share a cool lilac fill.
-Statuslines use a quieter surface, with foreground emphasis marking the active pane.
-Both tiers and the pale green, gold, rose and blue
-diff fills retain readable syntax ink. Amber warnings keep their independent yellow fill.
+In both dark palettes, ANSI colors and file icons can carry more color than the code. Review them
+in terminal output, picker icons and exported diffs rather than matching their RGB values to syntax
+or diagnostic colors.
 
-**Mesa** uses a cool mineral gray that stays distinct from Opal even in an empty buffer. The
-cursor line and hover rows use a slightly darker gray. The active statusline and current picker
-row take the next step down. Both surfaces keep comments readable. Darker line numbers preserve
-gutter contrast.
+**[Opal](themes/opal.md)** uses a light lilac background. Deep apricot keeps types distinct from
+copper numbers and booleans. The cursor line and active list rows share a cool lilac fill.
+Statuslines use a quieter background and mark the active pane with the foreground. Warnings have a
+separate yellow fill.
 
-The gray keeps ochre local to types rather than tinting the whole editor. Deeper violet keywords
-and petrol-blue calls balance the jade strings and lighter berry fields. Clay sets
-`nil` apart from the keyword in `return nil` and the field in `q.items = nil`. Special punctuation,
-including TSX tag delimiters, shares that clay. These inks stay independent of diagnostics, success
-colors and UI focus.
+Compare the panes in [Opal's diff and selection](themes/opal.md#diagnostics-and-working-states).
+In the diff, you can read the change from `Hello` to `Welcome` without losing the green of the
+string or the blue of `Sprintf`. A selection has a different job. You want to see exactly how much
+you're about to replace. In the bottom pane, one light text color on a dark fill ties the comment
+and function signature together. Even the search underline on `greeting` survives.
 
-Choose by light or dark surroundings, canvas tint and ink intensity. There is no
-language-specific palette: a function has the same role whether you are reading Go or Rust. The
-[gallery](gallery.md) compares all four on the same fixtures.
+**[Mesa](themes/mesa.md)** uses cool mineral gray to keep the warmth of ochre types out of the
+background. The cursor line and hover rows are slightly darker, followed by the active statusline
+and current picker row. Comments stay readable on both surfaces. Darker line numbers preserve
+gutter contrast. Literals and special punctuation, including TSX tag delimiters, share a clay
+accent independent of diagnostics, success and focus colors.
 
-Review balance in type-heavy code with few strings as well as mixed examples. Repeated named types
-and constructors can dominate a real file even when a short, string-rich specimen looks balanced.
-Keep useful counterweights in frequently occurring roles rather than depending on rare literals or
-changing correct language-provider mappings to conceal a palette imbalance.
+### Review a palette change
+
+All four palettes share the same provider mappings and contrast targets. A type can clear the
+4.5:1 target against the background and still drown out the calls when it appears a dozen times.
+Compare the [same file in all four palettes](gallery.md). Check a stretch of declarations as well
+as code with plenty of strings. If the parser identified the types correctly, adjust the palette
+rather than reclassifying them.
 
 Light palettes are not inverted dark palettes. Pale backgrounds leave less room for a lighter
 selection or diff fill, so they need dark text and deliberately chosen foreground/background pairs.
@@ -173,6 +150,12 @@ retaining the search underline.
 | Values    | `syntax_string`, `syntax_boolean`, `syntax_constant`, `syntax_property` |
 | Detail    | `syntax_attribute`, `syntax_special`, `syntax_punctuation*`             |
 
+In `q.items = nil`, the [Go test case](../scripts/check-highlights.lua) expects `@property` on
+`items`. The [editor mapping](../lua/flume/init.lua) gives `@property` the `syntax_property` role.
+Each [palette](../lua/flume/palette.lua) supplies its color. The [palette tests](../tests/palette.lua)
+check the field color against the changed-word background in a diff. To check whether the Go queries
+actually emit `@property`, [run the parser check](#verify-language-highlighting).
+
 Comments and documentation share a quiet gray so long blocks of prose recede behind code.
 Both roles still target 4.5:1 on the canvas, cursor line, raised surfaces and diffs. In Mesa,
 changed words use a paler blue than the surrounding rose-gray line. This keeps edits inside a
@@ -183,8 +166,14 @@ Uppercase identifiers remain distinguishable without competing with function cal
 booleans, and built-in constants retain `syntax_boolean`; tags and symbol literals use
 `syntax_special` to preserve their accent independently of named constants.
 
-Specific Tree-sitter captures and LSP token types resolve through these families. Provider mappings
-follow these rules:
+#### When Tree-sitter and a language server disagree
+
+Put the cursor on a name and run `:Inspect` to see what each provider reported. A language server
+can tell a type parameter from a named type. For a field, Tree-sitter's `@property` can be more
+precise than a server's `variable` token. Flume leaves that broad token uncolored so the field
+keeps its accent.
+
+**Calls and types**
 
 - Constructors use `syntax_type`; they create typed values rather than behaving like ordinary
   functions. TypeScript and TSX `new` expressions share this rule. JSX component and native-element
@@ -200,6 +189,9 @@ follow these rules:
   literal white or a comment-like dimming rule. Parser-only highlighting retains the type capture
   when its queries cannot distinguish parameters from named types. Do not guess symbol identity
   from names.
+
+**Receivers, values and namespaces**
+
 - Receiver captures for Rust `self`, Python `self`/`cls`, Lua `self`, and TypeScript/TSX
   `this`/`super` use neutral identifier ink. The TypeScript queries also place built-in object
   references in this family. More specific call, property and module captures still win. Literal
@@ -218,6 +210,9 @@ follow these rules:
   syntactic roles more precisely. Readonly and static modifiers do not turn ordinary bindings or
   fields into constants. Python namespace tokens also defer because some servers apply them to
   imported modules, classes, and callables alike.
+
+**Keywords and macros**
+
 - Import keywords such as `use`, `from` and `import` follow the color and style of other keywords,
   as does legacy `Include`. In `use std::io`, only `use` takes the keyword style. Word-like
   operators follow punctuation. Preprocessor directives, including legacy `PreProc`, `Define`
@@ -306,10 +301,10 @@ staged GitSigns.
 
 ## Verify language highlighting
 
-Role-definition tests do not prove which captures a parser emits. The optional native lane opens
-representative Zig, Rust, Python, TypeScript, TSX, Go, and Elixir sources from `examples/`, plus
-focused receiver, constructor, binding and generic-fallback specimens including Lua. It checks
-actual captures and effective role colors in all four palettes.
+To find out which capture `NewQueue` actually gets, run the parser check. It opens Zig, Rust,
+Python, TypeScript, TSX, Go and Elixir files from `examples/` and checks both the captures and their
+resolved colors in all four palettes. Smaller examples, including Lua, isolate receivers,
+constructors, bindings and generic fallbacks.
 
 Install the corresponding parsers and queries, then run from the repository root:
 
@@ -330,8 +325,9 @@ nvim --headless --clean -c "lua dofile('scripts/check-semantic-tokens.lua')"
 This uses a private Go module, home and caches with dependency and toolchain downloads disabled.
 It checks generic declarations and references against named-type, function, factory-call and
 literal controls in every palette. Field tokens vary across gopls versions: older versions can
-emit broad variable tokens that defer to the separately checked parser roles. It observes actual gopls tokens and their resolved highlight roles,
-not rendered pixels or other language servers. The pinned snapshot lane runs both checkers.
+emit broad variable tokens that defer to the parser roles. This check observes gopls tokens and
+their resolved highlights, not rendered pixels or other language servers. The pinned snapshot
+environment runs both checks.
 
 To check Rust, use Neovim 0.11+ with the Rust parser and queries, `rust-analyzer` on `PATH`,
 Cargo and an installed Rust toolchain with `rust-src`:

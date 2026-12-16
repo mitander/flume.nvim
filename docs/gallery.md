@@ -1,50 +1,54 @@
 # Palette gallery
 
-Choose a palette by comparing the same code on different backgrounds. All four use the same color
-roles, so switching palettes does not change what a function, type or diagnostic means. Read
-[the design explanation](color-system.md) for the reasoning.
+Start with the background. For a dark editor, compare Dusk's deep violet with Mira's lighter
+blue-violet. For a light editor, try Opal's bright lilac next to Mesa's cooler gray.
+
+Then look at the repeated `self.items` and `self.count` in `push` below. How much do you want the
+fields to stand out? The [roles](color-system.md) stay the same whichever palette you pick.
+
+[Install Flume](../README.md#install) · [Browse by language](#browse-by-language) ·
+[Why does my editor look different?](#why-does-my-editor-look-different)
 
 ## Browse by palette
 
-Each preview shows the same Zig source with Tree-sitter. Click a preview or palette name for more
-languages, selections, diffs, diagnostics, completion, Go/Zig LSP hover examples, lualine, Neo-tree,
-and terminal-app snapshots. All maintained images use the same
-[reproducible capture pipeline](showcase.md).
+Each preview shows the same [Zig file](../examples/flume.zig). Open one to see selections, diffs,
+completion menus and terminal apps in that palette.
 
 ### [Dusk](themes/dusk.md)
 
-Violet dark background with amber types, blue functions and lavender keywords.
-
 [![Dusk palette in Neovim](../assets/screenshots/dusk/zig.png)](themes/dusk.md)
-
-### [Opal](themes/opal.md)
-
-Lilac-tinted light background with apricot types, vivid violet keywords, blue calls and pink-berry fields.
-
-[![Opal palette in Neovim](../assets/screenshots/opal/zig.png)](themes/opal.md)
 
 ### [Mira](themes/mira.md)
 
-Lifted blue-violet dark background with softened text and matte honey, sky-blue and lavender accents.
-
 [![Mira palette in Neovim](../assets/screenshots/mira/zig.png)](themes/mira.md)
 
-### [Mesa](themes/mesa.md)
+### [Opal](themes/opal.md)
 
-Mineral-gray paper with ochre types, deeper violet keywords, petrol-blue calls and jade strings.
+[![Opal palette in Neovim](../assets/screenshots/opal/zig.png)](themes/opal.md)
+
+### [Mesa](themes/mesa.md)
 
 [![Mesa palette in Neovim](../assets/screenshots/mesa/zig.png)](themes/mesa.md)
 
 ## Browse by language
 
-Compare all four palettes on one page:
+Pick a file to compare all four palettes. In Go, try following `items` through the three lines of
+`Drain`.
 
 [Go](languages/go.md) · [Rust](languages/rust.md) · [Python](languages/python.md) ·
 [TypeScript/TSX](languages/tsx.md) · [Zig](languages/zig.md) · [Elixir](languages/elixir.md) ·
 [TOML](languages/toml.md)
 
-Editor snapshots use real Tree-sitter and opaque backgrounds in Linux Ghostty. Your terminal, font,
-transparency, and language tools can change the appearance.
+## Why does my editor look different?
+
+**One name looks different.** Put the cursor on it and run `:Inspect`. The language previews use
+Tree-sitter without a language server. Your parser or queries may differ, or a language server may
+supply a more specific highlight. Compare [Go with and without gopls](languages/go.md#mira).
+
+**The whole file looks different.** Check that `:echo g:colors_name` shows the palette you picked
+and `:set termguicolors?` prints `termguicolors`. The [previews](showcase.md#canonical-editor-captures)
+use an opaque background and JetBrains Mono in Ghostty on Linux. Your font, terminal and
+transparency settings can change the result.
 
 [Install Flume](../README.md#install) · [Configure external tools](workflows.md) ·
 [Refresh screenshots](showcase.md)

@@ -7,24 +7,24 @@ Flume is a Neovim colorscheme inspired by
 [Jonathan Zawada's artwork for Flume](https://zawada.art/work/flume-skin/). It has two dark and two
 light palettes, with optional matching themes for your terminal and developer tools.
 
-The idea is to make code structure visible without coloring every identifier. Functions, types and
-fields have distinct roles. Ordinary variables stay neutral, leaving room for selections, diffs and
-diagnostics to stand out.
+In the [Go preview](docs/languages/go.md), `items := q.items` uses the same name twice. Only the
+field gets an accent. Flume keeps ordinary variables neutral so you can pick out fields, functions
+and types as you scan a file.
 
 ![Opal, Mesa, Mira, and Dusk in a cascading palette showcase](assets/screenshots/showcase.png)
 
 [Compare the palettes](docs/gallery.md) · [Why these colors?](docs/color-system.md)
 
 > [!NOTE]
-> Before v1.0, palette colors may change between releases as we refine contrast, readability and
-> visual balance. To keep your current colors, [pin an exact release tag](#install).
+> Before v1.0, palette colors may change between releases to improve contrast, readability and
+> visual balance. To keep your current colors, [pin a release](#choose-a-version).
 >
 > Feedback and palette requests are welcome.
 > [Open an issue](https://github.com/mitander/flume.nvim/issues) with a screenshot or example if you can.
 
 ## Install
 
-Requires Neovim 0.9+ and a true-color terminal. Add this to your
+You'll need Neovim 0.9+ and a true-color terminal. Add this to your
 [lazy.nvim](https://github.com/folke/lazy.nvim) configuration:
 
 ```lua
@@ -40,36 +40,30 @@ Requires Neovim 0.9+ and a true-color terminal. Add this to your
 }
 ```
 
-Install the plugin and restart Neovim. Run `:echo g:colors_name` to confirm `flume-dusk`. `setup()`
-applies the theme, so you don't need a separate `:colorscheme` call.
-
-`version = "*"` follows release tags rather than commits on `master`. Updates become available
-when a new release is tagged, and are installed when you update through lazy.nvim. To migrate an
-existing installation, add this option to your Flume spec, remove any explicit `branch`, `tag` or
-`commit` override, then run `:Lazy update flume.nvim`. If you already track unreleased `master`,
-this can move you back to the latest release. Read that release's documentation before switching.
-For a fixed appearance, replace `version` with the exact tag you want to keep. For example, use
-`tag = "v0.3.0"` to keep the v0.3.0 colors.
-
-To opt into unreleased development changes, replace `version = "*"` with these fields in the same
-spec:
-
-```lua
-version = false,
-branch = "master",
-```
-
-Existing installations without a release constraint still follow their configured branch. This
-README change does not switch them automatically.
+Install the plugin and restart Neovim. Run `:echo g:colors_name`. You should see `flume-dusk`.
+`setup()` applies the theme, so you don't need a separate `:colorscheme` call.
 
 With another plugin manager, select a release tag and put the two lines inside `config` in your
-`init.lua` after the plugin loads. Tree-sitter parsers and language servers are optional. Flume
-colors their output but does not install them.
+`init.lua` after the plugin loads.
+
+## Usage
+
+Switch to Opal in the current editor:
+
+```vim
+:colorscheme flume-opal
+```
+
+To start Neovim with Opal, set `schema = "opal"` in `setup()`. Neither change switches your
+terminal. To have it follow along, [set up a shared theme](#external-themes).
+
+Tree-sitter parsers and language servers are optional. Flume colors their output but doesn't install
+them. If a name [looks different from the gallery](docs/gallery.md#why-does-my-editor-look-different),
+put the cursor on it and run `:Inspect` to see which highlights apply.
 
 ## Palettes
 
-A **palette** is a complete set of colors for code and editor UI. The `schema` option selects its
-name. Each palette has a matching Neovim colorscheme name, such as `flume-dusk`.
+Use the short name in `schema` and the `flume-` prefix with `:colorscheme`.
 
 | Palette                     | Background           | Color direction                                                  |
 | --------------------------- | -------------------- | ---------------------------------------------------------------- |
@@ -78,22 +72,27 @@ name. Each palette has a matching Neovim colorscheme name, such as `flume-dusk`.
 | [Mira](docs/themes/mira.md) | Lifted blue-violet dark | Matte honey types, sky-blue calls, lavender keywords and mint strings |
 | [Mesa](docs/themes/mesa.md) | Mineral-gray light   | Ochre types, deeper violet keywords, petrol-blue calls and jade strings |
 
-They share semantic roles with palette-specific hues. Choose by background and accent intensity,
-not by programming language. See the [design explanation](docs/color-system.md#palette-direction)
-for the reasoning.
+[Compare by language](docs/gallery.md#browse-by-language) · [Palette design](docs/color-system.md#palette-direction)
 
-See the [changelog](CHANGELOG.md) for significant color changes.
+## Choose a version
 
-## Usage
+The example above uses `version = "*"`. When you update through lazy.nvim, you get tagged releases
+rather than every change on `master`. The [changelog](CHANGELOG.md) describes the color changes.
 
-Try another palette in the current editor:
+**Keep specific colors.** Replace `version = "*"` with an exact tag, for example `tag = "v0.3.0"`
+to keep the v0.3.0 colors.
 
-```vim
-:colorscheme flume-opal
+**Try unreleased changes.** Replace `version = "*"` with these fields:
+
+```lua
+version = false,
+branch = "master",
 ```
 
-Use `flume-dusk`, `flume-opal`, `flume-mira` or `flume-mesa`. To keep the choice at startup, change
-`schema` in your setup. This switches the editor only, not external applications.
+**Switch an existing installation to releases.** Without a release constraint, lazy.nvim keeps
+following your configured branch. If you're ahead of the latest tag, switching can take you back to
+an older version. Read that release's documentation first. Set `version = "*"`, remove any explicit
+`branch`, `tag` or `commit` override and run `:Lazy update flume.nvim`.
 
 Upgrading an older configuration? `:help flume-migration` explains the compatibility entry
 `colorscheme flume`, one-time option warnings and old extra paths
@@ -101,8 +100,8 @@ Upgrading an older configuration? `:help flume-migration` explains the compatibi
 
 ## Configuration
 
-Keep your options in one `setup()` call. For example, use italic comments and make the current line
-number follow the palette's accent:
+Each `setup()` call starts from the defaults. To try italic comments and a line number that follows
+the palette's accent, replace the `setup()` call in the install example:
 
 ```lua
 require("flume").setup({
@@ -116,8 +115,8 @@ require("flume").setup({
 })
 ```
 
-Run `:set cursorline number` to see the line number. For transparency, role-color overrides and
-other options, see `:help flume-options` ([online](doc/flume.txt)).
+Run `:set cursorline number` to see the result. The function uses the active palette's accent.
+See `:help flume-options` ([online](doc/flume.txt)) for transparency and other overrides.
 
 ## Integrations
 
@@ -138,20 +137,23 @@ Optional **extras** are theme files for Ghostty, Kitty, Tmux, LSD, OpenCode, Laz
 Delta and Pi. You can use a fixed palette or make configured applications follow a shared choice.
 They are not required for the Neovim colorscheme.
 
-Most extras use `:FlumeInstallExtras` with an application name. fzf and Delta use manual
-configuration. The [setup and reload table](docs/workflows.md#external-tools) covers installation,
-theme selection and reload behavior for every extra. Installing a file does not select its theme or
-make the application reload. If you already use v0.2 extras, follow the
+Start with the [setup and reload table](docs/workflows.md#external-tools). Check the destination
+first because `:FlumeInstallExtras` can replace existing symlinks. You still need to select the
+theme in the application. If you already use v0.2 extras, follow the
 [migration guide](docs/semantic-export.md#migration-from-checkout-owned-state) to relink them.
 
-Once the applications are configured, switch the editor and shared themes together:
+Once your applications are configured, switch this editor and publish the shared palette:
 
 ```vim
 :FlumeSync mira
 ```
 
-Other running Flume editors follow the switch by default. Startup following is opt-in. To keep an
-editor independent, set both `follow_sync = false` and `watch_sync = false`.
+Check the application window. Flume requests reloads where supported, but you may need to reload
+manually. [Ghostty still showing the old palette?](docs/workflows.md#ghostty)
+
+By default, another open Flume editor switches to Mira too. A new editor still starts with its
+configured palette. Set `follow_sync = true` to start with the shared choice, or set both
+`follow_sync = false` and `watch_sync = false` to keep an editor independent.
 See `:help flume-follow_sync`. External themes use default palette colors, not editor-local overrides.
 
 ## Troubleshooting
@@ -171,10 +173,11 @@ the old palette, see `:help flume-troubleshooting` ([online](doc/flume.txt)).
 
 ## Development
 
-Start with [Contributing](CONTRIBUTING.md). [Development](docs/DEVELOPMENT.md) covers local loading,
-reloads and artifact generation. [Testing](docs/TESTING.md) selects checks, and
-[Showcase](docs/showcase.md) covers capture production. [Design](docs/DESIGN.md) and
-[Style](STYLE.md) explain implementation responsibilities and conventions.
+Start with [Contributing](CONTRIBUTING.md) to prepare a change for review.
+
+- [Find where a color comes from](docs/DESIGN.md) and check the [style guide](STYLE.md).
+- [Load a checkout and regenerate themes](docs/DEVELOPMENT.md).
+- [Choose checks for your change](docs/TESTING.md) or [reproduce a screenshot](docs/showcase.md).
 
 ## License
 

@@ -1,12 +1,18 @@
 # Design
 
-Changing an editor's palette and publishing a shared integration set are different operations. A
-local override should not silently rewrite terminal themes, and a consumer should not observe a
-half-written set while another editor switches palettes.
+Neovim can be on Opal while Ghostty is still on Dusk. The two programs read different things:
 
-Flume keeps canonical colors, editor-local resolution, generated artifacts and shared activation
-with separate owners. The [color system](color-system.md) defines role meanings and contrast
-obligations. The [semantic export](semantic-export.md) owns the versioned consumer contract.
+- `:colorscheme flume-opal` changes [this editor's highlights](#resolve-an-editor-palette).
+- `:FlumeCompile` [regenerates the files under `extras/`](#compile-without-activating). It leaves
+  both the editor and the shared palette alone.
+- `:FlumeSync opal` [publishes Opal](#publish-shared-themes), requests reloads where supported
+  and applies Opal in this editor. Only the editor gets your local overrides.
+
+[Ghostty must still load the shared theme](workflows.md#ghostty). The sync message can't tell you
+what's on screen.
+
+The [color system](color-system.md) explains what the colors mean and which pairs need contrast.
+The [semantic export](semantic-export.md) describes how another program can read them.
 
 ## Ownership
 
@@ -26,23 +32,32 @@ obligations. The [semantic export](semantic-export.md) owns the versioned consum
 
 ## Resolve an editor palette
 
-The editor starts from a canonical schema. Global role overrides apply first, selected-schema
-overrides next and exact highlight overrides last. Generated extras use canonical palettes instead
-of editor-local options. [The color system](color-system.md#invariants) owns that ordering.
+Palette-specific `schema_overrides` take precedence over global `overrides`. Exact `highlights`
+apply last and affect only the named groups.
 
-Editor compatibility is normalized at setup and colorscheme entry points, not in the canonical
-palette registry or exporters. The legacy `flume` entry keeps the selected palette and canonical
-editor identity. Compatibility selectors warn once and normalize to `schema` before applying any
-state. Conflicts and unknown names fail rather than guessing. This keeps old editor configurations
-usable without creating alternate semantic-export identities or silently publishing shared themes.
-The [help reference](../doc/flume.txt) owns migration instructions.
+```text
+Palette defaults ─┬─► global overrides ─► palette overrides ─► exact highlights ─► editor
+                  └─► exporters ─► files in extras/
+```
 
-Startup following is opt-in. Running Flume editors watch shared activations by default. A changed
-activation refreshes the receiver's canonical palette module from its installed source, even when
-the schema name is unchanged. Local overrides, styles and exact highlights remain in effect. This
-refresh does not reload the whole plugin or read another editor's source files. Other installations
-need updated palette source. Identical palette metadata does not repaint the editor when only other
-shared artifacts change.
+The exporter never sees the overrides. See the [resolution rules](color-system.md#invariants) and
+`:help flume-highlights-option` ([online](../doc/flume.txt)).
+
+Older configurations can still select `flume`. If you're using Opal, that entry keeps Opal and
+records `flume-opal` as the colorscheme name. At setup, Flume warns once for each legacy selector
+and translates it to `schema` before applying anything. It rejects conflicting selectors and
+unknown names. Handling compatibility here keeps aliases out of the palette registry and exporters.
+It doesn't publish a shared theme. See `:help flume-migration` ([online](../doc/flume.txt)).
+
+### How editors follow shared changes
+
+By default, an open Flume editor watches for shared changes. A new editor only starts with the
+shared choice if you set `follow_sync = true`.
+
+Each editor refreshes the palette module from its own installation, even when the palette name
+stays the same. It keeps local overrides, styles and exact highlights without reloading the whole
+plugin. Separate installations need the same palette source to show the same defaults. Changes to
+other files in the set don't trigger a repaint if the palette metadata is unchanged.
 
 Palette read failures leave the editor unchanged. If applying fresh colors fails, the watcher
 restores the previous palette cache and options and attempts to repaint the old theme. A newer setup
@@ -50,15 +65,14 @@ or foreign colorscheme owns the editor instead of that rollback. Only successful
 the observed activation, so publishing the same set again can retry a failure. Errors, including a
 failed recovery repaint, are reported.
 
-An independent editor disables both `follow_sync` and `watch_sync`. The help reference
-([online](../doc/flume.txt)) owns the complete option and command behavior.
+To keep an editor independent, disable both `follow_sync` and `watch_sync`. See the
+[help reference](../doc/flume.txt) for all options and commands.
 
 ## Compile without activating
 
-Compilation writes canonical files under `extras/`. Contributor regeneration explicitly uses
-`compile_all({ activate = false })`, so refreshing committed output does not switch shared themes.
-The generated palette manifest comes from the canonical Lua source, not a second hand-maintained
-color table. [Development](DEVELOPMENT.md#regenerate-palette-artifacts) owns those commands.
+Both [regeneration commands](DEVELOPMENT.md#regenerate-palette-artifacts) read the Lua palettes.
+The first builds the manifest. The second calls `compile_all({ activate = false })` to refresh the
+files under `extras/` without switching shared themes. There's no second color table to keep in sync.
 
 ## Add an integration
 
@@ -68,7 +82,9 @@ compiler owns those writes and retains the `compile_<name>()` entry points. Shar
 health checks consume the same inventory. Keep app-specific color mappings in the renderer rather
 than inventing a configuration language for them.
 
-Static setup fragments can join the inventory without a palette renderer. The optional Fish tool
+### When the file is the same for every palette
+
+A static setup file needs an inventory entry but no renderer. The optional Fish tool
 fragment is shipped once, copied into each complete active set and installed separately from Fish
 syntax colors. It derives the stable shared path through its installation symlink. It normally
 configures fzf and Lazygit only when unset, and replaces only the world-writable-directory rule in
@@ -95,10 +111,9 @@ reloads source and compiles canonical extras without activation, then performs t
 reload or compilation failure stops before publication and reload requests. Save-time reload and
 `FlumeReload` remain editor-local. Release selection belongs to the plugin manager, not dev mode.
 
-Synchronization stages a complete set in the shared data directory, promotes it and atomically
-replaces the `current` symlink. Published sets are retained so readers of an earlier set are not
-invalidated by another activation. Consumers reopen the stable path after a switch and read schema
-metadata and colors from one document.
+Flume stages a complete set in the shared data directory, promotes it and atomically replaces the
+`current` symlink. It retains older sets for readers already using them. After a switch, reopen
+`current/palette.json` and read the palette name and colors from the same document.
 
 Legacy checkout forwarding is transitional and must preserve unrelated paths. Its refusal and
 recovery rules remain in
@@ -114,7 +129,7 @@ while exercising Pi's filesystem notification. Native terminal reloads and visua
 manual. Preparation does not launch apps, install tools, change live configuration or approve a
 baseline. The trial is configuration isolation, not an OS sandbox.
 
-Defined roles, generated configuration, real parser captures, exact pixels and live application
-reloads answer different questions. [Testing](TESTING.md) selects their owners and limits.
-[Showcase](showcase.md) explains real capture provenance. No generated comparison or baseline update
-can decide readability or approve itself.
+A correct file on disk won't tell you whether the open window changed. Choose a
+[test that observes the result](TESTING.md) you care about. For screenshots, check
+[how the image was captured](showcase.md) and review it for readability before accepting a new
+baseline.

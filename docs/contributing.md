@@ -1,7 +1,7 @@
 # Contributing
 
-The contributor entry point is now [CONTRIBUTING.md](../CONTRIBUTING.md). Existing section links
-below lead to the current owners:
+Start with [Contributing](../CONTRIBUTING.md) to prepare a change for review. If you followed an
+older link, jump straight to the instructions you need:
 
 - <a id="local-development"></a>[Setup and local loading](DEVELOPMENT.md#setup)
 - <a id="checks"></a>[Commands and artifact regeneration](DEVELOPMENT.md#edit-and-check)
@@ -9,5 +9,5 @@ below lead to the current owners:
 - <a id="design-and-visual-review"></a>[Design](DESIGN.md), [color review](integration-review.md)
   and [capture procedures](showcase.md)
 
-[Style](../STYLE.md) owns code expression, [Development](DEVELOPMENT.md) owns setup and commands,
-and [Testing](TESTING.md) selects completion checks and evidence.
+Check the [style guide](../STYLE.md) before editing and the
+[required checks](TESTING.md#required-checks-for-a-change) before review.

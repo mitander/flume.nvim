@@ -1,7 +1,7 @@
 # Semantic palette export
 
-Flume publishes a generic color contract for custom consumers. Application-specific UI mappings
-belong in the consumer, not in Flume.
+Read `current/palette.json` to follow `:FlumeSync` in another application. Flume exports colors by
+role. Your application maps those roles to its UI.
 
 ## Find the active export
 
@@ -15,10 +15,12 @@ The default is `stdpath("data") .. "/flume"`. Set `FLUME_DATA_DIR` before starti
 another absolute directory or share state between different Neovim application profiles. Configure
 consumers with the printed path rather than guessing a plugin-manager location.
 
-Read `<data-dir>/current/palette.json`. Flume atomically replaces the `current` symlink after
-writing a complete immutable set. Watch the data directory, not the resolved file or previous set
-directory. Open the stable path again after a switch. Read schema metadata and colors from the same
-JSON document to avoid mixing activations.
+Open `<data-dir>/current/palette.json`. To follow changes, **watch the data directory** and reopen
+that same path after a switch. Flume writes a complete immutable set, then atomically replaces the
+`current` symlink. If you watch the resolved file or its parent set instead, you'll still be
+watching the old palette.
+
+Read `schema`, `appearance` and `colors` from one document to avoid mixing palettes during a switch.
 
 Flume only replaces `current` when it is a symlink to a recognized Flume set. If a file, directory
 or unrelated link occupies that path, synchronization stops. Inspect it and move it aside or choose
@@ -42,7 +44,7 @@ All roles in the [palette manifest](palette-manifest.md) are exported. Role mean
 [color system](color-system.md). Consumers may ignore additional roles. Removing or changing the
 meaning of a role requires a new format version; adding roles or palettes does not.
 
-Example envelope, with only three colors shown for brevity:
+Here's what the reader sees for Opal, with just three roles shown:
 
 ```json
 {
@@ -73,14 +75,20 @@ Example envelope, with only three colors shown for brevity:
 
 ## Migration from checkout-owned state
 
-v0.3 stores active sets outside the plugin checkout. Startup can read a valid old
-`extras/current/schema` until the first synchronization. Successful synchronization forwards the old
-`extras/current` symlink to the new owner and emits a directory event for legacy watchers when the
-checkout is writable. Old sets are retained.
+Since v0.3, the active files live outside the plugin checkout. If your tools still read
+`extras/current`, move them to the shared directory so they keep working when a plugin manager
+replaces the checkout.
 
-Relink installed integrations with `:FlumeInstallExtras`. Update manual includes to
-`<data-dir>/current/...`. The forwarding link is transitional: deleting the plugin checkout still
-breaks paths through it, but direct links to the data directory survive replacement.
+1. Run `:FlumeSync` and [find the shared directory](#find-the-active-export).
+2. Check the destinations with `:FlumeExtras`. The installer can replace existing symlinks.
+   Run `:FlumeInstallExtras` with the [app name](workflows.md#external-tools) for each integration
+   you want to relink.
+3. Change manual includes to `<data-dir>/current/...`.
+
+Until the first sync, startup can read a valid old `extras/current/schema`. On a writable checkout,
+a successful sync forwards the old `extras/current` symlink to the shared directory and emits a
+directory event for legacy watchers. Flume retains the old sets. The forwarding link only works as
+long as the checkout exists.
 
 A short-lived exclusive directory lock serializes legacy forwarding between Flume activations. A
 stale lock is not stolen; if no Flume process is synchronizing, remove `extras/current.flume-lock`

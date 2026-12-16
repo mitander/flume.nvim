@@ -1,15 +1,17 @@
 # External-tool recipes
 
-Extras are color configuration files for applications outside Neovim. Choose a
-[fixed palette](#fixed-palettes) if you want an application to stay on one palette, or use the
-shared paths below to follow `:FlumeSync`. Neither is required to use Flume in Neovim.
-
-The [help reference](../doc/flume.txt) lists exact installation destinations, active filenames and
-shared-data options.
+Extras are optional themes for tools outside Neovim. Choose a [fixed palette](#fixed-palettes) or
+follow `:FlumeSync` with the recipes below. For paths and shared directory options, see
+`:help flume-extras` ([online](../doc/flume.txt)).
 
 ## External tools
 
-Choose your application below. Installing a link does not select its theme or reload it.
+**Check the destination before installing.** Run `:FlumeExtras` to see the paths. The installers
+refuse regular files and directories but can replace existing symlinks.
+
+Each row shows how to follow the shared palette. Read “install `ghostty`” as
+`:FlumeInstallExtras ghostty`, and likewise for the other installers. fzf and Delta use manual
+includes instead. You still need to select the theme in the application and reload it.
 
 | Application                         | One-time setup                                                         | After `:FlumeSync`                                               |
 | ----------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------- |
@@ -25,32 +27,39 @@ Choose your application below. Installing a link does not select its theme or re
 | [fzf](#fzf)                         | Set `FZF_DEFAULT_OPTS_FILE`                                            | New invocations read the options                                 |
 | [Delta](#delta)                     | Include the generated Git configuration                                | New invocations read the theme                                   |
 
-Here, “install `ghostty`” means `:FlumeInstallExtras ghostty`, and likewise for the other named
-installers. They refuse regular files and directories but replace symlinks. Check the destination
-before installing if you already manage a theme there. fzf and Delta use manual includes instead.
-
-Run `:FlumeSync` once to publish the active set. For recipes that need its absolute path, run:
+When you're ready to share the editor's current palette, run `:FlumeSync`. If a recipe calls for
+an absolute path, print the shared directory in Neovim:
 
 ```vim
 :lua print(require("flume").get_sync_dir())
 ```
 
-Replace `/absolute/path/to/flume-data` below with that directory. Keep includes in your own shell
-and application configuration. Merge the examples into existing settings rather than replacing your
-whole configuration. Shared themes use the palette's default colors, not editor-local overrides.
+Substitute that directory for `/absolute/path/to/flume-data` below. Keep `current/` in the path.
+That's the part Flume switches when you change palettes. Merge the examples into your existing
+settings. Shared themes use the palette's default colors, even if you override them in Neovim.
 
 ### Ghostty
 
-Run `:FlumeInstallExtras ghostty`, then add this to your Ghostty config:
+**First setup.** Check `~/.config/ghostty/themes/flume`. The installer can replace a
+symlink there. Run `:FlumeInstallExtras ghostty`, then add this to your Ghostty config:
 
 ```ini
 theme = flume
 ```
 
-Reload Ghostty's configuration to see the theme. Future `:FlumeSync` calls request reloads through
-AppleScript on macOS, or `SIGUSR2` on Linux when `pkill` is available. Reload manually if that
-request is unavailable or the running application does not apply it. See
-[Ghostty's theme configuration](https://ghostty.org/docs/config/reference#theme).
+Reload [Ghostty's configuration](https://ghostty.org/docs/config/reference#theme) to see the theme.
+
+**Neovim is light, but Ghostty is still dark.** `:colorscheme flume-opal` changes just this
+editor. Run `:checkhealth flume` and compare `Palette loaded` with `Synchronized schema`.
+
+- If the shared palette is different or missing, `:FlumeSync opal` publishes Opal for every
+  editor and tool following the shared palette. You don't need `:FlumeCompile`. It regenerates
+  files without switching themes.
+- If the shared palette is already Opal, check the Ghostty link and `theme = flume`, then reload
+  Ghostty manually. A fixed theme such as `flume-dusk` won't follow the switch.
+
+Flume requests a reload through AppleScript on macOS or `SIGUSR2` on Linux when `pkill` is
+available. The sync message confirms publication. Check the window to see whether Ghostty applied it.
 
 ### Kitty
 
@@ -112,8 +121,9 @@ LSD reads `colors.yaml` from its configuration directory. If your LSD configurat
 location. Older LSD versions can use `theme: ~/.config/lsd/colors.yaml`; LSD 1.2 warns that this
 path-based setting is deprecated.
 
-Run `lsd -l` to see metadata colors. New invocations read the shared palette; file-name colors still
-follow `LS_COLORS`. Classic mode disables color. See
+Run `lsd -l`. If the permissions and dates changed color but the filenames didn't, the theme is
+working. LSD reads the shared palette for metadata on each invocation and `LS_COLORS` for filenames.
+Classic mode disables color. See
 [LSD's configuration guide](https://github.com/lsd-rs/lsd#customizing-lsd-configuration-and-theming).
 
 For readable world-writable directory names (`drwxrwxrwx`), `:FlumeExtras` prints Fish and Bash/Zsh
@@ -154,16 +164,17 @@ notification does not prove that the UI applied it.
 
 ### Fish
 
-Run `:FlumeInstallExtras fish` to choose how to load Fish colors:
+Check the destination below before confirming. The installer can replace an existing symlink,
+but refuses regular files and directories. Run `:FlumeInstallExtras fish` to choose how to load
+Fish colors:
 
 - **Yes** links the active fragment into `~/.config/fish/conf.d/flume.fish`, or
   `$XDG_CONFIG_HOME/fish/conf.d/flume.fish` when set. New Fish shells load it automatically.
 - **No** leaves your files alone and prints the manual snippet below with your actual active path.
   Canceling makes no changes.
 
-The installer never edits `config.fish`. It refuses existing regular files and directories, but may
-replace an existing symlink after confirmation. Fish loads `conf.d` before `config.fish`, so later
-color settings can override Flume. If that happens, source the active fragment after those settings
+The installer never edits `config.fish`. Fish loads `conf.d` before `config.fish`, so later color
+settings can override Flume. If that happens, source the active fragment after those settings
 in your Fish `config.fish` instead:
 
 ```fish
@@ -191,23 +202,22 @@ replace your prompt or key bindings. Existing shells need to source the active f
 
 ### Fish tool setup
 
-Fish 3.5+ users can replace manual fzf, Lazygit and filename-color plumbing with an optional setup
-fragment:
+To configure fzf, Lazygit and filename colors together in Fish 3.5+, run this in Neovim:
 
 ```vim
 :FlumeInstallExtras fish_tools
 ```
 
-Choose **Install** to link `conf.d/flume-tools.fish`. **Do not install** or cancel leaves files
-unchanged. Installation does not change an existing shell.
+Choose **Install** to link `conf.d/flume-tools.fish`. Choose **Do not install** or cancel to leave
+files unchanged.
 
-The installer then prints two quoted `source` commands. Run one in Fish:
+Neovim can't change the environment of the shell that started it. To use the settings right away,
+choose **one** of the two `source` commands the installer prints and run it in Fish:
 
-- The first preserves configured tools' exports and supplies Flume defaults for unset tools.
-- The second adds `--adopt` to replace the current session's fzf/Lazygit exports instead.
+- **Keep your settings.** The first fills in missing exports without replacing existing ones.
+- **Try Flume for this session.** The second uses `--adopt` to replace the fzf and Lazygit exports.
 
-Both commands apply the filename-color rule described below. Neovim cannot change the parent shell's
-environment. There is no need to clear variables or restart Fish.
+Both commands apply the filename-color rule below. You don't need to restart Fish.
 
 This is separate from `:FlumeInstallExtras fish`, which only installs command-line syntax and pager
 colors. Neither command edits `config.fish`. Normal startup respects explicit tool exports.
@@ -230,11 +240,9 @@ reloaded. The manual recipes below remain available for other shells or custom a
 
 ### fzf
 
-fzf supports `FZF_DEFAULT_OPTS_FILE` and reads the file for each invocation. Use this instead of
-copying theme options into `FZF_DEFAULT_OPTS` at shell startup. Keep unrelated options in
-`FZF_DEFAULT_OPTS`. FZF reads the options file first, then `FZF_DEFAULT_OPTS`, then command-line
-options. Remove copied `--color` settings from the latter two if they override the file's colors.
-This route follows the shared `:FlumeSync` choice, not editor-local colorscheme switches.
+Point `FZF_DEFAULT_OPTS_FILE` at the shared file instead of copying colors into your shell at
+startup. Each new fzf process reads the file again, so the next search picks up `:FlumeSync`.
+For pickers that should follow `:colorscheme` instead, see [fzf inside Neovim](#fzf-inside-neovim).
 
 Fish:
 
@@ -248,9 +256,10 @@ Bash or Zsh:
 export FZF_DEFAULT_OPTS_FILE=/absolute/path/to/flume-data/current/fzf.opts
 ```
 
-This follows future synchronizations for new fzf invocations, including shell integrations. An
-already running fzf instance does not reload. If your fzf lacks this option, upgrade it or load the
-file in a wrapper per invocation.
+Close any open picker and start another one, including when you use a shell shortcut. If the colors
+haven't changed, check for `--color` in `FZF_DEFAULT_OPTS` and on the command line. fzf reads those
+in that order after the file, so either can override it. Keep unrelated options. If your fzf lacks
+file support, upgrade it or load the file in a wrapper on each invocation.
 
 #### fzf inside Neovim
 

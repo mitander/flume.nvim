@@ -1,15 +1,18 @@
 # Opal examples
 
-Light palette with lilac-tinted paper, deep apricot types, vivid violet keywords, blue functions and
-pink-berry fields.
-[Compare palettes](../gallery.md) · [Design ideas](../color-system.md#palette-direction).
+Try `:colorscheme flume-opal` for a light lilac background with apricot types, violet keywords
+and berry fields.
+
+[Install Flume](../../README.md#install) · [Compare palettes](../gallery.md) ·
+[Why these colors?](../color-system.md#palette-direction)
 
 [Go](#go) · [Working states](#diagnostics-and-working-states) · [Completion](#completion) ·
 [LSP](#lsp) · [Integrations](#integrations) · [More languages](#more-languages)
 
 ## Go
 
-[Compare palettes](../languages/go.md#opal)
+[Compare palettes](../languages/go.md#opal) ·
+[Why does my editor look different?](../gallery.md#why-does-my-editor-look-different)
 
 ![Opal Go syntax](../../assets/screenshots/opal/go.png)
 
@@ -58,21 +61,19 @@ pink-berry fields.
 
 ## Diagnostics and working states
 
-Real diff panes, changed words, search matches, selection, and fixture diagnostics with signs,
-underlines, and virtual text.
+Neovim diff panes with search matches, a selection and sample diagnostics.
 
 ![Opal diagnostics, selection, search, and diffs](../../assets/screenshots/selection/opal/go.png)
 
 ## Completion
 
-Real gopls candidates in Blink's bordered menu with syntax-highlighted documentation.
+Blink completion menu with suggestions from gopls.
 
 ![Opal completion menu](../../assets/screenshots/completion/opal/go.png)
 
 ## LSP
 
-These captures combine Tree-sitter, semantic tokens, and server-provided hover signatures from gopls
-and ZLS. Diagnostics are suppressed here.
+Tree-sitter with semantic tokens and hover signatures from gopls and ZLS. Diagnostics are hidden.
 [Capture provenance and supported versions](../showcase.md#working-state-and-lsp-captures).
 
 ### Go with gopls
@@ -85,9 +86,9 @@ and ZLS. Diagnostics are suppressed here.
 
 ## Integrations
 
-[Setup recipes](../workflows.md#external-tools) · [Lualine setup](../workflows.md#lualine). These
-snapshots use real apps through Linux Ghostty; Pi/OpenCode restore synthetic offline sessions. They
-do not qualify macOS Ghostty or Kitty rendering.
+[Configure your tools](../workflows.md#external-tools) or [set up lualine](../workflows.md#lualine).
+
+Captured in Ghostty on Linux, not macOS or Kitty. Pi and OpenCode use synthetic offline sessions.
 
 ### Lualine
 

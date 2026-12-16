@@ -1,7 +1,7 @@
 # TypeScript and TSX examples
 
-The same TSX source and Tree-sitter runtime in all four palettes.
-[Source and capture details](../showcase.md#code-examples).
+[TSX source](../../examples/flume.tsx) · [Install Flume](../../README.md#install) ·
+[Why does my editor look different?](../gallery.md#why-does-my-editor-look-different)
 
 [Dusk](#dusk) · [Opal](#opal) · [Mira](#mira) · [Mesa](#mesa) · [All galleries](../gallery.md)
 

@@ -1,16 +1,16 @@
 # Contributing
 
-Start with [README](README.md) to install and use Flume. Read [Style](STYLE.md), the affected
-[design boundary](docs/DESIGN.md), implementation and direct tests before changing behavior.
+For a highlight fix, use `:Inspect` to identify the affected group. Include a small example and
+the language or plugin. For a palette change, compare all four palettes on ordinary text,
+selections, diffs and diagnostics.
 
-For a highlight fix, name the language or plugin, affected group and a small example that shows the
-problem. For a palette change, compare all four palettes and check selections, diffs and diagnostics
-as well as ordinary text.
+See the [README](README.md#install) for installation. Before changing behavior, read the
+[style guide](STYLE.md), the relevant [design](docs/DESIGN.md), implementation and tests.
 
 ## Setup
 
-[Development](docs/DEVELOPMENT.md#setup) lists tools and local loading options. Prepare Neovim,
-Python and the pinned StyLua explicitly. Checks do not install tools or activate shared themes.
+[Load your checkout](docs/DEVELOPMENT.md#setup) with Neovim, Python and the pinned version of
+StyLua available. The checks won't install tools or switch shared themes.
 
 ## Make a change
 
@@ -28,13 +28,13 @@ resulting outputs. Do not hand-edit the generated palette manifest or extras.
 
 ## Checks and review
 
-[Testing](docs/TESTING.md#required-checks-for-a-change) selects parser, integration and screenshot
-evidence. The ordinary gate is parser-free. It cannot prove actual language captures or external
-application reloads. Screenshot baseline updates do not approve themselves.
+Run the [checks for your change](docs/TESTING.md#required-checks-for-a-change) and report what you
+observed. `./scripts/check` runs without parsers. It can tell you which color a capture would use,
+but not whether the parser emits that capture or a running application picked up a new theme.
 
 Capture real application output rather than recoloring pixels or assigning syntax colors by hand.
-Use [Showcase](docs/showcase.md) for the maintained pipeline and its platform limits. Keep missing
-native evidence explicit. Changes to authorization, durable ordering, recovery, hostile input or
+[Compare the screenshots](docs/showcase.md) and review any new baseline visually. Say which native
+checks you couldn't run. Changes to authorization, durable ordering, recovery, hostile input or
 frozen external contracts require independent read-only review and the applicable checks.
 
 ## User-state safety

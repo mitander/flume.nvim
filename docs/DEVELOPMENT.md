@@ -1,13 +1,13 @@
 # Development
 
-Prepare a local checkout, format a change and run the source gate from the repository root.
-[Testing](TESTING.md) selects additional evidence. None of these source commands needs a shared
-palette activation.
+You can try a new color in one editor, regenerate the terminal themes and run the tests without
+switching any other application. Run shell commands from the repository root. See
+[Testing](TESTING.md#required-checks-for-a-change) for checks specific to your change.
 
 ## Setup
 
-Have Neovim, Python 3.11+ and StyLua 2.5.2 on `PATH`. StyLua matches the version used in CI. Install
-tools separately before checking. The gate never installs them.
+Put Neovim, Python 3.11+ and StyLua 2.5.2 on `PATH`. That's the StyLua version CI uses.
+`./scripts/check` doesn't install tools.
 
 Load the checkout through your plugin manager or Neovim runtime path. For local reload-on-save,
 enable development mode in that editor:
@@ -16,13 +16,12 @@ enable development mode in that editor:
 require("flume").setup({ schema = "dusk", dev = true })
 ```
 
-After editing source, run `:FlumeSync` to reload source, regenerate extras and synchronize the
-current palette. Add a palette name to switch at the same time. Development mode enables this source
-refresh. Normal users sync bundled artifacts without regeneration.
+Save a Lua file under `lua/` or run `:FlumeReload` to reload only this editor. See `:help flume-dev`
+([online](../doc/flume.txt)) for scope and error recovery. The checks don't require `dev`.
 
-Save-time reload and `:FlumeReload` update only the editor. Use them when checking a change without
-publishing it to external tools. See `:help flume-dev` ([online](../doc/flume.txt)) for scope and
-recovery. Development mode is local editor configuration, not a source-check prerequisite.
+**Use `:FlumeSync` only when you want to switch shared themes too.** With `dev = true`, it reloads
+source and regenerates extras before sharing the current palette. Add a palette name to switch at
+the same time. Without development mode, the command uses the bundled files.
 
 ## Edit and check
 
@@ -31,12 +30,13 @@ stylua --verify .
 ./scripts/check
 ```
 
-The first command formats Lua and verifies the resulting syntax tree. The gate checks formatting,
-runs headless Lua tests, artifact/manifest consistency, local documentation links, whitespace, shell
-syntax and Python tests. Screenshot preflight checks committed provenance and dimensions without
-opening an interactive editor or external application.
+StyLua formats Lua and verifies the resulting syntax tree. Check the
+[formatting exclusions](../STYLE.md#formatting-and-lints) before formatting individual files.
 
-[Style](../STYLE.md#formatting-and-lints) owns layout choices and exact-fixture exclusions.
+`./scripts/check` checks formatting, whitespace, shell syntax and local documentation links. It runs
+headless Lua and Python tests and compares generated files with their sources. Screenshot preflight
+checks the recorded inputs and image dimensions without opening an interactive editor or capturing
+new images.
 
 ## Regenerate palette artifacts
 
@@ -73,8 +73,9 @@ The separate snapshot lane needs Python 3.11+ and a running local Docker-compati
 ./scripts/snapshots update
 ```
 
-[Showcase](showcase.md#reproducible-integration-snapshots) owns provisioning, focused selection,
-reports and publication behavior. The first run downloads/builds its pinned environment. `test`
-never updates baselines. `update` replaces images only after the requested captures succeed, but
-still requires visual review. Neither command is needed for an editorial-only change that leaves
-capture inputs and visual claims unchanged.
+Run `test` to compare images without changing the baselines. Use `update` only for an intentional
+change. It replaces images after the requested captures succeed. Review the result visually.
+
+The first run downloads and builds the pinned environment. See
+[Showcase](showcase.md#reproducible-integration-snapshots) to select scenes and read the report.
+Skip both commands for editorial changes that leave capture inputs and visual claims unchanged.

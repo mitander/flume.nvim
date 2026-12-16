@@ -1,8 +1,8 @@
 *flume.txt*	Four palettes for Neovim and matching developer-tool themes
 *flume.nvim* *flume*
 
-Flume keeps ordinary identifiers neutral and uses color for syntax and state.
-The Neovim colorscheme works on its own. External themes are optional.
+To try a palette in this editor, see |flume-usage|. To switch several editors
+and external tools together, see |:FlumeSync|. External themes are optional.
 
 ==============================================================================
 CONTENTS                                                      *flume-contents*
@@ -19,15 +19,14 @@ CONTENTS                                                      *flume-contents*
 ==============================================================================
 SETUP                                                            *flume-setup*
 
-Install mitander/flume.nvim with your plugin manager. Requires Neovim 0.9+
-with a true-color terminal. Once the plugin is on 'runtimepath':
+You'll need Neovim 0.9+ and a true-color terminal. Install mitander/flume.nvim
+with your plugin manager. Run this after the plugin is on 'runtimepath':
 >
     vim.opt.termguicolors = true
     require("flume").setup({ schema = "dusk" })
 <
-The editor now uses Dusk. :echo g:colors_name should print flume-dusk.
-setup() configures and applies the theme; no :colorscheme call is needed.
-Each setup() starts from defaults, so include all your options in one call.
+:echo g:colors_name should print flume-dusk. setup() applies the theme and
+starts from defaults each time. Keep all your options in one call.
 
 If you do not need Lua options, use this alternative in init.vim:
 >
@@ -83,9 +82,9 @@ Try another palette without changing shared external themes:
 >
     :colorscheme flume-opal
 <
-This keeps the configured styles and overrides. Change `schema` in your setup
-for the next startup. To change the shared theme as well, use |:FlumeSync|.
-See |flume-watch_sync| for how other editors follow that choice.
+This editor now uses Opal with your existing styles and overrides. To keep
+Opal at startup, set `schema` to "opal" in your setup. To switch the shared
+theme too, use |:FlumeSync|. See |flume-watch_sync| for other open editors.
 
 For italic comments and a custom current line number, replace your setup with:
 >
@@ -137,10 +136,10 @@ terminal_colors ~                                      *flume-terminal_colors*
     use |flume-extras| for that.
 
 watch_sync ~                                                *flume-watch_sync*
-    Follows shared palette activations, including new colors for the same schema.
-    Refreshes canonical palette data from this editor's installed Flume source,
-    retaining local overrides, styles and exact highlights. The receiving editor
-    does not need dev enabled. Other installations need updated palette source.
+    Follows shared palette changes, including new colors for the same palette.
+    Each editor reads its own installed palette source and keeps local
+    overrides, styles and exact highlights. Update the source in each
+    installation. The receiving editor doesn't need dev mode.
     Unchanged palettes do not repaint, even if other shared artifacts change.
     A failed refresh reports an error and can retry when the same set is synced
     again. Enabled by default, including colorscheme-only startup without setup().
@@ -261,9 +260,9 @@ Commands become available when Flume is loaded.
     See |flume-extras| for per-app behavior.
 
 :FlumeInstallExtras [app]                                *:FlumeInstallExtras*
-    Link an external theme at a standard destination. With no argument, link
-    all supported install destinations, with separate Fish consent prompts.
-    See |flume-install-extras| before running it.
+    Check |flume-install-extras| first. The installer can replace symlinks.
+    Give an app name to link one theme. With no argument, Flume tries all
+    supported destinations, with separate Fish consent prompts.
 
 :FlumeExtras                                                    *:FlumeExtras*
     Open a scratch buffer with the current paths and shell link instructions
@@ -296,17 +295,11 @@ Palette   extras/palette/flume-dusk.json            palette.json
 
 INSTALL AND SELECT                                      *flume-install-extras*
 
-For example, install the Ghostty theme from Neovim:
->
-    :FlumeInstallExtras ghostty
-<
-Then add `theme = flume` to your Ghostty config and reload it. Installing the
-file alone does not select the theme. Switch the shared palette with:
->
-    :FlumeSync mira
-<
-The installer creates the active set if needed. Supported app arguments and
-symlink destinations:
+Check the destination before installing. Flume can replace existing symlinks
+but refuses regular files and directories. Preserve your settings before
+moving a file aside. The installer creates the active set if needed.
+
+Supported app arguments and symlink destinations:
 
     ghostty   ~/.config/ghostty/themes/flume
     kitty     ~/.config/kitty/themes/flume.conf
@@ -318,9 +311,16 @@ symlink destinations:
     fish_tools ~/.config/fish/conf.d/flume-tools.fish (same XDG rule)
     pi        ~/.pi/agent/themes/flume.json
 
-It refuses existing regular files and directories, but replaces existing
-symlinks. Check the destination first if you already manage a theme there.
-Move an existing file aside only after preserving any personal settings.
+For example, install the Ghostty theme from Neovim:
+>
+    :FlumeInstallExtras ghostty
+<
+Then add `theme = flume` to your Ghostty config and reload it. Installing the
+file alone does not select the theme. Switch the shared palette with:
+>
+    :FlumeSync mira
+<
+
 The optional Lazygit extra requires Lazygit 0.66.2+ and Delta on PATH. Upgrade
 before loading it. The fragment uses the current, non-migrating theme and diff
 renderer keys so Lazygit does not rewrite the immutable published theme.
@@ -346,7 +346,7 @@ Optional Fish 3.5+ tool setup:
 >
     :FlumeInstallExtras fish_tools
 <
-Choose Install to link conf.d/flume-tools.fish. Do not install or cancel makes
+Choose Install to link conf.d/flume-tools.fish. Declining or canceling makes
 no changes. The helper configures fzf's active options file, Lazygit's layered
 config and the non-sticky world-writable-directory LS_COLORS rule.
 
@@ -424,8 +424,9 @@ get_active_schema() returns the validated shared schema, or nil when absent.
 For custom consumers, current/palette.json contains the default palette colors.
 Its format and atomic-switch contract are in docs/semantic-export.md.
 
-After upgrading from checkout-owned state, run :FlumeSync and
-:FlumeInstallExtras, then update manual includes to <data-dir>/current/.
+After upgrading from checkout-owned state, run :FlumeSync. Check the symlink
+destinations in |flume-install-extras| before reinstalling each extra with
+:FlumeInstallExtras {app}. Update manual includes to <data-dir>/current/.
 Recognized legacy checkout links are forwarded when writable, but direct data
 links survive plugin replacement. Migration details: docs/semantic-export.md.
 
@@ -468,12 +469,15 @@ Colors differ from the previews ~
     |:Inspect| and UI groups with :highlight GroupName.
 
 Palette changes unexpectedly or resets at startup ~
-    Running-editor and startup selection are separate. See |flume-watch_sync|
-    and |flume-follow_sync|. To isolate an editor, disable both options.
+    If the palette changes while you're editing, check |flume-watch_sync|.
+    If it changes when you restart, check `schema` and |flume-follow_sync|.
+    Disable both sync options to keep this editor independent.
 
 External app stays on the old palette ~
-    Check the selected theme/include, then the link reported by
-    :checkhealth flume. Use the stable current/ path, not a resolved set path.
+    Run :checkhealth flume. Compare "Palette loaded" (this editor) with
+    "Synchronized schema" (shared). Use |:FlumeSync| to share a change.
+    If the shared palette is correct, check which file the app loads. Keep
+    current/ in the path. A link to a specific set stays on that set.
     Reload the app or start a new invocation as described in |flume-extras|.
     Local `overrides` do not alter external themes; see |flume-overrides|.
 

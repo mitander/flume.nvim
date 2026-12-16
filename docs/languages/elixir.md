@@ -1,7 +1,7 @@
 # Elixir examples
 
-The same Elixir source and Tree-sitter runtime in all four palettes.
-[Source and capture details](../showcase.md#code-examples).
+[Elixir source](../../examples/flume.ex) · [Install Flume](../../README.md#install) ·
+[Why does my editor look different?](../gallery.md#why-does-my-editor-look-different)
 
 [Dusk](#dusk) · [Opal](#opal) · [Mira](#mira) · [Mesa](#mesa) · [All galleries](../gallery.md)
 

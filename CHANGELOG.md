@@ -26,25 +26,25 @@
 
 ### Highlighting
 
-- Use the same foreground for ordinary code and default terminal text in each palette. Lighten
-  comments in Opal and Mesa.
-- Give modules and namespaces a cooler, more muted rose than fields. Import keywords now use the
-  same color and style as other keywords.
-- Make line numbers, staged GitSigns numbers, inlay hints and code lenses easier to read. Keep
-  deprecated completion labels legible on both normal and selected rows.
-- Give Rust prelude variants such as `Some` and `Ok` type colors with or without rust-analyzer.
+- Ordinary code and default terminal text now share a foreground in each palette. Comments are
+  lighter in Opal and Mesa.
+- Modules and namespaces use a cooler, more muted rose than fields. Import keywords now match
+  other keywords in color and style.
+- Line numbers, staged GitSigns numbers, inlay hints and code lenses are easier to read. Deprecated
+  completion labels stay legible on both normal and selected rows.
+- Rust prelude variants such as `Some` and `Ok` use type colors with or without rust-analyzer.
   Associated constants such as `u32::MAX` keep neutral constant colors.
 
 ### Integrations
 
-- Add [opt-in nvim-web-devicons colors](doc/flume.txt) that follow palette switches and respect
-  exact `DevIcon` highlight overrides. The provider still chooses the glyphs.
-- Highlight the cursor row and active file in nvim-tree with the active row background.
-- Align Pi's selected row and Lazygit's inactive selection with the corresponding editor surfaces.
-- Leave unrelated and fixed-palette Pi theme links untouched during `:FlumeSync`.
-- Make `:FlumeCompile` pick up changes to integration paths without restarting Neovim.
-- Use the terminal's default foreground for ordinary text in Fish and improve inode number contrast
-  in LSD.
+- You can [opt in to nvim-web-devicons colors](doc/flume.txt) that follow palette switches and
+  respect exact `DevIcon` highlight overrides. The provider still chooses the glyphs.
+- In nvim-tree, the cursor row and active file use the active row background.
+- Pi's selected row and Lazygit's inactive selection now match their counterparts in Neovim.
+- `:FlumeSync` leaves unrelated and fixed-palette Pi theme links untouched.
+- `:FlumeCompile` picks up changes to integration paths without a Neovim restart.
+- Fish uses the terminal's default foreground for ordinary text. Inode numbers in LSD have more
+  contrast.
 
 ## v0.3.0 — 2026-11-24
 

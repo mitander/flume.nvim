@@ -1,8 +1,6 @@
 # Testing
 
-Choose observations that can expose the changed behavior. Defined highlight roles do not prove what
-a parser emits. Exact pixels preserve a captured result, but do not decide whether it is readable.
-[Development](DEVELOPMENT.md) owns prerequisites and commands.
+Run the [local checks](DEVELOPMENT.md#edit-and-check) and any additional checks for your change.
 
 ## Required checks for a change
 
@@ -16,41 +14,41 @@ a parser emits. Exact pixels preserve a captured result, but do not decide wheth
 | External application reload behavior                                                 | Applicable checks and observation in the actual application                 |
 | Authorization, durable ordering, recovery, hostile input or frozen external contract | Applicable checks plus independent read-only review                         |
 
-Missing required evidence leaves the change incomplete. Do not activate shared themes or update a
-baseline just to make a check pass. Editorial-only changes with unchanged capture inputs and visual
-claims do not need new screenshots.
+If you can't run a required check, report what's missing. The change is still incomplete. Don't
+activate shared themes or update a baseline just to make a check pass. You don't need new
+screenshots for editorial changes that leave capture inputs and visual claims unchanged.
 
 ## Test boundaries
 
-The ordinary gate checks Lua formatting/behavior, generated artifacts and manifests, links,
-whitespace, syntax and Python tooling. It launches headless Neovim but needs no language parsers,
-language servers or external application instances. Preflight validates existing screenshot
-provenance and dimensions. It does not capture a new scene.
+**Local checks.** `./scripts/check` starts headless Neovim and checks Lua formatting and
+behavior, generated files and manifests, links, whitespace, syntax and Python tooling. It needs no
+language parsers, language servers or running external applications. Screenshot preflight verifies
+the recorded inputs and dimensions of existing images. It doesn't capture a new scene.
 
-Cross-process sync checks keep one editor running while a separate headless Neovim publishes with
-`FlumeSync`. They inspect the receiver's live global highlight RGB values, not just its schema name.
-They cover same-schema color edits, fresh colors on schema switches, local options, unchanged
-palettes, failed reads/applications and retrying the same published set. Host reload adapters are
-disabled and shared state, source edits and the publisher's home stay private. These checks do not
-qualify different installed palette versions or external-application reloads.
+**Cross-process sync.** One editor runs `:FlumeSync` while the tests read live global highlight
+RGB values in another. This catches changes even when the palette name stays the same. Tests also
+cover palette switches, local options, unchanged colors and retries after a palette fails to load
+or apply. Tests disable host reload adapters and isolate shared state, source edits and the
+publisher's home. They don't check different installed palette versions or external app reloads.
 
-[Native language checks](color-system.md#verify-language-highlighting) open representative fixtures
-with real Tree-sitter parsers and queries in all four palettes. They do not run language servers.
-LSP checks additionally need the relevant server and inspection of semantic-token modifiers.
+**Tree-sitter.** The
+[native language checks](color-system.md#verify-language-highlighting) open examples with real
+Tree-sitter parsers and queries in all four palettes. They don't run language servers.
+
+**Language servers.** Check the token type and its modifiers.
 The [native gopls checker](color-system.md#verify-language-highlighting) uses an isolated module to
 observe generic declarations and references plus control roles in all palettes. It does not prove
 rust-analyzer, ZLS, Python or TypeScript server behavior. For Rust role changes, run the separate
 [`check-rust-roles.lua` lane](color-system.md#verify-language-highlighting) to compare parser-only
 and settled rust-analyzer colors in a private Cargo package.
 
-For the named lualine integration, supply an installed checkout explicitly:
+**Lualine.** Point the named theme test at an installed lualine checkout:
 
 ```sh
 FLUME_LUALINE_RUNTIME=/path/to/lualine.nvim nvim --headless --clean -c "lua dofile('tests/lualine.lua')"
 ```
 
-This supplements the parser-free gate. It does not qualify another plugin version or external-app
-reload.
+This checks the supplied version, not other lualine versions or external app reloads.
 
 ## Native shell-tool integration
 
@@ -81,10 +79,11 @@ For Lazygit exporter changes, run Lazygit 0.66.2+ with Delta, Git, Neovim and Tm
 FLUME_NATIVE_LAZYGIT=1 python3 -m unittest discover -s tests -p 'integration_review.py'
 ```
 
-This publishes from a private checkout through the public installer and loads the installed theme
-link in a private Tmux server and Git fixture. It checks both symlink targets and every published
-file's bytes against observations saved before Lazygit starts, while running and after exit. A legacy
-configuration control must trigger migration writes through the same link chain.
+Lazygit can migrate an old configuration by writing through a symlink. The link still points to
+the right file, but its contents have changed. The test publishes from a private checkout through
+the public installer and opens the linked theme in a private Tmux server and Git fixture. It
+compares both link targets and every published file's bytes before launch, while Lazygit runs and
+after it exits. As a control, a legacy configuration must trigger writes through the same links.
 
 The same lane observes selected-folder foreground/background, author, branch and inactive-heading
 RGB values in all four palettes. It records actual Delta invocations and checks the rendered diff
@@ -166,9 +165,9 @@ isolation/command checks and skips this installed-application lane.
 
 ## Snapshot and color evidence
 
-[Showcase](showcase.md) owns the pinned capture environment, scene inventory, source/image sidecars,
-exact comparisons and update rules. Linux Ghostty captures do not qualify macOS Ghostty or Kitty
-rendering. Selection, tabs and live reload remain separate native observations.
+Use [Showcase](showcase.md) to reproduce a scene, inspect its recorded inputs and compare exact
+pixels before updating a baseline. The images show Ghostty on Linux. Check Ghostty on macOS and
+Kitty separately, along with selection, tabs and live reload.
 
 [Integration review](integration-review.md) measures actual exported foreground/background pairs and
 contrast targets. HTML color previews are not native screenshots or automatic aesthetic approval.

@@ -1,8 +1,7 @@
 # Review integration colors
 
-Use one report to compare all four palettes and inspect actual foreground/background mappings. It
-measures contrast; it does not decide whether a palette is aesthetically balanced or readable in an
-application.
+The report measures foreground and background contrast across all four palettes. Check readability
+in the application itself.
 
 From the repository root:
 
@@ -10,16 +9,19 @@ From the repository root:
 python3 scripts/review-integrations.py --baseline-ref v0.2.0
 ```
 
-Open `/tmp/flume-integration-review.html` in a browser. Each integration has four columns. Red
-markers identify pairs below their target; blue outlines identify changes from the baseline. Select
-**Show only changed pairs** to narrow a large review. The palette hierarchy section is new and has
-no v0.2 baseline export.
+Open `/tmp/flume-integration-review.html` in a browser. Each column shows one palette.
+
+- **Red markers** flag pairs below their contrast target.
+- **Blue outlines** mark changes since the baseline. A changed pair can still meet its target.
+
+Select **Show only changed pairs** to narrow a large review. There's no v0.2 export to compare
+against in the palette hierarchy section.
 
 Use `--baseline-ref HEAD` to compare uncommitted exporter changes with the current commit. Omit the
 option to measure the current artifacts without a baseline. The generator reads files and Git
-objects only; it does not activate a palette or modify application configuration.
+objects only. It doesn't activate a palette or modify application configuration.
 
-For machine-readable snapshot evidence:
+To save the resolved colors, targets and ratios as JSON:
 
 ```sh
 python3 scripts/review-integrations.py \
@@ -27,10 +29,9 @@ python3 scripts/review-integrations.py \
   --json-output /tmp/flume-integration-pairs.json
 ```
 
-The JSON contains resolved colors, targets, and ratios. A changed snapshot requires review, not
-automatic acceptance. The committed generated themes already preserve exact exporter mappings; tests
-additionally check contrast math, alias resolution, selected-match combinations, current RGB output,
-and historical xterm-256 color resolution.
+Review changes to the JSON alongside the generated theme diff. The theme files show exactly what
+the exporter wrote. Tests also check contrast math, alias resolution, matches on selected rows,
+current RGB output and how historical xterm-256 colors resolve.
 
 ## What is measured
 

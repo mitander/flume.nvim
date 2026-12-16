@@ -1,12 +1,12 @@
 # Showcase production
 
-Use this guide to capture, compare and update the gallery, integration and README images. To browse
-existing images, open the [gallery](gallery.md).
+Capture and compare the [gallery](gallery.md), integration and README images. Use a
+[focused run](#focused-runs) for a single application, palette or scene.
 
 Run commands from the repository root on macOS or Linux with Python 3.11+ and a running local
 Docker-compatible runtime. The first run downloads and builds the pinned environment. Later runs
 reuse it. Captures use isolated state and open no desktop windows. They need no Screen Recording or
-Accessibility permissions. The complete portfolio can take several minutes.
+Accessibility permissions. Capturing every scene can take several minutes.
 
 ## Reproducible integration snapshots
 
@@ -16,21 +16,28 @@ Compare fresh captures with the committed images:
 ./scripts/snapshots test
 ```
 
-`test` freezes its inputs, runs the existing native editor checkers when editor scenes are selected,
-captures the selected scenes, generates their derived images, and compares exact pixels against the
-published images. It never changes those images or the baseline manifest. Missing evidence, changed
-environment, changed pixels, or failed capture produces a nonzero exit status. There is no pixel
-tolerance or automatic approval.
+Open the temporary HTML report at the printed path. Compare the expected image, the fresh capture
+and the image that highlights their differences. Even one changed pixel fails the comparison.
+`test` never replaces an image or edits the baseline manifest.
 
-The command prints a temporary HTML report with expected, actual, and visible difference images.
-Failed capture, manifest validation, composition and comparison retain named regular partial
-artifacts under `capture/`, plus container stdout/stderr even if the case log never opened.
-`failure.json` identifies the stage, case or selected cases, exit status or exception, and rejected
-unsafe paths. Retention never follows output symlinks. `native.log` retains the parser, gopls
-semantic-token and installed-lualine checker output. `native-container.log` also covers failures
-before that log opens. CI runs the same command in a separate job and retains its report.
+The command freezes its inputs, runs native editor checks if you selected editor scenes, captures
+the scenes and builds any images derived from them. Missing evidence, a different environment or a
+failed capture also gives a nonzero exit status. CI runs the same command in a separate job and
+keeps the report.
 
-When the source change intentionally requires new captures, update the published images:
+### If the comparison fails
+
+- Start with `failure.json` for the stage, affected cases, exit status or exception and any paths
+  rejected as unsafe.
+- Check `capture/` for partial output from capture, manifest validation, composition or comparison.
+  The runner keeps named regular files without following output symlinks. It keeps container stdout
+  and stderr even if the case log never opened.
+- For editor scenes, check `native.log` for parser, gopls semantic token and installed lualine
+  results. If the run failed before that log opened, check `native-container.log`.
+
+### Update the baselines
+
+Once you've checked why the images changed, generate candidate baselines:
 
 ```sh
 ./scripts/snapshots update
@@ -53,7 +60,8 @@ environment, not input hashes; editor preflight additionally checks source prove
 
 ### Focused runs
 
-Filters are repeatable:
+Use `--app`, `--schema` and `--scene` to narrow a run. You can repeat filters. The two `test`
+examples only compare images. The `update` examples replace the selected baselines:
 
 ```sh
 ./scripts/snapshots test --app fzf
@@ -62,15 +70,17 @@ Filters are repeatable:
 ./scripts/snapshots test --app neovim --scene neovim-completion-go
 ```
 
-Integration runs also generate that app's contact sheet. Zig syntax runs generate the README hero.
-For partial palette updates, composition combines the new captures with committed, verified
-unselected captures. Unselected records retain their original input fingerprints. Because those
-fingerprints cover the staged source broadly, an unrelated fixture edit can leave historical hashes
-in unselected records even when their pixels are unaffected. Run a full update after the last fixture
-edit when the whole portfolio must describe the finished source. Refresh all palettes when changing
-the environment. Composition requires identical complete recorded environments across its four
-inputs, including render settings, font checksums, Mesa version and geometry, as well as the current
-build-recipe digest. Matching recipe hashes alone do not establish compatible captures.
+The Delta example replaces only Opal's capture. To rebuild the contact sheet, the runner combines
+it with the verified Dusk, Mira and Mesa images already in Git. Those three keep their original
+input fingerprints. The Zig example rebuilds the README composite.
+
+Fingerprints cover more than one fixture, so an unrelated edit can leave older hashes on images
+whose pixels haven't changed. If every record needs to reflect the finished source, run a full
+update after the last fixture edit.
+
+**If the environment changed, refresh all four palettes.** To combine images, the runner requires
+the current build recipe digest and identical recorded environments, including render settings,
+font checksums, Mesa version and geometry. Matching recipe hashes alone aren't enough.
 
 Palette/exporter changes still need the generated-extra refresh described in the
 [development commands](DEVELOPMENT.md#regenerate-palette-artifacts). App fixtures consume the
@@ -248,11 +258,11 @@ to check the log parser. The native capture lane checks actual parser roles, not
 
 ## README composite
 
-The normal snapshot commands generate and test `assets/screenshots/showcase.png`: a 2800 × 1720
-cascade of Opal, Mesa, Mira, and Dusk Zig captures over the original artwork. Dusk is the foreground
-sample. Composition runs through pinned Pillow in the capture environment; it preserves capture
-colors, rounded corners, and aspect ratios. Each window fits within both size bounds so its
-statusline stays inside the canvas. There is no manual screenshot or separate ImageMagick step.
+You don't need to take a desktop screenshot or run ImageMagick. The snapshot commands build and
+check `assets/screenshots/showcase.png` with the pinned version of Pillow. The 2800 × 1720 image
+layers the Opal, Mesa, Mira and Dusk Zig captures over the original artwork, with Dusk in front.
+Pillow preserves colors, rounded corners and aspect ratios. Each window fits both dimensions so
+its statusline stays in the frame.
 
 ## Integration contact sheets
 
