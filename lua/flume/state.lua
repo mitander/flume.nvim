@@ -75,8 +75,16 @@ end
 function M.forward_legacy()
     local uv = vim.uv or vim.loop
     local current = M.get_legacy_current()
-    if current == M.get_current() then
-        return true
+    -- Compare parents, not link targets: forwarding an alias of current would create a loop.
+    if vim.fs.basename(current) == "current" then
+        local legacy, legacy_error = uv.fs_stat(vim.fs.dirname(current))
+        local shared, shared_error = uv.fs_stat(M.get_dir())
+        if not legacy or not shared then
+            return false, "Could not inspect forwarding directories: " .. tostring(legacy_error or shared_error)
+        end
+        if legacy.dev == shared.dev and legacy.ino == shared.ino then
+            return true
+        end
     end
     -- Serialize cooperating Flume activations before checking link ownership.
     -- A stale lock is not stolen: shared state still works, and the warning
@@ -133,9 +141,16 @@ local function check_current(path)
         end
         error("Could not inspect " .. path .. ": " .. tostring(err))
     end
-    if stat.type ~= "link" or not recognized_set(uv.fs_readlink(path)) then
-        error("Refusing to replace " .. path .. "; move it aside before synchronizing Flume")
+    if stat.type == "link" then
+        local target, read_error = uv.fs_readlink(path)
+        if not target then
+            error("Could not inspect " .. path .. ": " .. tostring(read_error))
+        end
+        if recognized_set(target) then
+            return
+        end
     end
+    error("Refusing to replace " .. path .. "; move it aside before synchronizing Flume")
 end
 
 -- Publish canonical artifacts without loading the compiler or editor-local options.

@@ -122,6 +122,29 @@ function M.register(test, equal, truthy)
         end
     end)
 
+    test("legacy forwarding preserves current through a data directory alias", function()
+        local state = require("flume.state")
+        local uv = vim.uv or vim.loop
+        local root = vim.fn.tempname()
+        local original_data, original_legacy = vim.env.FLUME_DATA_DIR, state.get_legacy_current
+        state.get_legacy_current = function()
+            return root .. "/extras/current"
+        end
+        vim.env.FLUME_DATA_DIR = root .. "/alias"
+        local ok, err = xpcall(function()
+            vim.fn.mkdir(root .. "/extras", "p")
+            assert(uv.fs_symlink("extras", root .. "/alias", { dir = true }))
+            for _, schema in ipairs({ "dusk", "opal" }) do
+                state.activate(schema)
+                equal(state.get_schema(), schema, "shared choice unreadable through alias")
+                equal(vim.fn.readfile(root .. "/extras/current/schema")[1], schema, "legacy reader lost active set")
+            end
+        end, debug.traceback)
+        vim.env.FLUME_DATA_DIR, state.get_legacy_current = original_data, original_legacy
+        vim.fn.delete(root, "rf")
+        assert(ok, err)
+    end)
+
     test("publication refuses unrelated current paths before and during staging", function()
         local state = require("flume.state")
         local uv = vim.uv or vim.loop
@@ -151,6 +174,13 @@ function M.register(test, equal, truthy)
             assert(uv.fs_rename(current, root .. "/personal"))
             assert(symlink("personal", current))
             refused()
+            local readlink = uv.fs_readlink
+            uv.fs_readlink = function()
+                return nil, "injected readlink failure"
+            end
+            local activated, reason = pcall(state.activate, "opal")
+            uv.fs_readlink = readlink
+            truthy(not activated and tostring(reason):find("injected readlink failure", 1, true), tostring(reason))
             equal(uv.fs_readlink(current), "personal", "unrelated link replaced")
             assert(uv.fs_unlink(current))
             vim.fn.writefile({ "original" }, current)
