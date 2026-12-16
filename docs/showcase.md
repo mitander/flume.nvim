@@ -66,13 +66,14 @@ examples only compare images. The `update` examples replace the selected baselin
 ```sh
 ./scripts/snapshots test --app fzf
 ./scripts/snapshots update --app delta --schema opal
-./scripts/snapshots update --app neovim --scene neovim-zig
+./scripts/snapshots update --app neovim --scene neovim-hero-zig
 ./scripts/snapshots test --app neovim --scene neovim-completion-go
 ```
 
 The Delta example replaces only Opal's capture. To rebuild the contact sheet, the runner combines
 it with the verified Dusk, Mira and Mesa images already in Git. Those three keep their original
-input fingerprints. The Zig example rebuilds the README composite.
+input fingerprints. The Zig example rebuilds the README composite. Use `neovim-zig` instead to
+refresh the Tree-sitter-only gallery images without changing the hero.
 
 Fingerprints cover more than one fixture, so an unrelated edit can leave older hashes on images
 whose pixels haven't changed. If every record needs to reflect the finished source, run a full
@@ -142,8 +143,9 @@ readiness. No preview label is added to the image.
 
 ### Typography and framing
 
-Raw images live at `assets/screenshots/<schema>/<language>.png`. Geometry is 112 columns × 32 rows
-for the Zig hero and 100 × 48 for other language and LSP scenes. The Neo-tree scene uses 132 × 44.
+Syntax gallery images live at `assets/screenshots/<schema>/<language>.png`. The Zig gallery and
+hero use 112 columns × 32 rows. Other language examples and LSP scenes with hover use 100 × 48.
+The Neo-tree scene uses 132 × 44.
 Typography uses checksum-locked JetBrains Mono 2.304 from the
 [Nerd Fonts 3.5.1 release](https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1). Its
 `JetBrainsMono Nerd Font Mono` family preserves ligatures and supplies monospaced icons. Every
@@ -176,7 +178,7 @@ window.
 Syntax captures demonstrate Tree-sitter, not LSP semantic highlighting. Use the
 [native language checks](color-system.md#verify-language-highlighting) to inspect provider roles
 independently of screenshots. `scripts/preflight-screenshots.py` checks input and image provenance,
-matching runtimes, and geometry for all 52 maintained editor captures, including lualine and
+matching runtimes, and geometry for all 56 maintained editor captures, including lualine and
 Neo-tree. Geometry is compared across palettes within each scene, not between different viewports.
 `--states` limits validation to the 16 selection, completion and LSP captures. Its optional OCR checks
 require Tesseract. The snapshot commands do not require host OCR tools.
@@ -200,7 +202,11 @@ rendered syntax highlights, not a hand-written list.
 isolated workspace. Capture workspaces have stable paths inside each private container: ZLS includes
 file URLs in hover content, and variable path lengths change the popup width. Go 1.23.2 and Zig
 0.16.0 are pinned with those servers. Readiness requires observed semantic tokens and server hover
-content; diagnostics are suppressed to isolate provider coloring. The hover shows the signature and
+content. After hover, both Zig scenes request fresh semantic tokens because ZLS can initially mark
+all three names in `std.debug.print` as variables. Capture waits for `std` and `debug` to resolve as
+namespaces and `print` as a function. Each scene records token counts from that response.
+
+Diagnostics are suppressed to isolate provider coloring. The hover shows the signature and
 available documentation at a real call site. Sidecars identify server version, settings, executable
 checksum, observed token counts, and hover content. These images do not qualify other server
 versions or languages.
@@ -261,6 +267,9 @@ to check the log parser. The native capture lane checks actual parser roles, not
 You don't need to take a desktop screenshot or run ImageMagick. The snapshot commands build and
 check `assets/screenshots/showcase.png` with the pinned version of Pillow. The 2800 × 1720 image
 layers the Opal, Mesa, Mira and Dusk Zig captures over the original artwork, with Dusk in front.
+The source images in `assets/screenshots/hero/<schema>/zig.png` use Tree-sitter and ZLS. The hero
+requests hover documentation to check server readiness but never opens the popup. It keeps the
+same cursor position and palette-specific filename as the syntax gallery.
 Pillow preserves colors, rounded corners and aspect ratios. Each window fits both dimensions so
 its statusline stays in the frame.
 

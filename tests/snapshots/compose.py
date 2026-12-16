@@ -6,7 +6,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-from common import INTEGRATIONS, SCHEMAS, destination, digest, environment_digest, read_manifest, verify_images
+from common import HERO_SOURCES, INTEGRATIONS, SCHEMAS, destination, digest, environment_digest, read_manifest, verify_images
 
 ROOT = Path('/repo')
 
@@ -54,8 +54,8 @@ def compose(actual, baseline, cases):
     for app in INTEGRATIONS:
         if any(case.startswith(app + '-') for case in cases):
             derived.append(('contact-' + app, [f'{app}-{schema}' for schema in SCHEMAS], contact_sheet))
-    if any(case.startswith('neovim-zig-') for case in cases):
-        derived.append(('showcase', [f'neovim-zig-{schema}' for schema in ('opal', 'mesa', 'mira', 'dusk')], showcase))
+    if any(case in HERO_SOURCES for case in cases):
+        derived.append(('showcase', HERO_SOURCES, showcase))
     for name, sources, renderer in derived:
         images, inputs = [], {}
         try:

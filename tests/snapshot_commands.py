@@ -111,7 +111,9 @@ class SnapshotCommands(unittest.TestCase):
 
     def test_derived_inventory_is_fixed_by_selected_raw_cases(self):
         self.assertEqual(derived_cases(['fzf-opal']), ['contact-fzf'])
-        self.assertEqual(derived_cases(['neovim-zig-dusk']), ['showcase'])
+        self.assertEqual(derived_cases(['neovim-hero-zig-dusk']), ['showcase'])
+        self.assertEqual(derived_cases(['neovim-zig-dusk', 'neovim-lsp-zig-dusk']), [])
+        self.assertEqual(destination('neovim-hero-zig-dusk'), 'assets/screenshots/hero/dusk/zig.png')
         self.assertEqual(derived_cases(['neovim-go-dusk']), [])
 
     def test_unrecorded_sidecars_cannot_be_published(self):
@@ -140,7 +142,7 @@ class SnapshotCommands(unittest.TestCase):
         paths = [destination(case) for case in CASES]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertTrue(all(path.startswith('assets/screenshots/') and '..' not in path for path in paths))
-        self.assertEqual(len(CASES), 88)
+        self.assertEqual(len(CASES), 92)
         self.assertFalse(any(case.startswith(('ghostty-', 'kitty-')) for case in CASES))
 
     def test_tool_lock_and_installer_are_part_of_environment_identity(self):
@@ -615,6 +617,7 @@ class SnapshotCommands(unittest.TestCase):
         from common import SCENES
         self.assertEqual(capture.scene_geometry(SCENES['neovim-go'])['font_size'], 18)
         self.assertEqual(capture.scene_geometry(SCENES['neovim-zig'])['font_size'], 28.5)
+        self.assertEqual(capture.scene_geometry(SCENES['neovim-hero-zig']), capture.scene_geometry(SCENES['neovim-zig']))
         self.assertEqual(capture.scene_geometry(SCENES['neovim-lsp-zig'])['font_size'], 18)
         self.assertEqual(destination('neovim-neotree-dusk'), 'assets/screenshots/neotree/dusk/go.png')
 

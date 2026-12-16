@@ -104,7 +104,7 @@ def validate_integration(integration: str, evidence: dict) -> None:
 def record(schema: str, language: str, runtime_file: Path, kind: str = "syntax", *, image: Path,
            integration: str | None = None, integration_evidence: dict | None = None) -> None:
     """Record parser evidence beside a staged Ghostty image; publication belongs to snapshots."""
-    if kind not in ("syntax", "selection", "completion", "lsp"):
+    if kind not in ("syntax", "selection", "completion", "lsp", "hero"):
         raise SystemExit("Unknown capture kind")
     if schema not in SCHEMAS or language not in LANGUAGES:
         raise SystemExit("Unknown capture schema or language")
@@ -129,7 +129,7 @@ def record(schema: str, language: str, runtime_file: Path, kind: str = "syntax",
             raise SystemExit("Completion fixture did not report server candidates and documentation")
         if runtime.get("frontend", {}).get("name") != "blink.cmp" or not runtime.get("documentation_highlights"):
             raise SystemExit("Completion fixture did not render Blink highlighted documentation")
-    elif kind == "lsp":
+    elif kind in ("lsp", "hero"):
         renderer = "lsp-showcase.lua"
         if runtime.get("kind") != kind or not runtime.get("server", {}).get("token_counts"):
             raise SystemExit("LSP fixture did not report semantic tokens")
@@ -140,7 +140,7 @@ def record(schema: str, language: str, runtime_file: Path, kind: str = "syntax",
     metadata = {
         "schema": schema,
         "language": language,
-        "highlighting": "treesitter+lsp" if kind == "lsp" else "treesitter",
+        "highlighting": "treesitter+lsp" if kind in ("lsp", "hero") else "treesitter",
         "nvim": runtime["nvim"],
         "parser": {
             "revision": revision_file.read_text().strip() if revision_file.exists() else None,
@@ -163,11 +163,11 @@ def record(schema: str, language: str, runtime_file: Path, kind: str = "syntax",
     if kind != "syntax":
         metadata["kind"] = kind
         metadata["capture_script_sha256"] = digest(ROOT / 'tests/snapshots/capture.py')
-        if kind in ("lsp", "completion"):
+        if kind in ("lsp", "hero", "completion"):
             server = runtime["server"]
             metadata["server"] = {key: server[key] for key in ("name", "version", "settings")}
             metadata["server_executable_sha256"] = digest(Path(server["executable"]))
-            if kind == "lsp":
+            if kind in ("lsp", "hero"):
                 metadata["base_renderer_sha256"] = digest(ROOT / "examples/showcase.lua")
                 metadata["server"]["token_counts"] = dict(sorted(server["token_counts"].items()))
                 metadata["hover"] = runtime.get("hover", [])
@@ -202,17 +202,17 @@ def validate_capture(path: Path) -> tuple[str, str]:
         renderer, fixture = "states.lua", "states.go"
     elif kind == "completion":
         renderer, fixture = "completion.lua", "completion.go"
-    elif kind == "lsp":
+    elif kind in ("lsp", "hero"):
         renderer = "lsp-showcase.lua"
         expected_highlighting = "treesitter+lsp"
     elif kind != "syntax":
         raise SystemExit(f"{sidecar.name} has an unknown capture kind")
+    if (kind != "syntax" or integration == "hero") and integration != kind:
+        raise SystemExit(f"{sidecar.name} has the wrong capture kind")
     if kind != "syntax":
-        if path.parent.parent.name != kind:
-            raise SystemExit(f"{sidecar.name} has the wrong capture kind")
         if metadata.get("capture_script_sha256") != digest(ROOT / 'tests/snapshots/capture.py'):
             raise SystemExit(f"{path.name} has a stale capture script; recapture it")
-        if kind == "lsp":
+        if kind in ("lsp", "hero"):
             if metadata.get("base_renderer_sha256") != digest(ROOT / "examples/showcase.lua"):
                 raise SystemExit(f"{path.name} has a stale base renderer; recapture it")
             if not metadata.get("server", {}).get("token_counts") or not metadata.get("server_executable_sha256"):
@@ -357,7 +357,7 @@ def main() -> None:
     # Compare only the same scene across palettes: integration viewports can differ.
     additional_count = 0
     for family, languages in (("selection", ("go",)), ("completion", ("go",)),
-                              ("lsp", ("go", "zig")), ("lualine", ("go",)), ("neotree", ("go",))):
+                              ("lsp", ("go", "zig")), ("hero", ("zig",)), ("lualine", ("go",)), ("neotree", ("go",))):
         for language in languages:
             paths = [ROOT / 'assets/screenshots' / family / schema / f'{language}.png'
                      for schema in SCHEMAS]
@@ -367,7 +367,7 @@ def main() -> None:
                     raise SystemExit(f'Missing editor capture: {path.relative_to(ROOT)}')
                 _, identity = validate_capture(path)
                 metadata = json.loads(path.with_suffix('.json').read_text())
-                if family in ('lsp', 'completion'):
+                if family in ('lsp', 'hero', 'completion'):
                     identity += json.dumps({
                         'server': {key: metadata['server'][key] for key in ('name', 'version', 'settings')},
                         'executable_sha256': metadata['server_executable_sha256'],

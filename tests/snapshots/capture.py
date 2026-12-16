@@ -51,8 +51,7 @@ def terminal_theme(schema):
 
 def scene_geometry(spec):
     geometry = GEOMETRY | {key: spec[key] for key in ('columns', 'rows')}
-    # The original non-hero editor captures used a smaller, compact specimen.
-    if spec['app'] == 'neovim' and not (spec['language'] == 'zig' and spec['kind'] == 'syntax'):
+    if spec['app'] == 'neovim' and not (spec['language'] == 'zig' and spec['kind'] in ('syntax', 'hero')):
         geometry.update(font_size=18, logical_font_size=12)
     return geometry
 

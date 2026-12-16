@@ -14,6 +14,7 @@ for app in ('fzf', 'lsd', 'tmux'):
     SCENES[app]['rows'] = 16
 for language in LANGUAGES:
     SCENES['neovim-' + language] = {'app': 'neovim', 'language': language, 'kind': 'syntax', 'columns': 112 if language == 'zig' else 100, 'rows': 32 if language == 'zig' else 48}
+SCENES['neovim-hero-zig'] = SCENES['neovim-zig'] | {'kind': 'hero'}
 for kind, languages in (('selection', ('go',)), ('completion', ('go',)), ('lsp', ('go', 'zig'))):
     for language in languages:
         SCENES[f'neovim-{kind}-{language}'] = {'app': 'neovim', 'language': language, 'kind': kind, 'columns': 100, 'rows': 48}
@@ -42,9 +43,12 @@ def destination(case: str) -> str:
     return f'{directory}/{schema}/{spec["language"]}.png'
 
 
+HERO_SOURCES = tuple(f'neovim-hero-zig-{schema}' for schema in ('opal', 'mesa', 'mira', 'dusk'))
+
+
 def derived_cases(cases):
     derived = [f'contact-{app}' for app in INTEGRATIONS if any(case.startswith(app + '-') for case in cases)]
-    if any(case.startswith('neovim-zig-') for case in cases):
+    if any(case in HERO_SOURCES for case in cases):
         derived.append('showcase')
     return derived
 

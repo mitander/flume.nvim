@@ -64,7 +64,7 @@ class CaptureProvenance(unittest.TestCase):
             )
         )
         self.copy_state_captures()
-        for family in ('lualine', 'neotree'):
+        for family in ('hero', 'lualine', 'neotree'):
             for source in (ROOT / 'assets/screenshots' / family).rglob('*'):
                 if source.suffix in ('.png', '.json'):
                     target = self.root / source.relative_to(ROOT)
@@ -140,7 +140,14 @@ class CaptureProvenance(unittest.TestCase):
             preflight.main()
             self.assertEqual(run.call_count, 16)
 
-    def test_all_52_editor_capture_fixtures_are_checked(self):
+    def test_hero_rejects_parser_only_gallery_evidence(self):
+        gallery = self.root / 'assets/screenshots/dusk/zig.json'
+        hero = self.root / 'assets/screenshots/hero/dusk/zig.png'
+        shutil.copyfile(gallery, hero.with_suffix('.json'))
+        with self.assertRaisesRegex(SystemExit, 'wrong capture kind'):
+            preflight.validate_capture(hero)
+
+    def test_all_editor_capture_fixtures_are_checked(self):
         with patch.object(preflight, 'validate_capture', wraps=preflight.validate_capture) as validate:
             preflight.main()
         paths = [call.args[0].relative_to(self.root / 'assets/screenshots') for call in validate.call_args_list]
@@ -151,9 +158,10 @@ class CaptureProvenance(unittest.TestCase):
         }
         expected.update(Path(family) / schema / f'{language}.png'
                         for family, languages in (('selection', ('go',)), ('completion', ('go',)),
-                                                  ('lsp', ('go', 'zig')), ('lualine', ('go',)), ('neotree', ('go',)))
+                                                  ('lsp', ('go', 'zig')), ('hero', ('zig',)),
+                                                  ('lualine', ('go',)), ('neotree', ('go',)))
                         for schema in ('dusk', 'opal', 'mira', 'mesa') for language in languages)
-        self.assertEqual(len(paths), 52)
+        self.assertEqual(len(paths), 56)
         self.assertEqual(set(paths), expected)
 
     def test_legacy_sidecars_without_editor_producers_require_recapture(self):

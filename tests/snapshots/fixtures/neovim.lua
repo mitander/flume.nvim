@@ -7,7 +7,7 @@ require('flume').setup({ schema = vim.env.FLUME_SHOWCASE_SCHEMA, watch_sync = fa
 -- Keep the statusline hidden during renderer startup, including LSP attachment.
 vim.o.laststatus = 0
 vim.env.FLUME_BLINK_RUNTIME = '/opt/tools/blink'
-local renderers = { syntax = 'showcase.lua', selection = 'states.lua', completion = 'completion.lua', lsp = 'lsp-showcase.lua' }
+local renderers = { syntax = 'showcase.lua', selection = 'states.lua', completion = 'completion.lua', lsp = 'lsp-showcase.lua', hero = 'lsp-showcase.lua' }
 dofile(assert(renderers[vim.env.FLUME_CAPTURE_KIND]))
 
 -- Reveal real status information only after parser/state/server readiness.
